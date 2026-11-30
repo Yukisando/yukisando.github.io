@@ -1217,8 +1217,8 @@ const COLDSNAP_ALL_PROJECTS = [
     thumbnail: '/assets/projects/cropodile/cropodile-1-thumb.webp',
     media: [
       '/assets/projects/cropodile/cropodile-1.png',
-      '/assets/projects/cropodile/cropodile-settings-dark.png',
-      '/assets/projects/cropodile/cropodile-settings-light.png',
+      '/assets/projects/cropodile/cropodile-settings-dark-2.png',
+      '/assets/projects/cropodile/cropodile-settings-light-2.png',
       '/assets/projects/cropodile/cropodile-4.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
