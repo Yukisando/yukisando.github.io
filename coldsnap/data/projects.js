@@ -1217,16 +1217,20 @@ const COLDSNAP_ALL_PROJECTS = [
     thumbnail: '/assets/projects/cropodile/cropodile-1-thumb.webp',
     media: [
       '/assets/projects/cropodile/cropodile-1.png',
-      '/assets/projects/cropodile/cropodile-settings-dark-3.png',
-      '/assets/projects/cropodile/cropodile-settings-light-3.png',
-      '/assets/projects/cropodile/cropodile-4.png'
+      '/assets/projects/cropodile/cropodile-settings-dark-4.png',
+      '/assets/projects/cropodile/cropodile-settings-light-4.png',
+      '/assets/projects/cropodile/cropodile-toast-snap.png',
+      '/assets/projects/cropodile/cropodile-toast-text.png',
+      '/assets/projects/cropodile/cropodile-toast-update.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
       'Cropodile selecting a 641 × 343 area of the coldsnap.fr homepage, with a magnifier showing the pixel colour and position',
       'Cropodile settings in dark mode: hotkeys with info icons, clip audio, where captures go and general options',
       'Cropodile settings in light mode with the same hotkeys and options',
-      'The preview Cropodile shows after a capture: the image, its size and the file name, copied to the clipboard'
+      'The preview in the corner of the screen after a capture: the image, its size and the file name, copied to the clipboard',
+      'The Grab text preview in the corner of the screen: text copied, 5 lines, with the start of the text',
+      'An Update available card in the corner of the screen: click it to update Cropodile'
     ],
     tech: ['C#', '.NET', 'WinForms', 'Direct3D 11', 'Media Foundation'],
     features: [
@@ -1238,7 +1242,8 @@ const COLDSNAP_ALL_PROJECTS = [
       'Grab text: the text in any area copied to the clipboard, read on your PC',
       'Correct colours on HDR screens',
       'Copied to the clipboard and saved as PNG, file names start with the app you captured',
-      'Light and dark mode, starts with Windows, updates itself',
+      'Light and dark mode, starts with Windows, an (i) next to each option explains it',
+      'Updates itself: an Update available card appears, one click installs the new version',
       'Single self-contained exe, no install, no account, no upload'
     ],
     links: [
@@ -1250,7 +1255,9 @@ const COLDSNAP_ALL_PROJECTS = [
         'Cropodile sélectionne une zone de 641 × 343 sur la page d\'accueil de coldsnap.fr, avec une loupe qui montre la couleur et la position du pixel',
         'Réglages de Cropodile en mode sombre : raccourcis avec icônes d\'info, son des clips, destination des captures et options générales',
         'Réglages de Cropodile en mode clair avec les mêmes raccourcis et options',
-        'L\'aperçu que Cropodile affiche après une capture : l\'image, sa taille et le nom du fichier, copiée dans le presse-papiers'
+        'L\'aperçu dans le coin de l\'écran après une capture : l\'image, sa taille et le nom du fichier, copiée dans le presse-papiers',
+        'L\'aperçu de la copie de texte dans le coin de l\'écran : texte copié, 5 lignes, avec le début du texte',
+        'Une carte Mise à jour disponible dans le coin de l\'écran : un clic met Cropodile à jour'
       ],
       type: 'App Windows',
       shortDescription: 'Captures d\'écran et courts clips sous Windows, exacts même quand vos écrans n\'ont pas la même mise à l\'échelle',
@@ -1264,7 +1271,8 @@ const COLDSNAP_ALL_PROJECTS = [
         'Copie de texte : le texte d\'une zone copié dans le presse-papiers, lu sur votre PC',
         'Bonnes couleurs sur les écrans HDR',
         'Copiée dans le presse-papiers et enregistrée en PNG, le nom du fichier commence par l\'app capturée',
-        'Thème clair et sombre, démarrage avec Windows, mise à jour automatique',
+        'Thème clair et sombre, démarrage avec Windows, un (i) à côté de chaque option l\'explique',
+        'Se met à jour toute seule : une carte Mise à jour disponible apparaît, un clic installe la nouvelle version',
         'Un seul exécutable autonome, sans installation, sans compte, sans envoi en ligne'
       ]
     }
