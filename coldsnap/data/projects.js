@@ -1212,19 +1212,19 @@ const COLDSNAP_ALL_PROJECTS = [
     type: 'Windows App',
     title: 'Cropodile',
     shortDescription: 'Screenshots and short clips on Windows that stay exact when your monitors use different scaling',
-    description: 'A tiny Windows tray app for screenshots and short clips. Press a hotkey, drag a rectangle anywhere (across screens too) or click a window, and it snaps: the image goes to the clipboard and into a PNG. Another hotkey records the area as a short MP4, ready to send to a friend.\n\nWe built it for setups with monitors at different scaling, for example a 4K screen at 150% next to a 1440p screen at 100%, where other tools crop the wrong area. Cropodile works in real screen pixels everywhere, so what you select is exactly what you get, on every monitor and across them. HDR screens come out with the right colours instead of washed out.\n\nA single self-contained exe: no install, no account, no upload. It updates itself. Free for non-commercial use, with the source on GitHub.',
+    description: 'A tiny Windows tray app for screenshots and short clips. Press a hotkey, drag a rectangle anywhere (across screens too) or click a window, and it snaps: the image goes to the clipboard and into a PNG. Another hotkey records the area as a short MP4 (up to a minute), ready to send to a friend, and a third copies the text in an area, read on your PC by Windows itself.\n\nWe built it for setups with monitors at different scaling, for example a 4K screen at 150% next to a 1440p screen at 100%, where other tools crop the wrong area. Cropodile works in real screen pixels everywhere, so what you select is exactly what you get, on every monitor and across them. HDR screens come out with the right colours instead of washed out.\n\nA single self-contained exe: no install, no account, no upload. It updates itself. Free for non-commercial use, with the source on GitHub.',
     icon: '🐊',
     thumbnail: '/assets/projects/cropodile/cropodile-1-thumb.webp',
     media: [
       '/assets/projects/cropodile/cropodile-1.png',
-      '/assets/projects/cropodile/cropodile-2.png',
-      '/assets/projects/cropodile/cropodile-3.png',
+      '/assets/projects/cropodile/cropodile-settings-dark.png',
+      '/assets/projects/cropodile/cropodile-settings-light.png',
       '/assets/projects/cropodile/cropodile-4.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
       'Cropodile selecting a 641 × 343 area of the coldsnap.fr homepage, with a magnifier showing the pixel colour and position',
-      'Cropodile settings in dark mode: hotkeys, clip recording, where captures go and general options',
+      'Cropodile settings in dark mode: hotkeys, longest clip slider, text grab, where captures go and general options',
       'Cropodile settings in light mode with the same hotkeys and options',
       'The preview Cropodile shows after a capture: the image, its size and the file name, copied to the clipboard'
     ],
@@ -1233,7 +1233,8 @@ const COLDSNAP_ALL_PROJECTS = [
       'Region, all screens or the window in front, with the ShareX hotkeys by default (rebindable)',
       'Exact crops on mixed-DPI setups, even across two monitors at different scaling',
       'Magnifier and pixel colour while you select, arrow keys move by one pixel',
-      'Short MP4 clips up to 15 seconds, optional system audio (never the microphone)',
+      'Short MP4 clips from 1 second to 1 minute, optional system audio (never the microphone)',
+      'Grab text: the text in any area copied to the clipboard, read on your PC',
       'Correct colours on HDR screens',
       'Copied to the clipboard and saved as PNG, file names start with the app you captured',
       'Light and dark mode, starts with Windows, updates itself',
@@ -1246,18 +1247,19 @@ const COLDSNAP_ALL_PROJECTS = [
     fr: {
       alt: [
         'Cropodile sélectionne une zone de 641 × 343 sur la page d\'accueil de coldsnap.fr, avec une loupe qui montre la couleur et la position du pixel',
-        'Réglages de Cropodile en mode sombre : raccourcis, enregistrement de clips, destination des captures et options générales',
+        'Réglages de Cropodile en mode sombre : raccourcis, durée maximale des clips, copie de texte, destination des captures et options générales',
         'Réglages de Cropodile en mode clair avec les mêmes raccourcis et options',
         'L\'aperçu que Cropodile affiche après une capture : l\'image, sa taille et le nom du fichier, copiée dans le presse-papiers'
       ],
       type: 'App Windows',
       shortDescription: 'Captures d\'écran et courts clips sous Windows, exacts même quand vos écrans n\'ont pas la même mise à l\'échelle',
-      description: 'Une petite app Windows dans la barre système pour les captures d\'écran et les courts clips. Un raccourci, on trace un rectangle n\'importe où (à cheval sur deux écrans aussi) ou on clique une fenêtre, et c\'est pris : l\'image part dans le presse-papiers et dans un PNG. Un autre raccourci enregistre la zone en un court MP4, prêt à envoyer à un ami.\n\nNous l\'avons faite pour les configurations où les écrans n\'ont pas la même mise à l\'échelle, par exemple un écran 4K à 150 % à côté d\'un écran 1440p à 100 %, là où d\'autres outils découpent la mauvaise zone. Cropodile travaille partout en vrais pixels d\'écran : ce que vous sélectionnez est exactement ce que vous obtenez, sur chaque écran et entre eux. Les écrans HDR gardent leurs vraies couleurs au lieu de sortir délavés.\n\nUn seul exécutable autonome : sans installation, sans compte, sans envoi en ligne. Il se met à jour tout seul. Gratuit pour un usage non commercial, code source sur GitHub.',
+      description: 'Une petite app Windows dans la barre système pour les captures d\'écran et les courts clips. Un raccourci, on trace un rectangle n\'importe où (à cheval sur deux écrans aussi) ou on clique une fenêtre, et c\'est pris : l\'image part dans le presse-papiers et dans un PNG. Un autre raccourci enregistre la zone en un court MP4 (jusqu\'à une minute), prêt à envoyer à un ami, et un troisième copie le texte d\'une zone, lu sur votre PC par Windows lui-même.\n\nNous l\'avons faite pour les configurations où les écrans n\'ont pas la même mise à l\'échelle, par exemple un écran 4K à 150 % à côté d\'un écran 1440p à 100 %, là où d\'autres outils découpent la mauvaise zone. Cropodile travaille partout en vrais pixels d\'écran : ce que vous sélectionnez est exactement ce que vous obtenez, sur chaque écran et entre eux. Les écrans HDR gardent leurs vraies couleurs au lieu de sortir délavés.\n\nUn seul exécutable autonome : sans installation, sans compte, sans envoi en ligne. Il se met à jour tout seul. Gratuit pour un usage non commercial, code source sur GitHub.',
       features: [
         'Zone, tous les écrans ou la fenêtre active, avec les raccourcis de ShareX par défaut (modifiables)',
         'Découpes exactes avec des écrans à mises à l\'échelle différentes, même à cheval sur deux écrans',
         'Loupe et couleur du pixel pendant la sélection, les flèches déplacent d\'un pixel',
-        'Courts clips MP4 jusqu\'à 15 secondes, son du PC en option (jamais le micro)',
+        'Courts clips MP4 d\'une seconde à une minute, son du PC en option (jamais le micro)',
+        'Copie de texte : le texte d\'une zone copié dans le presse-papiers, lu sur votre PC',
         'Bonnes couleurs sur les écrans HDR',
         'Copiée dans le presse-papiers et enregistrée en PNG, le nom du fichier commence par l\'app capturée',
         'Thème clair et sombre, démarrage avec Windows, mise à jour automatique',
