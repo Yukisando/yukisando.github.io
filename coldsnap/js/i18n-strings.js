@@ -65,6 +65,8 @@
     'approach.4.title': 'Nous nous en occupons ensuite',
     'approach.4.text': 'Après la livraison, nous restons disponibles pour les corrections, les mises à jour et les nouvelles fonctionnalités.',
     'clients.label': 'Ils ont travaillé avec nous',
+    'clients.reviewAsk': 'Vous avez travaillé avec nous ?',
+    'clients.reviewLink': 'Laissez-nous un avis',
     'contact.direct': 'Ou en direct',
     'form.reply': 'Répondez-moi par',
     'form.reply.email': 'E-mail',
