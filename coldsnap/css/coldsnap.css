@@ -992,6 +992,25 @@ h1.hero__brand-text {
   color: var(--text-muted);
 }
 
+/* Under the logo strip: a quiet line asking past clients for a Google review (/avis). */
+.clients__review {
+  margin-top: 14px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.clients__review a {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.clients__review a:hover {
+  color: var(--accent);
+}
+
 .clients__viewport {
   overflow: hidden;
   -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
