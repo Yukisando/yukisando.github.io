@@ -154,7 +154,8 @@ const COLDSNAP_ALL_PROJECTS = [
       'Play without an account; iPhone, Android and web'
     ],
     links: [
-      { label: 'Try the App', labelFr: 'Essayer l\'app', href: 'https://exploreum.coldsnap.fr/', icon: 'fa-globe' },
+      { label: 'Website', labelFr: 'Site web', href: 'https://exploreum.eu/', icon: 'fa-globe' },
+      { label: 'Try the App', labelFr: 'Essayer l\'app', href: 'https://app.exploreum.eu/', icon: 'fa-play' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.exploreum', icon: 'fa-android', style: 'play-store' },
       { label: 'App Store', href: 'https://apps.apple.com/app/exploreum/id6822310253', icon: 'fa-apple', style: 'app-store' },
     ],
