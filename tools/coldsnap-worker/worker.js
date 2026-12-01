@@ -19,10 +19,9 @@ let CANONICAL_HOST = 'coldsnap.fr';
 const STATIC_MAX_AGE = 60 * 60 * 24 * 30;
 const STATIC_PATH = /^\/(assets|fonts)\/|^\/favicon\.ico$/;
 
-// Google Business Profile "Coldsnap" (France). Best target: the "Ask for reviews" link from
-// business.google.com (g.page/r/.../review), which opens the review form directly. Until then
-// the profile's share link (one more click on "Write a review").
-const REVIEW_URL = 'https://share.google/0ZaDllO0dfmUzzPxo';
+// Google Business Profile "Coldsnap" (France): its "Ask for reviews" link, which opens the
+// review form directly.
+const REVIEW_URL = 'https://g.page/r/CQOdp579ELJFEBM/review';
 
 const LANG_COOKIE = 'coldsnap-lang';
 const BOT = /bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|embedly|whatsapp|telegram|discord|curl|wget/i;
