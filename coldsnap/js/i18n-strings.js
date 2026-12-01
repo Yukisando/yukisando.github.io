@@ -117,6 +117,7 @@
     'footer.tagline': 'Rendre l\'apprentissage ludique grâce à la gamification.',
     'footer.contact': 'Contact',
     'footer.founder': 'Fondateur',
+    'footer.review': 'Laissez-nous un avis',
     'footer.legal': 'Légal',
     'footer.mentions': 'Mentions légales',
     'footer.cgv': 'CGV',

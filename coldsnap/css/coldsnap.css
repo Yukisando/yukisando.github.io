@@ -2277,6 +2277,19 @@ video.viewer__shot {
   color: var(--orange);
 }
 
+/* Review link: a small star, coloured only on hover so it stays quiet. */
+.cs-footer__review-star {
+  display: inline-block;
+  font-size: 0.85em;
+  color: var(--text-muted);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.cs-footer__review:hover .cs-footer__review-star {
+  color: var(--accent);
+  transform: rotate(-12deg) scale(1.15);
+}
+
 .cs-footer__bottom {
   display: flex;
   flex-wrap: wrap;
