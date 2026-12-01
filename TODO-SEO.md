@@ -17,7 +17,8 @@ Google link the name to us is other sites naming "ColdSnap" with a link to colds
 - [ ] Profiles that name ColdSnap and link coldsnap.fr: LinkedIn company page, Malt,
       Pages Jaunes, Play/App Store developer pages (website field), GitHub org/profile.
 - [ ] Clients' sites crediting "ColdSnap" with a link (Exploreum, CPPS, Mouans-Sartoux).
-- [ ] Merge branch `seo/indexnow`, then Claude pings IndexNow with the sitemap for Bing.
+- [x] IndexNow: key file live, all 64 sitemap URLs sent (2026-12-01, answer 202).
+- [ ] Ask clients for reviews: send https://coldsnap.fr/avis (email in the brain, `me/review-request.md`).
 
 ## Done on 2026-11-06
 
