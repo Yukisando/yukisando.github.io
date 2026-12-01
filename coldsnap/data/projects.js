@@ -1158,16 +1158,20 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Share one keyboard and mouse between two Windows PCs, with encrypted pairing and shared clipboard',
     description: 'A tiny Windows tray app that lets one keyboard and mouse control two PCs on the same network, with clipboard text shared both ways. One hotkey switches which PC you are on. It finds the other PC by itself, pairs with a passphrase and encrypts everything it sends (AES-256-GCM), and can optionally run as administrator to control elevated windows. A single self-contained exe: no install, no account, no PowerToys. Free for non-commercial use, with the source on GitHub.',
     icon: '⌨️',
-    thumbnail: '/assets/projects/sharekm/sharekm-1-thumb.webp',
+    thumbnail: '/assets/projects/sharekm/sharekm-settings-thumb.webp',
     media: [
-      '/assets/projects/sharekm/sharekm-1.png',
-      '/assets/projects/sharekm/sharekm-2.png',
+      '/assets/projects/sharekm/sharekm-settings-dark.png',
+      '/assets/projects/sharekm/sharekm-settings-light.png',
+      '/assets/projects/sharekm/sharekm-toast-connected.png',
+      '/assets/projects/sharekm/sharekm-toast-update.png',
       '/assets/projects/sharekm/sharekm-3.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'ShareKM in dark mode: connected to a laptop, encryption, hotkey and performance settings',
-      'ShareKM in light mode with the same connection and security settings',
+      'ShareKM settings in dark mode: connected to a laptop, the other computers on the network, encryption and general settings',
+      'ShareKM settings in light mode with the same connection, security and general settings',
+      'A ShareKM card in the corner of the screen: connected (encrypted) to the laptop, press Scroll Lock to switch',
+      'An Update available card in the corner of the screen: click it to update ShareKM',
       'Warning dialog before running ShareKM as administrator'
     ],
     tech: ['C#', '.NET', 'WinForms', 'Win32 hooks', 'AES-GCM'],
@@ -1178,7 +1182,9 @@ const COLDSNAP_ALL_PROJECTS = [
       'Clipboard text shared in both directions',
       'Adjustable mouse update rate (60-1000 Hz)',
       'Optional administrator mode to control elevated windows',
-      'Windows 11 style settings window, follows light and dark mode',
+      'Windows 11 style settings window, follows light and dark mode, an (i) next to each section explains it',
+      'Small cards in the corner tell you when you connect or switch PCs',
+      'Updates itself: an Update available card appears, one click installs the new version',
       'Single self-contained exe, starts with Windows'
     ],
     links: [
@@ -1187,8 +1193,10 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     fr: {
       alt: [
-        'ShareKM en mode sombre : connecté à un portable, chiffrement, raccourci et réglages de performance',
-        'ShareKM en mode clair avec les mêmes réglages de connexion et de sécurité',
+        'Réglages de ShareKM en mode sombre : connecté à un portable, les autres ordinateurs du réseau, chiffrement et réglages généraux',
+        'Réglages de ShareKM en mode clair avec les mêmes réglages de connexion, de sécurité et généraux',
+        'Une carte ShareKM dans le coin de l\'écran : connecté (chiffré) au portable, Arrêt défil pour basculer',
+        'Une carte Mise à jour disponible dans le coin de l\'écran : un clic met ShareKM à jour',
         'Avertissement avant de lancer ShareKM en administrateur'
       ],
       type: 'App Windows',
@@ -1201,7 +1209,9 @@ const COLDSNAP_ALL_PROJECTS = [
         'Texte du presse-papiers partagé dans les deux sens',
         'Fréquence de mise à jour de la souris réglable (60 à 1000 Hz)',
         'Mode administrateur facultatif pour piloter les fenêtres élevées',
-        'Fenêtre de réglages style Windows 11, thème clair et sombre',
+        'Fenêtre de réglages style Windows 11, thème clair et sombre, un (i) à côté de chaque section l\'explique',
+        'De petites cartes dans le coin vous préviennent quand vous vous connectez ou changez de PC',
+        'Se met à jour toute seule : une carte Mise à jour disponible apparaît, un clic installe la nouvelle version',
         'Un seul exécutable autonome, démarrage avec Windows'
       ]
     }
