@@ -19,6 +19,11 @@ let CANONICAL_HOST = 'coldsnap.fr';
 const STATIC_MAX_AGE = 60 * 60 * 24 * 30;
 const STATIC_PATH = /^\/(assets|fonts)\/|^\/favicon\.ico$/;
 
+// Google Business Profile "Coldsnap" (France). Best target: the "Ask for reviews" link from
+// business.google.com (g.page/r/.../review), which opens the review form directly. Until then
+// the profile's share link (one more click on "Write a review").
+const REVIEW_URL = 'https://share.google/0ZaDllO0dfmUzzPxo';
+
 const LANG_COOKIE = 'coldsnap-lang';
 const BOT = /bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|embedly|whatsapp|telegram|discord|curl|wget/i;
 
@@ -69,6 +74,12 @@ export default {
     if (url.pathname.endsWith('/index.html')) {
       url.pathname = url.pathname.slice(0, -'index.html'.length);
       return Response.redirect(url.toString(), 301);
+    }
+
+    // coldsnap.fr/avis (or /review): short link for clients, straight to the Google review
+    // form. 302 so the target can change without browsers keeping the old one.
+    if (/^\/(avis|review)\/?$/i.test(url.pathname)) {
+      return Response.redirect(REVIEW_URL, 302);
     }
 
     if (request.method !== 'GET' && request.method !== 'HEAD') {
