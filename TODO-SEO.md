@@ -1,8 +1,23 @@
 # SEO to-do (needs you)
 
-Audit of 2026-11-06. Everything that could be done from the repo and the Cloudflare API is
-done and live (worker redeployed, site pushed). What is left needs your Google account or a
-decision.
+## Brand search "coldsnap" (2026-12-01)
+
+Indexing is fine: Search Console shows `https://coldsnap.fr/` indexed, crawled 2026-12-01 by
+Googlebot smartphone, Google keeps our canonical, sitemap submitted. Bing Places imported from
+the Google profile. (An earlier note here said the site was out of Google and Bing: wrong, the
+`site:` checks from Claude's browser pane gave broken results.)
+
+Why a bare "coldsnap" search doesn't show us: Google ranks the best-known "coldsnap" first
+(the ice-cream machine company, Arc Raiders' Cold Snap event, the weather word). What makes
+Google link the name to us is other sites naming "ColdSnap" with a link to coldsnap.fr.
+
+- [ ] Google Business Profile: the France profile has to be the live one (the old one is
+      locked to the Netherlands, which hurts every search from France). Then add its link to
+      `sameAs`.
+- [ ] Profiles that name ColdSnap and link coldsnap.fr: LinkedIn company page, Malt,
+      Pages Jaunes, Play/App Store developer pages (website field), GitHub org/profile.
+- [ ] Clients' sites crediting "ColdSnap" with a link (Exploreum, CPPS, Mouans-Sartoux).
+- [ ] Merge branch `seo/indexnow`, then Claude pings IndexNow with the sitemap for Bing.
 
 ## Done on 2026-11-06
 
