@@ -1,5 +1,38 @@
 # SEO to-do (needs you)
 
+## URGENT (2026-12-01): coldsnap.fr is not in Google or Bing at all
+
+`site:coldsnap.fr` returns nothing on Google and nothing on Bing (Search Console showed 4
+indexed URLs on 2026-11-09, before the move to Cloudflare on 2026-11-11). From outside the
+site answers crawlers correctly: 200, `index, follow`, right canonical, open robots.txt,
+http/www redirect to https://coldsnap.fr/. What a normal check can't see is real Googlebot and
+Bingbot, which come from their own IPs and can be challenged by Cloudflare's bot settings.
+
+1. [ ] Search Console > URL Inspection > `https://coldsnap.fr/` > **Test live URL**. If it
+       fails ("blocked", "403", "server error", "redirect"), that is the cause: send Claude
+       the screenshot. If it passes, click **Request indexing**, then do the same for `/en/`
+       and `/projets/`.
+2. [ ] Search Console > Pages: note the reason listed for each excluded page.
+3. [ ] Cloudflare dashboard > coldsnap.fr > Security > Bots: **Bot Fight Mode off**, and
+       under Security > Settings make sure verified bots are not challenged. Our API token
+       can't read these settings.
+4. [ ] Search Console > Sitemaps: submit `https://coldsnap.fr/sitemap.xml` (still open from
+       November).
+5. [ ] Bing Webmaster Tools (bing.com/webmasters): sign in, **Import from Google Search
+       Console** (one click, brings the site and sitemap), then URL Inspection on the home.
+6. [ ] Bing Places (bing.com/forbusiness): **Import from Google Business Profile**. A verified
+       Google profile verifies the Bing one at once. Use the France profile, not the
+       Netherlands one.
+7. [ ] Merge branch `seo/indexnow` (adds the IndexNow key file), then Claude pings IndexNow
+       with the whole sitemap so Bing and Yandex crawl every page.
+
+Why "coldsnap" alone doesn't find us: Google first has to have the site indexed. After that,
+the brand query needs a Google Business Profile in France with the site linked, plus a few
+sites linking to coldsnap.fr with the name ColdSnap (LinkedIn company page, Malt, Pages
+Jaunes, clients' credits pages, store developer pages). Ranking above Coldsnap the ice-cream
+company on a bare "coldsnap" search is unlikely; "coldsnap studio" or "coldsnap gamification"
+are realistic targets.
+
 Audit of 2026-11-06. Everything that could be done from the repo and the Cloudflare API is
 done and live (worker redeployed, site pushed). What is left needs your Google account or a
 decision.
