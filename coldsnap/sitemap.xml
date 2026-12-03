@@ -146,6 +146,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/maya/"/>
   </url>
   <url>
+    <loc>https://coldsnap.fr/projets/parrot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/parrot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/parrot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/parrot/"/>
+  </url>
+  <url>
+    <loc>https://coldsnap.fr/en/projects/parrot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/parrot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/parrot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/parrot/"/>
+  </url>
+  <url>
     <loc>https://coldsnap.fr/projets/spinlab/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>

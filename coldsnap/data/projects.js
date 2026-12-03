@@ -277,6 +277,83 @@ const COLDSNAP_ALL_PROJECTS = [
   // FLUTTER APPS
   // ============================================
   {
+    id: 'parrot',
+    category: 'Flutter Apps',
+    fit: ['app', 'public', 'school'],
+    type: 'Mobile App',
+    title: 'Parrot',
+    shortDescription: 'A rehearsal partner for actors: it reads the cues, listens to your lines and keeps your blocking',
+    description: 'Parrot helps actors learn their lines alone, whenever they like. Import the script as a PDF, pick your part, and Parrot plays everyone else: it reads the line before yours, then listens as you say yours and shows your words as they come. It also reads the whole play aloud like a podcast, turns your lines into cards, and keeps the blocking: a drawing of the stage with where everyone stands at each moment, plus the director\'s notes pinned to the right line. When the director rewrites a scene, search and edit the text in a few taps. Natural voices run on the phone, offline. No account, no ads, no tracking.',
+    icon: '🦜',
+    thumbnail: '/assets/projects/parrot/parrot-en-1-thumb.webp',
+    media: [
+      '/assets/projects/parrot/parrot-en-1.jpg',
+      '/assets/projects/parrot/parrot-en-2.jpg',
+      '/assets/projects/parrot/parrot-en-3.jpg',
+      '/assets/projects/parrot/parrot-en-4.jpg',
+      '/assets/projects/parrot/parrot-en-5.jpg',
+      '/assets/projects/parrot/parrot-en-6.jpg'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'Rehearsal: Parrot reads Juliet\'s cue, with the stage plan and a blocking note above',
+      'The play read aloud, with the current line highlighted and a director\'s note',
+      'Stage plan: positions with arrows showing each move, and the note for this moment',
+      'A card with Romeo\'s line in large type and Juliet\'s cue above it',
+      'Script editor: searching for a word, with the matching line framed',
+      'Home screen: pick up Romeo and Juliet where you left off'
+    ],
+    tech: ['Flutter', 'Riverpod', 'Speech recognition', 'On-device TTS (sherpa-onnx)', 'PDF parsing'],
+    features: [
+      'Import a script from a PDF; characters and lines are found automatically',
+      'Rehearse: Parrot gives the cue and checks your line as you speak',
+      'Prompt the next word or hear the whole line when you are stuck',
+      'Listen to the whole play like a podcast',
+      'Cards: your lines one by one, with the cue to place you',
+      'Blocking: draw the stage, props and everyone\'s position for each moment',
+      'Director\'s notes pinned to lines',
+      'Search, edit, add or remove lines and whole passages when the script changes',
+      'Natural offline voices; no account, no ads, no tracking'
+    ],
+    links: [
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.parrot', icon: 'fa-android', style: 'play-store', soon: true },
+      { label: 'App Store', href: 'https://apps.apple.com/', icon: 'fa-apple', style: 'app-store', soon: true }
+    ],
+    fr: {
+      alt: [
+        'Répétition : Parrot attend votre réplique, avec le plan de scène et la réplique de Chrysalde au-dessus',
+        'La pièce lue à voix haute, la réplique en cours encadrée',
+        'Plan de scène : placements avec des flèches pour chaque déplacement, et la note de ce moment',
+        'Une fiche avec la réplique d\'Arnolphe en grand, la réplique d\'avant au-dessus, et une note',
+        'Éditeur du texte : recherche d\'un mot, la réplique trouvée encadrée',
+        'Accueil : reprendre L\'École des femmes là où vous en étiez'
+      ],
+      type: 'App mobile',
+      shortDescription: 'Un partenaire de répétition pour comédiens : il donne la réplique, écoute la vôtre et garde vos placements',
+      description: 'Parrot aide les comédiens à apprendre leur texte seuls, quand ils veulent. Importez le PDF de la pièce, choisissez votre rôle, et Parrot joue tous les autres : il lit la réplique qui précède la vôtre, puis vous écoute et affiche vos mots au fur et à mesure. Il lit aussi toute la pièce à voix haute comme un podcast, met vos répliques en fiches et garde la mise en scène : un plan de la scène avec la place de chacun à chaque moment, et les notes du metteur en scène accrochées à la bonne réplique. Quand le texte change, cherchez et corrigez en quelques gestes. Des voix naturelles tournent sur le téléphone, hors ligne. Sans compte, sans publicité, sans suivi.',
+      thumbnail: '/assets/projects/parrot/parrot-fr-1-thumb.webp',
+      media: [
+        '/assets/projects/parrot/parrot-fr-1.jpg',
+        '/assets/projects/parrot/parrot-fr-2.jpg',
+        '/assets/projects/parrot/parrot-fr-3.jpg',
+        '/assets/projects/parrot/parrot-fr-4.jpg',
+        '/assets/projects/parrot/parrot-fr-5.jpg',
+        '/assets/projects/parrot/parrot-fr-6.jpg'
+      ],
+      features: [
+        'Import du texte depuis un PDF ; personnages et répliques trouvés automatiquement',
+        'Répéter : Parrot donne la réplique et vérifie la vôtre pendant que vous parlez',
+        'Souffler le mot suivant ou entendre toute la réplique en cas de trou',
+        'Écouter toute la pièce comme un podcast',
+        'Fiches : vos répliques une par une, avec la réplique d\'avant pour vous situer',
+        'Mise en scène : dessiner la scène, les objets et la place de chacun à chaque moment',
+        'Notes du metteur en scène accrochées aux répliques',
+        'Chercher, modifier, ajouter ou supprimer des répliques et des passages entiers quand le texte change',
+        'Voix naturelles hors ligne ; sans compte, sans publicité, sans suivi'
+      ]
+    }
+  },
+  {
     id: 'spinlab',
     category: 'Flutter Apps',
     fit: ['app', 'web', 'company'],
