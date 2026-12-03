@@ -1306,14 +1306,14 @@ const COLDSNAP_ALL_PROJECTS = [
     thumbnail: '/assets/projects/cropodile/cropodile-1-thumb.webp',
     media: [
       '/assets/projects/cropodile/cropodile-1.png',
-      '/assets/projects/cropodile/cropodile-settings-dark-5.png',
-      '/assets/projects/cropodile/cropodile-settings-light-5.png',
+      '/assets/projects/cropodile/cropodile-settings-dark-6.png',
+      '/assets/projects/cropodile/cropodile-settings-light-6.png',
       '/assets/projects/cropodile/cropodile-toast-snap.png',
       '/assets/projects/cropodile/cropodile-toast-text.png',
       '/assets/projects/cropodile/cropodile-color-picker.png',
       '/assets/projects/cropodile/cropodile-toast-color.png',
-      '/assets/projects/cropodile/cropodile-color-window.png',
-      '/assets/projects/cropodile/cropodile-toast-update.png'
+      '/assets/projects/cropodile/cropodile-color-window-2.png',
+      '/assets/projects/cropodile/cropodile-toast-update-2.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
