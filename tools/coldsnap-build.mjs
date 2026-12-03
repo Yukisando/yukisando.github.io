@@ -441,8 +441,10 @@ function projectPage(project, lang) {
           <a href="${escapeAttr(m.full)}" target="_blank" rel="noopener"><img src="${escapeAttr(m.view)}"${srcsetAttr(m.view, shotClass(m.view).includes('wide') ? '(max-width: 600px) 100vw, 560px' : '(max-width: 600px) 100vw, 280px')} alt="${escapeAttr(m.alt)}"${sizeAttrs(m.view)}${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async"></a>
         </figure>`).join('');
   const links = (project.links || []).map(link => {
-    const external = !link.href.startsWith('mailto:');
+    const external = !link.copy && !link.href.startsWith('mailto:');
     const label = lang === 'fr' && link.labelFr ? link.labelFr : link.label;
+    if (link.copy) return `
+          <button type="button" class="modal-link ${link.style || (link.secondary ? 'secondary' : '')}" data-copy="${escapeAttr(link.copy)}" data-copied="${escapeAttr(lang === 'fr' && link.copiedFr ? link.copiedFr : (link.copied || ''))}" title="${escapeAttr(link.copy)}"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> ${escapeText(label)}</button>`;
     if (link.soon) return `
           <span class="modal-link ${link.style || ''} soon" aria-disabled="true">${link.icon ? icon(link.icon) + ' ' : ''}${escapeText(label)} <small class="soon-tag">${lang === 'fr' ? 'bientôt' : 'soon'}</small></span>`;
     return `

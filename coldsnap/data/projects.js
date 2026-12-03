@@ -28,6 +28,7 @@
  *   ],
  *   links: [                            // Optional: Action buttons in the viewer
  *     { label: 'Play Now', href: 'https://...', icon: 'fa-play' },
+ *     { label: 'Copy URL', copy: 'text to copy', copied: 'toast after copying' },  // copy button (labelFr, copiedFr too)
  *     { label: 'GitHub', href: 'https://...', icon: 'fa-github' }
  *   ],
  *   featured: true,                     // Optional: the project the viewer opens on
@@ -1552,7 +1553,13 @@ const COLDSNAP_ALL_PROJECTS = [
       'Automatic semantic versioning from commit titles'
     ],
     links: [
-      { label: 'GitHub', href: 'https://github.com/Yukisando/com.coldsnap.utilities', icon: 'fa-github' }
+      {
+        label: 'Copy the Unity install URL', labelFr: "Copier l'URL d'installation Unity",
+        copy: 'https://github.com/Yukisando/com.coldsnap.utilities.git',
+        copied: 'URL copied. In Unity: Package Manager, + button, "Install package from git URL", then paste.',
+        copiedFr: 'URL copiée. Dans Unity : Package Manager, bouton +, « Install package from git URL », puis collez.'
+      },
+      { label: 'GitHub', href: 'https://github.com/Yukisando/com.coldsnap.utilities', icon: 'fa-github', secondary: true }
     ],
     fr: {
       alt: [

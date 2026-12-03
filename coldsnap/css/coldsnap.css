@@ -4225,3 +4225,12 @@ html[lang="en"] .legal-page [lang="fr"]:not([data-lang]) { display: none; }
   .helper-launch__quest { translate: none; }
   .helper__typing { animation: none; }
 }
+
+/* Copy buttons in the project links (data/projects.js `copy`) */
+button.modal-link {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+button.modal-link.secondary { border: 2px solid var(--blue); }

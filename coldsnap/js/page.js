@@ -21,3 +21,25 @@
   toggle.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
 })();
+
+// Copy buttons (links with `copy` in data/projects.js): copy the text, then say what to do with it.
+// Same code in js/coldsnap.js and js/page.js.
+document.addEventListener('click', async e => {
+  const btn = e.target.closest && e.target.closest('[data-copy]');
+  if (!btn) return;
+  const text = btn.getAttribute('data-copy');
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (_) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+    ta.remove();
+  }
+  const el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = ok ? (btn.getAttribute('data-copied') || text) : text;
+  el.classList.add('is-visible');
+  clearTimeout(el._copyTimer);
+  el._copyTimer = setTimeout(() => el.classList.remove('is-visible'), 6000);
+});

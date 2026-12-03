@@ -14,6 +14,19 @@ function icon(name, extra = '') {
 }
 
 // Privacy policies and other /apps/ pages live on nathandecastro.com, not coldsnap.fr.
+// A link with `copy` is a button that copies its text and shows `copied` in the toast
+// (the Unity package's git URL). The icon is inline so a cached icons.svg can't hide it.
+const COPY_ICON = '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>';
+function copyButtonHTML(link) {
+  const fr = i18n.lang === 'fr';
+  return `
+      <button type="button" class="modal-link ${link.style || (link.secondary ? 'secondary' : '')}" data-copy="${escapeAttr(link.copy)}" data-copied="${escapeAttr(fr && link.copiedFr ? link.copiedFr : (link.copied || ''))}" title="${escapeAttr(link.copy)}">
+        ${COPY_ICON}
+        ${fr && link.labelFr ? link.labelFr : link.label}
+      </button>
+    `;
+}
+
 function resolveHref(href) {
   return href.startsWith('/apps/') ? 'https://nathandecastro.com' + href : href;
 }
@@ -393,6 +406,7 @@ function openModal(projectRef, fromCard) {
     linksHTML = `
       <div class="modal-links">
         ${project.links.map(link => {
+    if (link.copy) return copyButtonHTML(link);
     if (link.soon) {
       return `
       <span class="modal-link ${link.style || ''} soon" aria-disabled="true">
@@ -757,6 +771,7 @@ function renderViewer() {
 
   const features = field('features');
   const links = (project.links || []).map(link => {
+    if (link.copy) return copyButtonHTML(link);
     if (link.soon) {
       return `
       <span class="modal-link ${link.style || ''} soon" aria-disabled="true">
@@ -1977,4 +1992,26 @@ document.addEventListener('DOMContentLoaded', () => {
     renderFilters();
     renderWork();
   });
+});
+
+// Copy buttons (links with `copy` in data/projects.js): copy the text, then say what to do with it.
+// Same code in js/coldsnap.js and js/page.js.
+document.addEventListener('click', async e => {
+  const btn = e.target.closest && e.target.closest('[data-copy]');
+  if (!btn) return;
+  const text = btn.getAttribute('data-copy');
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (_) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+    ta.remove();
+  }
+  const el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = ok ? (btn.getAttribute('data-copied') || text) : text;
+  el.classList.add('is-visible');
+  clearTimeout(el._copyTimer);
+  el._copyTimer = setTimeout(() => el.classList.remove('is-visible'), 6000);
 });
