@@ -31,6 +31,7 @@
  *     { label: 'Copy URL', copy: 'text to copy', copied: 'toast after copying' },  // copy button (labelFr, copiedFr too)
  *     { label: 'GitHub', href: 'https://...', icon: 'fa-github' }
  *   ],
+ *   related: ['other-id'],              // Optional: linked projects, shown first in Related projects (the app's other half, say)
  *   featured: true,                     // Optional: the project the viewer opens on
  *   coinSlot: 'https://...',            // Optional: shows a coin to drag into a slot, which opens this address (js/arcade-coin.js)
  *   fr: {                               // Optional: French text; any field missing here falls back to English
@@ -1230,68 +1231,135 @@ const COLDSNAP_ALL_PROJECTS = [
     }
   },
   {
-    id: 'sharekm',
+    id: 'keywee',
     category: 'Open Source',
     type: 'Windows App',
-    title: 'ShareKM',
-    shortDescription: 'Share one keyboard and mouse between two Windows PCs, with encrypted pairing and shared clipboard',
-    description: 'A tiny Windows tray app that lets one keyboard and mouse control two PCs on the same network, with clipboard text shared both ways. One hotkey switches which PC you are on. It finds the other PC by itself, pairs with a passphrase and encrypts everything it sends (AES-256-GCM), and can optionally run as administrator to control elevated windows. A single self-contained exe: no install, no account, no PowerToys. Free for non-commercial use, with the source on GitHub.',
-    icon: '⌨️',
-    thumbnail: '/assets/projects/sharekm/sharekm-settings-thumb.webp',
+    title: 'Keywee',
+    related: ['keywee-android'],
+    shortDescription: 'Share one keyboard, mouse and clipboard between two Windows PCs and your Android phone, encrypted',
+    description: 'A tiny Windows tray app that lets one keyboard and mouse control two PCs on the same network, with the clipboard (text and pictures) shared both ways. One hotkey switches which PC you are on. It finds the other PC by itself, pairs with a passphrase and encrypts everything it sends (AES-256-GCM), and can optionally run as administrator to control elevated windows.\n\nSince version 2, your Android phone joins in: scan a QR code in the Settings and the Keywee Android app becomes a touchpad, keyboard and shared clipboard for every paired PC.\n\nA single self-contained exe: no install, no account, no PowerToys. It updates itself. Keywee was called ShareKM until version 1.5; ShareKM PCs update to Keywee by themselves. Free for non-commercial use, with the source on GitHub.',
+    icon: '🥝',
+    thumbnail: '/assets/projects/keywee/keywee-settings-thumb.webp',
     media: [
-      '/assets/projects/sharekm/sharekm-settings-dark.png',
-      '/assets/projects/sharekm/sharekm-settings-light.png',
-      '/assets/projects/sharekm/sharekm-toast-connected.png',
-      '/assets/projects/sharekm/sharekm-toast-update.png',
+      '/assets/projects/keywee/keywee-settings-dark.png',
+      '/assets/projects/keywee/keywee-settings-light.png',
+      '/assets/projects/keywee/keywee-toast-connected.png',
+      '/assets/projects/keywee/keywee-toast-phone.png',
       '/assets/projects/sharekm/sharekm-3.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'ShareKM settings in dark mode: connected to a laptop, the other computers on the network, encryption and general settings',
-      'ShareKM settings in light mode with the same connection, security and general settings',
-      'A ShareKM card in the corner of the screen: connected (encrypted) to the laptop, press Scroll Lock to switch',
-      'An Update available card in the corner of the screen: click it to update ShareKM',
-      'Warning dialog before running ShareKM as administrator'
+      'Keywee settings in dark mode: connected to a laptop, the other computers on the network, a paired phone, encryption and general settings',
+      'Keywee settings in light mode with the same connection, phone, security and general settings',
+      'A Keywee card in the corner of the screen: connected (encrypted) to the laptop, press Scroll Lock to switch',
+      'A Keywee card in the corner of the screen: a Galaxy S24 can now use this PC\'s mouse, keyboard and clipboard',
+      'Warning dialog before running the app as administrator'
     ],
     tech: ['C#', '.NET', 'WinForms', 'Win32 hooks', 'AES-GCM'],
     features: [
       'One hotkey to switch control between your PCs (rebindable with a Record button)',
-      'Finds other PCs running ShareKM on the network automatically',
+      'Finds other PCs running Keywee on the network automatically',
       'Passphrase pairing with AES-256-GCM encryption on the link',
-      'Clipboard text shared in both directions',
+      'Clipboard shared in both directions: text and pictures',
+      'Pair an Android phone with a QR code: touchpad, keyboard and clipboard for your PCs',
+      'Screen edges glow and a soft sound plays on the PC you switch to',
       'Adjustable mouse update rate (60-1000 Hz)',
       'Optional administrator mode to control elevated windows',
       'Windows 11 style settings window, follows light and dark mode, an (i) next to each section explains it',
-      'Small cards in the corner tell you when you connect or switch PCs',
       'Updates itself: an Update available card appears, one click installs the new version',
       'Single self-contained exe, starts with Windows'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/ShareKM/releases/latest', icon: 'fa-download' },
-      { label: 'GitHub', href: 'https://github.com/Yukisando/ShareKM', icon: 'fa-github', secondary: true }
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/Keywee/releases/latest', icon: 'fa-download' },
+      { label: 'GitHub', href: 'https://github.com/Yukisando/Keywee', icon: 'fa-github', secondary: true }
     ],
     fr: {
       alt: [
-        'Réglages de ShareKM en mode sombre : connecté à un portable, les autres ordinateurs du réseau, chiffrement et réglages généraux',
-        'Réglages de ShareKM en mode clair avec les mêmes réglages de connexion, de sécurité et généraux',
-        'Une carte ShareKM dans le coin de l\'écran : connecté (chiffré) au portable, Arrêt défil pour basculer',
-        'Une carte Mise à jour disponible dans le coin de l\'écran : un clic met ShareKM à jour',
-        'Avertissement avant de lancer ShareKM en administrateur'
+        'Réglages de Keywee en mode sombre : connecté à un portable, les autres ordinateurs du réseau, un téléphone appairé, chiffrement et réglages généraux',
+        'Réglages de Keywee en mode clair avec les mêmes réglages de connexion, de téléphone, de sécurité et généraux',
+        'Une carte Keywee dans le coin de l\'écran : connecté (chiffré) au portable, Arrêt défil pour basculer',
+        'Une carte Keywee dans le coin de l\'écran : un Galaxy S24 peut maintenant utiliser la souris, le clavier et le presse-papiers de ce PC',
+        'Avertissement avant de lancer l\'app en administrateur'
       ],
       type: 'App Windows',
-      shortDescription: 'Partagez un clavier et une souris entre deux PC Windows, avec appairage chiffré et presse-papiers partagé',
-      description: 'Une petite app Windows dans la barre système qui permet de piloter deux PC du même réseau avec un seul clavier et une seule souris, avec le texte du presse-papiers partagé dans les deux sens. Un raccourci clavier suffit pour passer d\'un PC à l\'autre. Elle trouve l\'autre PC toute seule, s\'appaire avec une phrase secrète et chiffre tout ce qu\'elle envoie (AES-256-GCM), et peut tourner en administrateur pour piloter les fenêtres élevées. Un seul exécutable autonome : sans installation, sans compte, sans PowerToys. Gratuit pour un usage non commercial, code source sur GitHub.',
+      shortDescription: 'Partagez un clavier, une souris et le presse-papiers entre deux PC Windows et votre téléphone Android, en chiffré',
+      description: 'Une petite app Windows dans la barre système qui permet de piloter deux PC du même réseau avec un seul clavier et une seule souris, avec le presse-papiers (texte et images) partagé dans les deux sens. Un raccourci clavier suffit pour passer d\'un PC à l\'autre. Elle trouve l\'autre PC toute seule, s\'appaire avec une phrase secrète et chiffre tout ce qu\'elle envoie (AES-256-GCM), et peut tourner en administrateur pour piloter les fenêtres élevées.\n\nDepuis la version 2, votre téléphone Android s\'y ajoute : scannez un QR code dans les réglages et l\'app Android Keywee devient pavé tactile, clavier et presse-papiers partagé pour chaque PC appairé.\n\nUn seul exécutable autonome : sans installation, sans compte, sans PowerToys. Elle se met à jour toute seule. Keywee s\'appelait ShareKM jusqu\'à la version 1.5 ; les PC sous ShareKM passent à Keywee tout seuls. Gratuit pour un usage non commercial, code source sur GitHub.',
       features: [
         'Un raccourci pour passer d\'un PC à l\'autre (modifiable avec un bouton Enregistrer)',
-        'Détecte automatiquement les autres PC qui font tourner ShareKM sur le réseau',
+        'Détecte automatiquement les autres PC qui font tourner Keywee sur le réseau',
         'Appairage par phrase secrète et chiffrement AES-256-GCM du lien',
-        'Texte du presse-papiers partagé dans les deux sens',
+        'Presse-papiers partagé dans les deux sens : texte et images',
+        'Appairez un téléphone Android avec un QR code : pavé tactile, clavier et presse-papiers pour vos PC',
+        'Les bords de l\'écran s\'allument et un son doux se joue sur le PC où vous passez',
         'Fréquence de mise à jour de la souris réglable (60 à 1000 Hz)',
         'Mode administrateur facultatif pour piloter les fenêtres élevées',
         'Fenêtre de réglages style Windows 11, thème clair et sombre, un (i) à côté de chaque section l\'explique',
-        'De petites cartes dans le coin vous préviennent quand vous vous connectez ou changez de PC',
         'Se met à jour toute seule : une carte Mise à jour disponible apparaît, un clic installe la nouvelle version',
         'Un seul exécutable autonome, démarrage avec Windows'
+      ]
+    }
+  },
+  {
+    id: 'keywee-android',
+    category: 'Open Source',
+    type: 'Android App',
+    title: 'Keywee Android',
+    related: ['keywee'],
+    shortDescription: 'Your phone as a remote for your PCs: touchpad, keyboard, media keys and shared clipboard, with its own keyboard',
+    description: 'The phone side of Keywee. Pair it with a PC running Keywee for Windows by scanning a QR code, and the phone becomes a remote for that PC: a touchpad (tap to click, two fingers to scroll or right-click, double-tap and hold to drag), typing in any language with emoji, and a panel of keys the phone has not got: Esc, Tab, arrows, Home and End, Ctrl, Alt, Shift and Win combinations, play/pause and volume. With several PCs, tap one at the top to drive it.\n\nThe clipboard is shared with every paired PC: copy on a PC and paste on the phone, and the other way around, text and pictures. Android only lets the keyboard in use read the clipboard in the background, so the app comes with its own keyboard, the Keywee keyboard: with it, everything you copy on the phone reaches your PCs by itself, and your last copies sit above the keys, one tap to paste. It also does glide typing in French and English, autocorrect that learns your words, dictation, emoji and your own text shortcuts on a long press of the space bar.\n\nSame passphrase and AES-256-GCM encryption as the PCs, no account, no cloud. Installed from GitHub, it updates itself. Free for non-commercial use, with the source on GitHub.',
+    icon: '🥝',
+    thumbnail: '/assets/projects/keywee-android/keywee-android-thumb.webp',
+    media: [
+      '/assets/projects/keywee-android/keywee-android-keys.png',
+      '/assets/projects/keywee-android/keywee-android-type.png',
+      '/assets/projects/keywee-android/keywee-android-touchpad.png',
+      '/assets/projects/keywee-android/keywee-android-settings.png'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'Keywee on a phone, connected to a PC: the touchpad, Left and Right buttons, and a panel of PC keys (Esc, Tab, Ctrl, Alt, Shift, Win, arrows, Home, End, Delete, play/pause, volume, Enter)',
+      'Keywee typing to the PC with the Keywee keyboard open: the last copied link above the keys, a microphone for dictation, a QWERTZ layout with symbols on each key',
+      'The Keywee touchpad connected to a PC, with tips: glide to move, tap to click, two fingers to scroll or right-click, double-tap and hold to drag',
+      'Keywee settings on the phone: pointer speed, natural scrolling, connect when the phone starts, clipboard and Keywee keyboard explained'
+    ],
+    tech: ['Flutter', 'Dart', 'Kotlin', 'Android IME', 'AES-GCM'],
+    features: [
+      'Touchpad: glide, tap to click, two fingers to scroll or right-click, double-tap and hold to drag',
+      'Type on the PC in any language, emoji too',
+      'PC keys on the phone: Esc, Tab, arrows, Home/End, Delete, Ctrl/Alt/Shift/Win combinations, play/pause and volume',
+      'Drive several PCs: tap one at the top to switch',
+      'Clipboard shared both ways with every paired PC: text and pictures',
+      'The Keywee keyboard: phone copies reach your PCs by themselves, last copies one tap away',
+      'Glide typing in French and English, autocorrect that learns your words, with undo',
+      'Dictation in French and English, emoji panel, your own shortcuts on a long press of the space bar',
+      'Pairing by QR code, AES-256-GCM encryption, no account',
+      'Updates itself from GitHub'
+    ],
+    links: [
+      { label: 'Download the APK', labelFr: 'Télécharger l\'APK', href: 'https://github.com/Yukisando/Keywee/releases/latest/download/keywee.apk', icon: 'fa-android' },
+      { label: 'GitHub', href: 'https://github.com/Yukisando/Keywee', icon: 'fa-github', secondary: true }
+    ],
+    fr: {
+      alt: [
+        'Keywee sur un téléphone, connecté à un PC : le pavé tactile, les boutons Gauche et Droite, et un panneau de touches de PC (Échap, Tab, Ctrl, Alt, Maj, Win, flèches, Début, Fin, Suppr, lecture/pause, volume, Entrée)',
+        'Keywee qui tape sur le PC avec le clavier Keywee ouvert : le dernier lien copié au-dessus des touches, un micro pour la dictée, une disposition QWERTZ avec des symboles sur chaque touche',
+        'Le pavé tactile Keywee connecté à un PC, avec les gestes : glisser pour déplacer, toucher pour cliquer, deux doigts pour défiler ou faire un clic droit, double-toucher et maintenir pour glisser-déposer',
+        'Les réglages de Keywee sur le téléphone : vitesse du pointeur, défilement naturel, connexion au démarrage, presse-papiers et clavier Keywee expliqués'
+      ],
+      type: 'App Android',
+      shortDescription: 'Votre téléphone comme télécommande pour vos PC : pavé tactile, clavier, touches multimédia et presse-papiers partagé, avec son propre clavier',
+      description: 'Le côté téléphone de Keywee. Appairez-le à un PC qui fait tourner Keywee pour Windows en scannant un QR code, et le téléphone devient une télécommande pour ce PC : un pavé tactile (toucher pour cliquer, deux doigts pour défiler ou faire un clic droit, double-toucher et maintenir pour glisser-déposer), la saisie dans toutes les langues avec les emoji, et un panneau des touches qu\'un téléphone n\'a pas : Échap, Tab, flèches, Début et Fin, combinaisons Ctrl, Alt, Maj et Win, lecture/pause et volume. Avec plusieurs PC, touchez-en un en haut pour le piloter.\n\nLe presse-papiers est partagé avec chaque PC appairé : copiez sur un PC et collez sur le téléphone, et inversement, texte et images. Android ne laisse que le clavier en cours d\'utilisation lire le presse-papiers en arrière-plan, alors l\'app a son propre clavier, le clavier Keywee : avec lui, tout ce que vous copiez sur le téléphone arrive sur vos PC tout seul, et vos dernières copies sont au-dessus des touches, un toucher pour coller. Il fait aussi la saisie par glissement en français et en anglais, une correction automatique qui apprend vos mots, la dictée, les emoji et vos propres raccourcis texte par un appui long sur la barre d\'espace.\n\nMême phrase secrète et même chiffrement AES-256-GCM que les PC, sans compte, sans cloud. Installée depuis GitHub, elle se met à jour toute seule. Gratuit pour un usage non commercial, code source sur GitHub.',
+      features: [
+        'Pavé tactile : glisser, toucher pour cliquer, deux doigts pour défiler ou faire un clic droit, double-toucher et maintenir pour glisser-déposer',
+        'Tapez sur le PC dans toutes les langues, emoji compris',
+        'Les touches du PC sur le téléphone : Échap, Tab, flèches, Début/Fin, Suppr, combinaisons Ctrl/Alt/Maj/Win, lecture/pause et volume',
+        'Pilotez plusieurs PC : touchez-en un en haut pour changer',
+        'Presse-papiers partagé dans les deux sens avec chaque PC appairé : texte et images',
+        'Le clavier Keywee : les copies du téléphone arrivent sur vos PC toutes seules, les dernières copies à un toucher',
+        'Saisie par glissement en français et en anglais, correction automatique qui apprend vos mots, avec annulation',
+        'Dictée en français et en anglais, panneau d\'emoji, vos propres raccourcis par appui long sur la barre d\'espace',
+        'Appairage par QR code, chiffrement AES-256-GCM, sans compte',
+        'Se met à jour toute seule depuis GitHub'
       ]
     }
   },

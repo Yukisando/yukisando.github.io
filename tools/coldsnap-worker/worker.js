@@ -52,6 +52,9 @@ const CSP = [
   "object-src 'none'",
 ].join('; ');
 
+// Old project ids -> new ones (ShareKM became Keywee on 2026-12-03).
+const RENAMED_PROJECTS = { sharekm: 'keywee' };
+
 export default {
   async fetch(request, env) {
     if (env.CANONICAL_HOST) CANONICAL_HOST = env.CANONICAL_HOST;
@@ -94,6 +97,12 @@ export default {
       const target = (english ? '/en/projects/' : '/projets/') + (rest ? rest + '/' : '');
       if (target !== url.pathname) {
         url.pathname = target;
+        return Response.redirect(url.toString(), 301);
+      }
+      // Renamed projects keep their old address working.
+      const renamed = RENAMED_PROJECTS[rest];
+      if (renamed) {
+        url.pathname = (english ? '/en/projects/' : '/projets/') + renamed + '/';
         return Response.redirect(url.toString(), 301);
       }
     }
