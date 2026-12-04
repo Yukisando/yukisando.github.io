@@ -418,20 +418,36 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/grapple-groove/"/>
   </url>
   <url>
-    <loc>https://coldsnap.fr/projets/sharekm/</loc>
+    <loc>https://coldsnap.fr/projets/keywee/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/sharekm/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/sharekm/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/sharekm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/keywee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/keywee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/keywee/"/>
   </url>
   <url>
-    <loc>https://coldsnap.fr/en/projects/sharekm/</loc>
+    <loc>https://coldsnap.fr/en/projects/keywee/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/sharekm/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/sharekm/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/sharekm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/keywee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/keywee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/keywee/"/>
+  </url>
+  <url>
+    <loc>https://coldsnap.fr/projets/keywee-android/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/keywee-android/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/keywee-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/keywee-android/"/>
+  </url>
+  <url>
+    <loc>https://coldsnap.fr/en/projects/keywee-android/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/keywee-android/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/keywee-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/keywee-android/"/>
   </url>
   <url>
     <loc>https://coldsnap.fr/projets/cropodile/</loc>

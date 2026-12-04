@@ -380,9 +380,11 @@ function projectItem(p, lang) {
           </li>`;
 }
 
-// Up to three projects that share a service with this one (else its category), in list order.
+// Up to three projects: the ones it names in `related` first (its other half, say), then those
+// that share a service with it (else its category), in list order.
 function relatedProjects(project) {
-  const pool = servicesOf(project).flatMap(sv => sv.projects).map(id => PROJECTS.find(p => p.id === id));
+  const linked = (project.related || []).map(id => PROJECTS.find(p => p.id === id)).filter(Boolean);
+  const pool = [...linked, ...servicesOf(project).flatMap(sv => sv.projects).map(id => PROJECTS.find(p => p.id === id))];
   const sameCategory = PROJECTS.filter(p => p.category === project.category);
   const picked = [];
   for (const p of [...pool, ...sameCategory]) {
