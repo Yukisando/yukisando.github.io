@@ -1446,6 +1446,62 @@ const COLDSNAP_ALL_PROJECTS = [
     }
   },
   {
+    id: 'casa',
+    category: 'Flutter Apps',
+    type: 'Android App',
+    title: 'Casa',
+    shortDescription: 'An Android home screen with a live wallpaper that follows your steps and the real sky, and Home Assistant built in',
+    description: 'Casa replaces the home screen on an Android phone, without root and without touching the system, so banking apps keep working. Pages and a dock without labels, any app\'s widgets, a search bar that opens apps or searches the web, and a quick ring on any icon: swipe from an icon and up to eight more apps open around your finger.\n\nThe wallpaper is drawn live. Trail is a valley with hills and a forest, Lighthouse a rock island at sea, Fairy tree a painted storybook valley. The sun rises and sets at the real times, the moon shows its real phase, the weather is the weather outside, and your steps of the day fill the scene: hot air balloons take off, boats reach the jetty, fairies come out, one more for each part of your goal.\n\nHome Assistant tiles are drawn by Casa itself: tap a light to switch it, drag up or down for its brightness, the music tile shows the song and drags the volume, a computer tile wakes the PC and asks before shutting it down. The whole set-up exports to one file, to keep a copy or to set up another phone the same way. Casa updates itself.',
+    icon: '🏡',
+    thumbnail: '/assets/projects/casa/casa-thumb.webp',
+    media: [
+      '/assets/projects/casa/casa-trail.png',
+      '/assets/projects/casa/casa-tiles.png'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'Casa\'s home screen on a phone: the Trail wallpaper at sunset, hot air balloons among the clouds over green hills and a forest, the sun\'s rays behind the hills, a few app icons, the search bar and the dock',
+      'Home Assistant tiles in Casa: Francis (a computer), TV, Resync speakers, three room lights, the music tile showing the paused song and a heater on a 20 minute timer'
+    ],
+    tech: ['Kotlin', 'Jetpack Compose', 'Android live wallpaper', 'Home Assistant', 'Health Connect'],
+    features: [
+      'Home pages and a dock, drag and drop with a preview of where the app lands',
+      'Quick ring: swipe from an icon to reach up to eight more apps',
+      'Any app\'s widgets, plus Home Assistant tiles drawn by Casa (lights, plugs, scenes, TV, computer, music with volume)',
+      'Live wallpapers that follow the real sun, moon and weather',
+      'Your steps of the day fill the scene, from Health Connect or the phone\'s own step counter',
+      'Search bar: apps as you type, Enter searches the web',
+      'Gestures on empty space: drawer, notifications, lock, any app',
+      'Export and import the whole set-up in one file',
+      'No root, nothing changed in the system: banking apps keep working',
+      'Updates itself'
+    ],
+    links: [
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/casa-releases', icon: 'fa-download' }
+    ],
+    fr: {
+      alt: [
+        'L\'écran d\'accueil de Casa sur un téléphone : le fond d\'écran Trail au coucher du soleil, des montgolfières entre les nuages au-dessus de collines vertes et d\'une forêt, les rayons du soleil derrière les collines, quelques icônes, la barre de recherche et le dock',
+        'Les tuiles Home Assistant dans Casa : Francis (un ordinateur), la TV, la resynchronisation des enceintes, trois lumières de pièces, la tuile musique avec la chanson en pause et un chauffage sur minuterie de 20 minutes'
+      ],
+      type: 'App Android',
+      shortDescription: 'Un écran d\'accueil Android avec un fond d\'écran vivant qui suit vos pas et le vrai ciel, et Home Assistant intégré',
+      description: 'Casa remplace l\'écran d\'accueil d\'un téléphone Android, sans root et sans toucher au système : les apps bancaires continuent de marcher. Des pages et un dock sans libellés, les widgets de n\'importe quelle app, une barre de recherche qui ouvre les apps ou cherche sur le web, et un anneau rapide sur chaque icône : on glisse depuis une icône et jusqu\'à huit autres apps apparaissent autour du doigt.\n\nLe fond d\'écran est dessiné en direct. Trail est une vallée avec des collines et une forêt, Lighthouse une île rocheuse en pleine mer, Fairy tree une vallée peinte comme un livre d\'images. Le soleil se lève et se couche aux vraies heures, la lune montre sa vraie phase, la météo est celle du dehors, et vos pas du jour remplissent la scène : des montgolfières décollent, des bateaux rejoignent la jetée, des fées sortent, une de plus pour chaque part de votre objectif.\n\nLes tuiles Home Assistant sont dessinées par Casa : un appui allume une lumière, on glisse vers le haut ou le bas pour sa luminosité, la tuile musique montre la chanson et règle le volume, une tuile ordinateur réveille le PC et demande avant de l\'éteindre. Toute la configuration s\'exporte dans un fichier, pour en garder une copie ou préparer un autre téléphone à l\'identique. Casa se met à jour tout seul.',
+      features: [
+        'Pages d\'accueil et dock, glisser-déposer avec un aperçu de l\'endroit où l\'app atterrit',
+        'Anneau rapide : on glisse depuis une icône pour atteindre jusqu\'à huit autres apps',
+        'Les widgets de n\'importe quelle app, et des tuiles Home Assistant dessinées par Casa (lumières, prises, scènes, TV, ordinateur, musique avec volume)',
+        'Fonds d\'écran vivants qui suivent le vrai soleil, la lune et la météo',
+        'Vos pas du jour remplissent la scène, depuis Health Connect ou le podomètre du téléphone',
+        'Barre de recherche : les apps pendant la frappe, Entrée cherche sur le web',
+        'Gestes sur l\'espace vide : tiroir d\'apps, notifications, verrouillage, n\'importe quelle app',
+        'Export et import de toute la configuration dans un fichier',
+        'Sans root, rien de changé dans le système : les apps bancaires continuent de marcher',
+        'Se met à jour tout seul'
+      ]
+    }
+  },
+  {
     id: 'waddonsync',
     category: 'Open Source',
     type: 'Desktop App',
