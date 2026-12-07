@@ -37,7 +37,7 @@
   <link rel="icon" href="/favicon.ico?v=20261028a" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20261028a" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261104a" />
-  <link rel="preload" href="/fonts/Cooldown-var.woff2?v=20261120d" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Cooldown-web.woff2?v=20261207a" as="font" type="font/woff2" crossorigin>
 
   <link href="/css/coldsnap.min.css?v={{css_version}}" rel="stylesheet">
 
@@ -449,19 +449,17 @@
   <button type="button" class="helper-launch" id="helperLaunch" aria-expanded="false" aria-controls="helper"><span class="helper-launch__bubble"><span data-i18n="helper.launch">Something in mind?</span> <span class="helper-launch__sub" data-i18n="helper.launchSub">Let's get you started</span></span><svg class="helper-launch__quest" viewBox="0 0 24 36" aria-hidden="true"><defs><linearGradient id="questGold" x1="0" y1="2" x2="0" y2="34" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff46a"/><stop offset="0.5" stop-color="#ffcc12"/><stop offset="1" stop-color="#f28a00"/></linearGradient></defs><path d="M5.5 10.5C5.5 4 18.5 3 18.5 10.5c0 5-6.5 5.5-6.5 11" fill="none" stroke="#4a2600" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10.5C5.5 4 18.5 3 18.5 10.5c0 5-6.5 5.5-6.5 11" fill="none" stroke="url(#questGold)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="30.5" r="3.9" fill="url(#questGold)" stroke="#4a2600" stroke-width="1.5"/></svg><span class="helper-launch__avatar"><img src="/assets/coldsnap-logo.webp" alt="" class="helper-launch__wizard" width="56" height="56"></span></button>
 
 
-  <!-- i18n runs synchronously so translated text is in place before first paint -->
-  <script src="/js/i18n-strings.js?v=20261116a"></script>
-  <script src="/js/i18n.js?v=20261106a"></script>
+  <!-- The build already wrote the page's text in its language, so i18n waits with the rest (defer keeps the order). -->
+  <script src="/js/i18n-strings.js?v=20261116a" defer></script>
+  <script src="/js/i18n.js?v=20261106a" defer></script>
   <script src="/data/projects.min.js?v={{projects_js_version}}" defer></script>
   <script src="/data/viewer-data.js?v={{viewer_data_version}}" defer></script>
   <script src="/js/coldsnap.min.js?v={{coldsnap_js_version}}" defer></script>
   <script src="/js/hero-hook.js?v=20261111a" defer></script>
   <script src="/js/contact.js?v=20261110b" defer></script>
-  <script src="/js/car-physics.js?v=20261028a" defer></script>
-  <script src="/js/drive.js?v=20261112a" defer></script>
   <script src="/js/secrets.js?v=20261120a" data-site="coldsnap" defer></script>
-  <script src="/js/easter-eggs.js?v=20261110a" defer></script>
-  <script src="/js/arcade-coin.js?v=20261110a" defer></script>
+  <!-- Easter eggs, drive mode and the arcade coin: loaded once the page is idle (js/later.js), off the first load. -->
+  <script src="/js/later.js?v=20261207a" data-load="/js/car-physics.js?v=20261028a /js/drive.js?v=20261112a /js/easter-eggs.js?v=20261110a /js/arcade-coin.js?v=20261110a" defer></script>
 </body>
 
 </html>
