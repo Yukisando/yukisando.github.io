@@ -23,7 +23,7 @@ ColdSnap is a gamification studio based in Mouans-Sartoux (French Riviera, Franc
 - [SpinLab](https://coldsnap.fr/en/projects/spinlab/) (Mobile App): Platform connecting tennis players with certified coaches for booking lessons
 - [SDANA Natural Hazards Installation](https://coldsnap.fr/en/projects/sdana-installation/) (Touchscreen Installation): Large-format educational touchscreen teaching visitors about natural hazards in Valais
 - [Winston](https://coldsnap.fr/en/projects/winston/) (Web App): Company-wide admin butler: accounting, contracts, invoicing and AI-powered LinkedIn management in one dashboard
-- [Vidanim](https://coldsnap.fr/en/projects/vidanim/) (Mobile/Web App): Activity library for teachers and animators to document, estimate, and share creative work
+- [Vidanim](https://coldsnap.fr/en/projects/vidanim/) (Mobile App): Activity library for teachers and animators to document, estimate, and share creative work
 - [ColdSnap Arcade](https://coldsnap.fr/en/projects/coldsnap-arcade/) (Retro Arcade): Games written for real retro consoles, playable in the browser, with a shared leaderboard
 - [Pygmak](https://coldsnap.fr/en/projects/pygmak/) (Mobile Game): Survivors-style arcade on the water: steer a flagship, blast crate hordes, build a run one card at a time
 - [Seba](https://coldsnap.fr/en/projects/seba/) (Card Game): Collect over 900 mythical creatures and gods, nearly all shown on historic artworks

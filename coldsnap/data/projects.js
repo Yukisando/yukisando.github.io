@@ -127,7 +127,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Museums, towns and walks turned into interactive stories to play on your phone',
     description: 'Exploreum turns a museum visit, a walk through town or an outdoor site into a story to play on a phone. Each experience mixes illustrated pages with quizzes, estimates, sorting challenges and map games; guided walks always show the next stop, and some experiences unlock on site with a QR code. No account, no ads, in French, English and German. Partner museums and venues run their own scenarios and events from a web back office.',
     icon: '🧭',
-    thumbnail: '/assets/projects/exploreum/exploreum-en-1-thumb.webp',
+    thumbnail: '/assets/projects/exploreum/exploreum-en-card.webp',
     media: [
       '/assets/projects/exploreum/exploreum-en-1.jpg',
       '/assets/projects/exploreum/exploreum-en-2.jpg',
@@ -172,7 +172,7 @@ const COLDSNAP_ALL_PROJECTS = [
       type: 'App ludo-éducative',
       shortDescription: 'Musées, villes et balades deviennent des histoires interactives à jouer sur son téléphone',
       description: 'Exploreum transforme la visite d\'un musée, une balade en ville ou un site en plein air en une histoire à jouer sur son téléphone. Chaque expérience mêle pages illustrées, quiz, estimations, défis de tri et jeux sur carte ; les balades guidées montrent toujours la prochaine étape, et certaines expériences se débloquent sur place avec un QR code. Sans compte, sans publicité, en français, anglais et allemand. Les musées et lieux partenaires gèrent leurs scénarios et événements depuis un espace web.',
-      thumbnail: '/assets/projects/exploreum/exploreum-fr-1-thumb.webp',
+      thumbnail: '/assets/projects/exploreum/exploreum-fr-card.webp',
       media: [
         '/assets/projects/exploreum/exploreum-fr-1.jpg',
         '/assets/projects/exploreum/exploreum-fr-2.jpg',
@@ -202,7 +202,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'The town hall in every resident\'s pocket: news, alerts, polls, problem reports and local shops',
     description: 'Maya lets a town hall reach every resident on their phone: news, events, urgent alerts and polls in one app, with only the notifications each person picks. Residents report a problem with a photo and a pin, then follow it until it is fixed. News comes from the town\'s existing website, staff handle the rest from a web back office, and each town adds only the modules it needs: Météo-France and Vigicrues warnings, waste collection reminders, a QR code loyalty game for local shops. Free for residents and shops, no ads, no trackers, data hosted in France. First town: Mouans-Sartoux.',
     icon: '🐝',
-    thumbnail: '/assets/projects/maya/maya-en-1-thumb.webp',
+    thumbnail: '/assets/projects/maya/maya-en-card.webp',
     media: [
       '/assets/projects/maya/maya-trailer-en.mp4',
       '/assets/projects/maya/maya-en-1.jpg',
@@ -252,7 +252,7 @@ const COLDSNAP_ALL_PROJECTS = [
       type: 'App communale',
       shortDescription: 'La mairie dans la poche de chaque habitant : actus, alertes, sondages, signalements et commerces',
       description: 'Maya permet à une mairie de joindre chaque habitant sur son téléphone : actualités, agenda, alertes urgentes et sondages dans une seule app, avec seulement les notifications que chacun choisit. Les habitants signalent un problème avec une photo et un repère, puis suivent son traitement. Les actualités viennent du site de la commune, les agents gèrent le reste depuis un espace web, et chaque commune n\'ajoute que les modules utiles : vigilances Météo-France et Vigicrues, rappels de collecte des déchets, jeu de fidélité par QR code pour les commerces. Gratuit pour les habitants et les commerçants, sans publicité ni traceur, données hébergées en France. Première commune : Mouans-Sartoux.',
-      thumbnail: '/assets/projects/maya/maya-fr-1-thumb.webp',
+      thumbnail: '/assets/projects/maya/maya-fr-card.webp',
       media: [
         '/assets/projects/maya/maya-fr-1.jpg',
         '/assets/projects/maya/maya-fr-2.jpg',
@@ -287,7 +287,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'A rehearsal partner for actors: it reads the cues, listens to your lines and keeps your blocking',
     description: 'Parrot helps actors learn their lines alone, whenever they like. Import the script as a PDF, pick your part, and Parrot plays everyone else: it reads the line before yours, then listens as you say yours and shows your words as they come. It also reads the whole play aloud like a podcast, turns your lines into cards, and keeps the blocking: a drawing of the stage with where everyone stands at each moment, plus the director\'s notes pinned to the right line. When the director rewrites a scene, search and edit the text in a few taps. Natural voices run on the phone, offline. No account, no ads, no tracking.',
     icon: '🦜',
-    thumbnail: '/assets/projects/parrot/parrot-en-1-thumb.webp',
+    thumbnail: '/assets/projects/parrot/parrot-en-card.webp',
     media: [
       '/assets/projects/parrot/parrot-en-1.jpg',
       '/assets/projects/parrot/parrot-en-2.jpg',
@@ -333,7 +333,7 @@ const COLDSNAP_ALL_PROJECTS = [
       type: 'App mobile',
       shortDescription: 'Un partenaire de répétition pour comédiens : il donne la réplique, écoute la vôtre et garde vos placements',
       description: 'Parrot aide les comédiens à apprendre leur texte seuls, quand ils veulent. Importez le PDF de la pièce, choisissez votre rôle, et Parrot joue tous les autres : il lit la réplique qui précède la vôtre, puis vous écoute et affiche vos mots au fur et à mesure. Il lit aussi toute la pièce à voix haute comme un podcast, met vos répliques en fiches et garde la mise en scène : un plan de la scène avec la place de chacun à chaque moment, et les notes du metteur en scène accrochées à la bonne réplique. Quand le texte change, cherchez et corrigez en quelques gestes. Des voix naturelles tournent sur le téléphone, hors ligne. Sans compte, sans publicité, sans suivi.',
-      thumbnail: '/assets/projects/parrot/parrot-fr-1-thumb.webp',
+      thumbnail: '/assets/projects/parrot/parrot-fr-card.webp',
       media: [
         '/assets/projects/parrot/parrot-fr-1.jpg',
         '/assets/projects/parrot/parrot-fr-2.jpg',
@@ -364,7 +364,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Platform connecting tennis players with certified coaches for booking lessons',
     description: 'SpinLab lets tennis players find a certified coach nearby and book a lesson in a few taps. Coaches show up on a map with their rate and speciality; players pick a slot and pay in the app, and coaches see every paid booking in one list.',
     icon: '🎾',
-    thumbnail: '/assets/projects/spinlab/spinlab-1-thumb.webp?v=20261029',
+    thumbnail: '/assets/projects/spinlab/spinlab-card.webp',
     media: [
       '/assets/projects/spinlab/spinlab-1.jpeg?v=20261029',
       '/assets/projects/spinlab/spinlab-2.jpeg?v=20261029',
@@ -517,11 +517,11 @@ const COLDSNAP_ALL_PROJECTS = [
     id: 'vidanim',
     category: 'Flutter Apps',
     fit: ['app', 'web', 'school'],
-    type: 'Mobile/Web App',
+    type: 'Mobile App',
     title: 'Vidanim',
     shortDescription: 'Activity library for teachers and animators to document, estimate, and share creative work',
     description: 'Vidanim helps teachers and animators keep track of the activities they create for children. Each entry can include photos, required materials, and the time it took to prepare, making it easier to reuse successful ideas and plan future sessions. The app also supports sharing activities with other Vidanim users so teams can collaborate and build a reusable knowledge base together.',
-    thumbnail: '/assets/projects/Vidanim/vidanim%20(1)-thumb.webp',
+    thumbnail: '/assets/projects/Vidanim/vidanim-card.webp',
     media: [
       '/assets/projects/Vidanim/vidanim%20(1).jpg',
       '/assets/projects/Vidanim/vidanim%20(2).jpg'
@@ -548,7 +548,7 @@ const COLDSNAP_ALL_PROJECTS = [
         'Liste d\'activités Vidanim : chaque fiche montre une photo, un titre et une courte description',
         'Fiche d\'activité « Keep talking and nobody explodes » avec durée, matériel, description et galerie'
       ],
-      type: 'App mobile/web',
+      type: 'App mobile',
       shortDescription: 'Bibliothèque d\'activités pour enseignants et animateurs : documenter, estimer et partager',
       description: 'Vidanim aide les enseignants et animateurs à garder une trace des activités qu\'ils créent pour les enfants. Chaque fiche peut contenir des photos, le matériel nécessaire et le temps de préparation, pour réutiliser facilement les bonnes idées et préparer les prochaines séances. Les activités se partagent entre utilisateurs pour construire ensemble une base de connaissances.',
       features: [
@@ -936,7 +936,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Voice dream journal: open the app, speak, and your dream is saved automatically',
     description: 'A frictionless dream journaling app designed to capture dreams the moment you wake up. Open the app and speak; Sandlog automatically stops recording when silence is detected and saves your dream entry. Recordings can be exported to the user\'s Google Drive for safe cloud storage.',
     icon: '🌙',
-    thumbnail: '/assets/projects/sandlog/sandlog-1-thumb.webp?v=20261030',
+    thumbnail: '/assets/projects/sandlog/sandlog-card.webp',
     media: [
       '/assets/projects/sandlog/sandlog-1.jpg?v=20261030',
       '/assets/projects/sandlog/sandlog-2.jpg?v=20261030',
@@ -987,7 +987,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'NFC-powered digital business card, share contacts by tapping phones',
     description: 'A modern replacement for physical business cards. Badger lets you share your contact details instantly by tapping phones via NFC, or via QR code as a fallback. Create beautiful digital card profiles, export as VCF, and manage all your shared contacts in one place.',
     icon: '🪪',
-    thumbnail: '/assets/projects/badger/badger-1-thumb.webp',
+    thumbnail: '/assets/projects/badger/badger-card.webp',
     media: [
       '/assets/projects/badger/badger-1.jpg',
       '/assets/projects/badger/badger-2.jpg?v=20261110',
@@ -1039,7 +1039,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Parcel relay point management app with OCR scanning for package tracking',
     description: 'ColisMarket speeds up parcel intake at relay points: the operator photographs the label and the app reads the parcel details by itself (ML Kit OCR), then records the handover with the customer\'s signature.',
     icon: '📦',
-    thumbnail: '/assets/projects/colismarket/colismarket-1-thumb.webp',
+    thumbnail: '/assets/projects/colismarket/colismarket-card.webp',
     media: [
       '/assets/projects/colismarket/colismarket-1.jpg',
       '/assets/projects/colismarket/colismarket-2.jpg',
@@ -1091,7 +1091,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Cat claw trimming tracker to visualize and schedule your cat\'s nail maintenance',
     description: 'A charming companion app for cat owners that makes claw maintenance easy and stress-free. Patoune provides a visual paw diagram to track which claws have been trimmed, colour-coded reminders when trimming is due, and guidance on safe trimming techniques.',
     icon: '🐾',
-    thumbnail: '/assets/projects/patoune/patoune-1-thumb.webp',
+    thumbnail: '/assets/projects/patoune/patoune-card.webp',
     media: [
       '/assets/projects/patoune/patoune-1.jpg',
       '/assets/projects/patoune/patoune-2.jpg'
@@ -1144,7 +1144,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'Minimalist always-on-top system tray todo and notes app for desktop',
     description: 'A lightweight desktop productivity app that lives in your system tray. Posti stays always-on-top for instant access to todos and quick notes without switching context. Designed for minimal friction, capture a thought in seconds and get back to work.',
     icon: '📌',
-    thumbnail: '/assets/projects/posti/posti-1-thumb.webp',
+    thumbnail: '/assets/projects/posti/posti-card.webp',
     media: [
       '/assets/projects/posti/posti-1.png'
     ],
@@ -1453,7 +1453,7 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'An Android home screen with a live wallpaper that follows your steps and the real sky, and Home Assistant built in',
     description: 'Casa replaces the home screen on an Android phone, without root and without touching the system, so banking apps keep working. Pages and a dock without labels, any app\'s widgets, a search bar that opens apps or searches the web, and a quick ring on any icon: swipe from an icon and up to eight more apps open around your finger.\n\nThe wallpaper is drawn live. Trail is a valley with hills and a forest, Lighthouse a rock island at sea, Fairy tree a painted storybook valley. The sun rises and sets at the real times, the moon shows its real phase, the weather is the weather outside, and your steps of the day fill the scene: hot air balloons take off, boats reach the jetty, fairies come out, one more for each part of your goal.\n\nHome Assistant tiles are drawn by Casa itself: tap a light to switch it, drag up or down for its brightness, the music tile shows the song and drags the volume, a computer tile wakes the PC and asks before shutting it down. The whole set-up exports to one file, to keep a copy or to set up another phone the same way. Casa updates itself.',
     icon: '🏡',
-    thumbnail: '/assets/projects/casa/casa-thumb.webp',
+    thumbnail: '/assets/projects/casa/casa-card.webp',
     media: [
       '/assets/projects/casa/casa-trail.png',
       '/assets/projects/casa/casa-tiles.png'
