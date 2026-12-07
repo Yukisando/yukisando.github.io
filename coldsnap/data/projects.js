@@ -478,17 +478,17 @@ const COLDSNAP_ALL_PROJECTS = [
     media: [
       '/assets/projects/winston/croft-teapot.mp4',
       '/assets/projects/winston/croft-login.png',
-      '/assets/projects/winston/winston-1.png?v=20261110'
+      '/assets/projects/winston/croft-dashboard.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
       'The Croft pixel teapot letting off steam above the word Croft, beside a loading card where the teapot boils and rattles its lid',
       'Croft sign-in page: the pixel teapot, the word Croft in Croft Serif and the motto at your service in small capitals above the sign-in form',
-      'Croft accounting dashboard with CHF, EUR and USD ledgers and status overview'
+      'Croft accounting dashboard: the sidebar, an italic subtitle under the page title, and CHF, EUR and USD ledgers with their amounts blurred'
     ],
     tech: ['Flutter Web', 'Dart', 'Firebase', 'Cloud Functions', 'Gemini', 'LinkedIn API', 'MCP'],
     features: [
-      'Quotes, invoices and expenses, with PDFs set in Croft Serif',
+      'Quotes, invoices and expenses, with PDFs set in Croft Serif like the rest of the app',
       'Clients, projects, time tracking and contracts',
       'Several companies from one dashboard, with member and accountant roles',
       'AI social media posts from news articles (Gemini), published to LinkedIn',
@@ -502,7 +502,7 @@ const COLDSNAP_ALL_PROJECTS = [
       alt: [
         'La théière en pixels de Croft laisse échapper de la vapeur au-dessus du mot Croft, à côté d\'une carte de chargement où la théière bout et fait sauter son couvercle',
         'Page de connexion de Croft : la théière en pixels, le mot Croft en Croft Serif et la devise at your service en petites capitales au-dessus du formulaire',
-        'Tableau de bord comptable Croft avec registres en CHF, EUR et USD et vue des statuts'
+        'Tableau de bord comptable de Croft : la barre latérale, un sous-titre en italique sous le titre, et les registres CHF, EUR et USD aux montants floutés'
       ],
       type: 'App web',
       shortDescription: 'Le majordome administratif d\'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord',
@@ -1772,33 +1772,31 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'The Croft teapot above the words Croft Serif and at your service in small capitals, beside an invoice set in Croft Serif with amounts aligned in a column',
-      'Close-up of the letters i, j and punctuation, each round dot drawn as a square pixel, beside the Croft teapot'
+      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif',
+      'The characters ij: 12.50… !? set very large in Croft Serif'
     ],
     features: [
-      'Square pixel dots on i, j, punctuation and accents, like the teapot\'s steam',
       'Lining, tabular figures by default: amounts line up in tables and invoices',
       'Croft Serif SC: true small capitals for mottos and labels',
-      'Regular and SemiBold, Western and Central European accents, € and typographic punctuation',
-      'Set in Croft\'s headings and in its invoice and quote PDFs',
+      'Regular, Medium, SemiBold and Bold, with italics; Western and Central European accents, € and typographic punctuation',
+      'Sets all of Croft, from the sidebar to its invoice and quote PDFs',
       'Drawn from EB Garamond, free under the SIL Open Font License'
     ],
     links: [],
     related: ['winston', 'cooldown'],
     fr: {
       alt: [
-        'La théière Croft au-dessus des mots Croft Serif et at your service en petites capitales, à côté d\'une facture composée en Croft Serif aux montants alignés en colonne',
-        'Gros plan sur les lettres i, j et la ponctuation, chaque point rond dessiné comme un pixel carré, à côté de la théière Croft'
+        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif',
+        'Les caractères ij: 12.50… !? composés en très grand en Croft Serif'
       ],
       type: 'Police de caractères',
       shortDescription: 'La police de nos projets professionnels : un serif posé, qui vous accueille comme un majordome à la porte d\'un manoir',
       description: "Croft Serif est la police de nos projets professionnels, comme Cooldown Sans est celle de nos jeux. Nous l'avons dessinée pour Croft, notre application de gestion, dont la mascotte est un majordome à la théière en pixels.\n\nUn bon majordome accueille les invités au manoir sans bruit : posé, jamais pressé, chaque détail à sa place. Nous voulions que les lettres fassent de même pour une facture ou un devis, avec le raffinement discret d'une étiquette de vieux porto et rien qui crie.\n\nRegardez de près : chaque point rond, sur le i et le j, les points, les deux-points et les points d'exclamation, est un petit pixel carré, comme la vapeur qui monte de la théière Croft. De loin, on lit un serif de livre classique ; de près, il porte le logo.\n\nLes chiffres s'alignent en colonne par défaut, pour que les montants d'un tableau restent droits, et une coupe en petites capitales compose devises et étiquettes.",
       features: [
-        'Points en pixels carrés sur i, j, la ponctuation et les accents, comme la vapeur de la théière',
         'Chiffres alignés et à chasse fixe par défaut : les montants s\'alignent dans les tableaux et factures',
         'Croft Serif SC : de vraies petites capitales pour devises et étiquettes',
-        'Regular et SemiBold, accents d\'Europe de l\'Ouest et centrale, € et ponctuation typographique',
-        'Utilisée pour les titres de Croft et dans ses factures et devis PDF',
+        'Regular, Medium, SemiBold et Bold, avec italiques ; accents d\'Europe de l\'Ouest et centrale, € et ponctuation typographique',
+        'Compose tout Croft, de la barre latérale aux factures et devis PDF',
         'Dessinée à partir d\'EB Garamond, libre sous licence SIL Open Font License'
       ]
     }
