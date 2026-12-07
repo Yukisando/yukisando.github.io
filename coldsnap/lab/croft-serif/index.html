@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Croft Serif, une police de ColdSnap</title>
+  <meta name="description" content="Croft Serif, le serif posé de ColdSnap : graisses, italiques, petites capitales et chiffres alignés, à essayer en direct.">
+  <link rel="canonical" href="https://coldsnap.fr/lab/croft-serif/">
+  <link rel="preload" href="/fonts/croft-serif/CroftSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/lab/croft-serif/lab.css?v=20261207a">
+  <script src="/lab/croft-serif/lab.js?v=20261207a" defer></script>
+</head>
+<body>
+  <main class="lab">
+    <div class="lab__sample" id="sample" contenteditable="true" spellcheck="false">Croft Serif<br><span class="lab__pairs">ij: 12.50… !?</span></div>
+
+    <div class="lab__presets" id="presets"></div>
+
+    <div class="lab__controls">
+      <label class="lab__slider"><span data-t="weight">Graisse</span> <output id="wghtName"></output><input type="range" id="wght" min="0" max="3" step="1" value="0"></label>
+      <label class="lab__slider"><span data-t="size">Taille</span><input type="range" id="size" min="0.7" max="1.3" step="any" value="1"></label>
+      <label class="lab__slider"><span data-t="track">Interlettrage</span><input type="range" id="track" min="0" max="0.2" step="any" value="0"></label>
+      <div class="lab__toggles">
+        <label class="lab__switch"><input type="checkbox" role="switch" id="ital"><span data-t="ital">Italique</span></label>
+        <label class="lab__switch"><input type="checkbox" role="switch" id="smcp"><span data-t="smcp">Petites capitales</span></label>
+      </div>
+    </div>
+    <p class="lab__css" id="css"></p>
+  </main>
+</body>
+</html>

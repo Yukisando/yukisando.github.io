@@ -1,0 +1,204 @@
+/* Croft Serif playground: shown alone at /lab/croft-serif/ and inside the coldsnap.fr project
+   viewer (iframe), built like the Cooldown one (/lab/cooldown/). Static cuts, no variable axes:
+   the weight slider steps through Regular, Medium, SemiBold and Bold. No inline styles or
+   scripts: the site CSP forbids them. */
+@font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-Italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-SemiBoldItalic.woff2') format('woff2'); font-weight: 600; font-style: italic; font-display: block; }
+@font-face { font-family: 'Croft Serif SC'; src: url('/fonts/croft-serif/CroftSerifSC-Regular.woff2') format('woff2'); font-weight: 400; font-display: block; }
+@font-face { font-family: 'Croft Serif SC'; src: url('/fonts/croft-serif/CroftSerifSC-SemiBold.woff2') format('woff2'); font-weight: 600; font-display: block; }
+
+:root {
+  --bg: #11151d;
+  --panel: #182030;
+  --line: rgba(255, 255, 255, 0.1);
+  --text: #f4f1ea;
+  --muted: rgba(244, 241, 234, 0.62);
+  --accent: #4dafff;
+  --on-accent: #06244f;
+  --ice: #7fd0ec;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Croft Serif', Georgia, serif;
+  font-synthesis: none;
+}
+
+.lab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 100vh;
+  padding: 18px 18px 14px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* The sample is a text box the visitor can type in: dashed frame, text cursor and a
+   "type here" tag, so it reads as editable at a glance. */
+.lab__sample {
+  position: relative;
+  --base: clamp(2.4rem, 9vw, 4.6rem);
+  font-size: var(--base);
+  line-height: 1.08;
+  outline: none;
+  padding: 10px 14px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+  cursor: text;
+  word-break: break-word;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.lab__sample::after {
+  content: attr(data-hint);
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 0.75rem;
+  font-family: 'Croft Serif', Georgia, serif;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.lab__sample:hover { border-color: rgba(255, 255, 255, 0.4); }
+.lab__sample:focus { border-style: solid; border-color: var(--accent); background: rgba(255, 255, 255, 0.03); }
+.lab__sample:focus::after { content: none; }
+.lab__pairs { color: var(--accent); }
+.lab__sample.is-sc { font-family: 'Croft Serif SC', 'Croft Serif', Georgia, serif; }
+
+.lab__slider output { color: var(--muted); font-weight: 500; }
+
+.lab__presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.lab__preset {
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+  background: transparent;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.lab__preset:hover { border-color: var(--muted); }
+
+.lab__preset[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.lab__controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 22px;
+  padding: 4px 2px;
+}
+
+.lab__slider {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  justify-content: start;
+  align-items: baseline;
+  gap: 2px 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.lab__slider input {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.lab__toggles {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 0.85rem;
+}
+
+.lab__switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* On/off switches, never checkboxes (Nathan's rule): a pill track with a sliding knob. */
+.lab__switch input {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex: none;
+  width: 34px;
+  height: 20px;
+  margin: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.lab__switch input::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--text);
+  transition: transform 0.2s cubic-bezier(0.3, 0, 0.2, 1);
+}
+
+.lab__switch input:checked { background: var(--accent); }
+.lab__switch input:checked::after { transform: translateX(14px); background: var(--on-accent); }
+.lab__switch input:focus-visible { outline: 2px solid var(--ice); outline-offset: 2px; }
+
+
+
+.lab__css {
+  margin: auto 0 0;
+  font: 0.72rem/1.5 ui-monospace, Consolas, monospace;
+  color: var(--muted);
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* Inside the coldsnap.fr project viewer: no background of its own, the viewer's shows through */
+.is-embed, .is-embed body { background: transparent; }
+.is-embed .lab { gap: 8px; padding: 12px 14px; min-height: 0; }
+.is-embed .lab__sample { --base: clamp(2.2rem, 8vw, 3.6rem); }
+.is-embed .lab__controls { grid-template-columns: 1fr; gap: 8px; padding: 2px; }
+.is-embed .lab__slider { grid-template-columns: 7.2em 5.5em 1fr; align-items: center; }
+.is-embed .lab__slider input { grid-column: 3; grid-row: 1; }
+.is-embed .lab__css { display: none; }
+
+@media (max-width: 560px) {
+  .lab { padding: 12px; }
+  .lab__controls { grid-template-columns: 1fr; }
+}
+
+
