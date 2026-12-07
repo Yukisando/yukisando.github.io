@@ -45,7 +45,7 @@ ColdSnap is a gamification studio based in Mouans-Sartoux (French Riviera, Franc
 - [B.O.L.T](https://coldsnap.fr/en/projects/bolt/) (WoW Addon): Modular World of Warcraft addon that restyles Blizzard's own UI and adds small quality-of-life tweaks, for Midnight and WoW: Forever
 - [ColdSnap Utilities](https://coldsnap.fr/en/projects/coldsnap-utilities/) (Unity Package): Open-source Unity package: one-window builds for every platform, TestFlight upload, scene quick open and editor helpers
 - [Cooldown Sans](https://coldsnap.fr/en/projects/cooldown/) (Typeface): The typeface we built for our games, apps and exhibits, so that everyone can read them: dyslexic readers, people with low vision, children
-- [Croft Serif](https://coldsnap.fr/en/projects/croft-serif/) (Typeface): The typeface of our professional projects: a composed serif that greets you like a butler at the door of a manor
+- [Croft Serif](https://coldsnap.fr/en/projects/croft-serif/) (Typeface): A refined, understated serif with the quiet elegance of an English manor and the composed character of a butler
 
 ## Optional
 

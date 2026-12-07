@@ -1762,8 +1762,8 @@ const COLDSNAP_ALL_PROJECTS = [
     category: 'Open Source',
     type: 'Typeface',
     title: 'Croft Serif',
-    shortDescription: 'The typeface of our professional projects: a composed serif that greets you like a butler at the door of a manor',
-    description: 'Croft Serif is the typeface we use for professional work, the way Cooldown Sans serves our games. We drew it for Croft, our business admin app, whose mascot is a butler with a pixel teapot.\n\nA good butler welcomes guests to the manor without fuss: composed, unhurried, every detail in place. We wanted the letters to do the same for an invoice or a quote, with the quiet refinement of an old port house label and nothing that shouts.\n\nLook closely and every round dot, on i and j, full stops, colons and exclamation marks, is a small square pixel, like the steam rising from the Croft teapot. From across the room it reads as a classic book serif; up close, it carries the logo.\n\nFigures line up in columns by default, so amounts in a table stay straight, and a small-caps cut sets mottos and labels.',
+    shortDescription: "A refined, understated serif with the quiet elegance of an English manor and the composed character of a butler",
+    description: "Croft Serif carries Croft's identity into type: the quiet elegance of a traditional English manor, and the composed, attentive character of a distinguished butler.\n\nTimeless and carefully considered, with a touch of old-world charm, but never stiff, pompous or overly ornate. It feels welcoming, dependable and effortlessly sophisticated.\n\nIt sets all of Croft, and now all of our professional work. Cooldown Sans keeps the playful projects.",
     icon: '🫖',
     thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp',
     media: [
@@ -1790,8 +1790,8 @@ const COLDSNAP_ALL_PROJECTS = [
         'Les caractères ij: 12.50… !? composés en très grand en Croft Serif'
       ],
       type: 'Police de caractères',
-      shortDescription: 'La police de nos projets professionnels : un serif posé, qui vous accueille comme un majordome à la porte d\'un manoir',
-      description: "Croft Serif est la police de nos projets professionnels, comme Cooldown Sans est celle de nos jeux. Nous l'avons dessinée pour Croft, notre application de gestion, dont la mascotte est un majordome à la théière en pixels.\n\nUn bon majordome accueille les invités au manoir sans bruit : posé, jamais pressé, chaque détail à sa place. Nous voulions que les lettres fassent de même pour une facture ou un devis, avec le raffinement discret d'une étiquette de vieux porto et rien qui crie.\n\nRegardez de près : chaque point rond, sur le i et le j, les points, les deux-points et les points d'exclamation, est un petit pixel carré, comme la vapeur qui monte de la théière Croft. De loin, on lit un serif de livre classique ; de près, il porte le logo.\n\nLes chiffres s'alignent en colonne par défaut, pour que les montants d'un tableau restent droits, et une coupe en petites capitales compose devises et étiquettes.",
+      shortDescription: "Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome",
+      description: "Croft Serif porte l'identité de Croft jusque dans la typographie : l'élégance discrète d'un manoir anglais traditionnel, et le caractère posé et prévenant d'un majordome distingué.\n\nIntemporelle et soigneusement pensée, avec une touche de charme d'antan, mais jamais guindée, pompeuse ou trop ornée. Elle se veut accueillante, fiable et naturellement raffinée.\n\nElle compose tout Croft, et désormais tous nos projets professionnels. Cooldown Sans garde les projets ludiques.",
       features: [
         'Chiffres alignés et à chasse fixe par défaut : les montants s\'alignent dans les tableaux et factures',
         'Croft Serif SC : de vraies petites capitales pour devises et étiquettes',
