@@ -474,17 +474,21 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'The admin butler of a group of companies: invoices, quotes, expenses, contracts, projects and social posts in one dashboard',
     description: 'Croft runs the paperwork of a group of companies from one dashboard, so quotes, invoices, expenses, clients, projects, time tracking and contracts stop living in separate tools. Every document exports as a PDF set in Croft Serif, the typeface we drew for it. A built-in content tool turns news articles into social media posts with Gemini and publishes them, and an MCP server lets Claude look up records and draft invoices.\n\nIts butler keeps a pixel teapot: idle, it lets off a little steam; while a page loads, it comes to the boil. Croft was called Winston until December 2026.',
     icon: '🫖',
-    thumbnail: '/assets/projects/winston/croft-card.webp',
+    thumbnail: '/assets/projects/winston/croft-intro-card.webp',
     media: [
-      '/assets/projects/winston/croft-teapot.mp4',
-      '/assets/projects/winston/croft-login.png',
-      '/assets/projects/winston/croft-dashboard.png'
+      '/assets/projects/winston/croft-intro.mp4',
+      '/assets/projects/winston/croft-accounting.png',
+      '/assets/projects/winston/croft-invoices.png',
+      '/assets/projects/winston/croft-expenses.png',
+      '/assets/projects/winston/croft-tasks.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'The Croft pixel teapot letting off steam above the word Croft, beside a loading card where the teapot boils and rattles its lid',
-      'Croft sign-in page: the pixel teapot, the word Croft in Croft Serif and the motto at your service in small capitals above the sign-in form',
-      'Croft accounting dashboard: the sidebar, an italic subtitle under the page title, and CHF, EUR and USD ledgers with their amounts blurred'
+      'The Croft pixel teapot letting off steam above the word Croft and the motto at your service, beside a preview of the accounting dashboard',
+      'Croft accounting dashboard: the sidebar, an italic subtitle under the page title, and CHF, EUR and USD ledgers with their amounts blurred',
+      'Croft invoices and quotes: status filters and a list of invoices with paid and sent badges, titles, clients and amounts blurred',
+      'Croft business expenses: export buttons, search, date and tag filters, and a list of expenses with names and amounts blurred',
+      'Croft administrative tasks: open, in progress and completed counts, tag filters and a checklist of tasks'
     ],
     tech: ['Flutter Web', 'Dart', 'Firebase', 'Cloud Functions', 'Gemini', 'LinkedIn API', 'MCP'],
     features: [
@@ -500,9 +504,11 @@ const COLDSNAP_ALL_PROJECTS = [
     related: ['croft-serif'],
     fr: {
       alt: [
-        'La théière en pixels de Croft laisse échapper de la vapeur au-dessus du mot Croft, à côté d\'une carte de chargement où la théière bout et fait sauter son couvercle',
-        'Page de connexion de Croft : la théière en pixels, le mot Croft en Croft Serif et la devise at your service en petites capitales au-dessus du formulaire',
-        'Tableau de bord comptable de Croft : la barre latérale, un sous-titre en italique sous le titre, et les registres CHF, EUR et USD aux montants floutés'
+        'La théière en pixels de Croft laisse échapper de la vapeur au-dessus du mot Croft et de la devise at your service, à côté d\'un aperçu du tableau de bord comptable',
+        'Tableau de bord comptable de Croft : la barre latérale, un sous-titre en italique sous le titre, et les registres CHF, EUR et USD aux montants floutés',
+        'Factures et devis dans Croft : filtres par statut et liste de factures payées ou envoyées, titres, clients et montants floutés',
+        'Notes de frais dans Croft : boutons d\'export, recherche, filtres par date et par étiquette, et liste de dépenses aux noms et montants floutés',
+        'Tâches administratives dans Croft : compteurs ouvertes, en cours et terminées, filtres par étiquette et liste de tâches à cocher'
       ],
       type: 'App web',
       shortDescription: 'Le majordome administratif d\'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord',
@@ -1762,18 +1768,18 @@ const COLDSNAP_ALL_PROJECTS = [
     category: 'Open Source',
     type: 'Typeface',
     title: 'Croft Serif',
+    // The viewer shows this page live instead of the screenshots (coldsnap.js, renderStage).
+    playground: '/lab/croft-serif/',
     shortDescription: "A refined, understated serif with the quiet elegance of an English manor and the composed character of a butler",
     description: "A refined, understated typeface with the quiet elegance of a traditional English manor and the composed, attentive character of a distinguished butler.\n\nTimeless and carefully considered, with a touch of old-world charm, but never stiff, pompous or overly ornate. It feels welcoming, dependable and effortlessly sophisticated.",
     icon: '🫖',
     thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp',
     media: [
-      '/assets/projects/croft-serif/croft-serif-1.png',
-      '/assets/projects/croft-serif/croft-serif-2.png'
+      '/assets/projects/croft-serif/croft-serif-1.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif',
-      'The characters ij: 12.50… !? set very large in Croft Serif'
+      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif'
     ],
     features: [
       'Lining, tabular figures by default: amounts line up in tables and invoices',
@@ -1786,8 +1792,7 @@ const COLDSNAP_ALL_PROJECTS = [
     related: ['winston', 'cooldown'],
     fr: {
       alt: [
-        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif',
-        'Les caractères ij: 12.50… !? composés en très grand en Croft Serif'
+        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif'
       ],
       type: 'Police de caractères',
       shortDescription: "Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome",
