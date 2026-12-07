@@ -7,21 +7,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Relative path: on nathandecastro.com/coldsnap/ it must still load to forward visitors. -->
   <script src="../../js/boot.js?v=20261120a" data-page="twin" async></script>
-  <title>Winston — App web | ColdSnap</title>
-  <meta name="description" content="Le majordome administratif : comptabilité, contrats, facturation et LinkedIn assisté par IA dans un seul tableau de bord">
+  <title>Croft — App web | ColdSnap</title>
+  <meta name="description" content="Le majordome administratif d'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ColdSnap">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Winston — App web | ColdSnap">
-  <meta property="og:description" content="Le majordome administratif : comptabilité, contrats, facturation et LinkedIn assisté par IA dans un seul tableau de bord">
+  <meta property="og:title" content="Croft — App web | ColdSnap">
+  <meta property="og:description" content="Le majordome administratif d'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord">
   <meta property="og:url" content="https://coldsnap.fr/projets/winston/">
-  <meta property="og:image" content="https://coldsnap.fr/assets/projects/winston/winston-1-thumb.webp">
+  <meta property="og:image" content="https://coldsnap.fr/assets/projects/winston/croft-card.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Winston — App web | ColdSnap">
-  <meta name="twitter:description" content="Le majordome administratif : comptabilité, contrats, facturation et LinkedIn assisté par IA dans un seul tableau de bord">
-  <meta name="twitter:image" content="https://coldsnap.fr/assets/projects/winston/winston-1-thumb.webp">
+  <meta name="twitter:title" content="Croft — App web | ColdSnap">
+  <meta name="twitter:description" content="Le majordome administratif d'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord">
+  <meta name="twitter:image" content="https://coldsnap.fr/assets/projects/winston/croft-card.webp">
   <meta name="author" content="ColdSnap">
   <meta name="theme-color" content="#11131a">
   <link rel="canonical" href="https://coldsnap.fr/projets/winston/" />
@@ -40,11 +40,12 @@
       {
         "@type": "SoftwareApplication",
         "@id": "https://coldsnap.fr/projets/winston/#project",
-        "name": "Winston",
-        "description": "Winston gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais et contrats ne sont plus éparpillés…",
+        "name": "Croft",
+        "description": "Croft gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais, clients, projets, suivi du temps et…",
         "url": "https://coldsnap.fr/projets/winston/",
         "image": [
-          "https://coldsnap.fr/assets/projects/winston/winston-1-view.webp"
+          "https://coldsnap.fr/assets/projects/winston/croft-login-view.webp",
+          "https://coldsnap.fr/assets/projects/winston/croft-dashboard-view.webp"
         ],
         "inLanguage": "fr",
         "creator": {
@@ -53,7 +54,7 @@
           "name": "ColdSnap",
           "url": "https://coldsnap.fr/"
         },
-        "keywords": "Flutter Web, Dart, Firebase, OpenAI GPT-4o-mini, LinkedIn API, Cloud Functions",
+        "keywords": "Flutter Web, Dart, Firebase, Cloud Functions, Gemini, LinkedIn API, MCP",
         "applicationCategory": "MobileApplication"
       },
       {
@@ -74,7 +75,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Winston",
+            "name": "Croft",
             "item": "https://coldsnap.fr/projets/winston/"
           }
         ]
@@ -126,40 +127,53 @@
         <ol>
           <li><a href="/">Accueil</a></li>
           <li><a href="/projets/">Réalisations</a></li>
-          <li aria-current="page">Winston</li>
+          <li aria-current="page">Croft</li>
         </ol>
       </nav>
 
       <article class="sub-project">
         <header class="sub-head">
           <p class="viewer__type"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#mobile"/></svg> App web</p>
-          <h1>Winston</h1>
-          <p class="sub-lead">Winston gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document est généré et exporté en PDF, et un outil de contenu intégré transforme des articles d'actualité en posts LinkedIn avec GPT-4o-mini, puis les publie.</p>
+          <h1>Croft</h1>
+          <p class="sub-lead">Croft gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais, clients, projets, suivi du temps et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document s'exporte en PDF composé en Croft Serif, la police que nous avons dessinée pour lui. Un outil de contenu intégré transforme des articles d'actualité en posts pour les réseaux sociaux avec Gemini et les publie, et un serveur MCP permet à Claude de consulter les données et de préparer des factures.
+
+Son majordome a une théière en pixels : au repos, elle laisse échapper un peu de vapeur ; pendant qu'une page charge, elle se met à bouillir. Croft s'appelait Winston jusqu'en décembre 2026.</p>
         </header>
         <div class="sub-gallery">
         <figure class="sub-shot sub-shot--wide">
-          <a href="/assets/projects/winston/winston-1.png?v=20261110" target="_blank" rel="noopener"><img src="/assets/projects/winston/winston-1-view.webp?v=20261110" srcset="/assets/projects/winston/winston-1-view-sm.webp?v=20261110 700w, /assets/projects/winston/winston-1-view.webp?v=20261110 1400w" sizes="(max-width: 600px) 100vw, 560px" alt="Tableau de bord comptable Winston avec registres en CHF, EUR et USD et vue des statuts" width="1400" height="816" fetchpriority="high" decoding="async"></a>
+          <video src="/assets/projects/winston/croft-teapot-view.mp4" poster="/assets/projects/winston/croft-teapot-view.webp" controls playsinline preload="metadata" aria-label="La théière en pixels de Croft laisse échapper de la vapeur au-dessus du mot Croft, à côté d'une carte de chargement où la théière bout et fait sauter son couvercle" width="1280" height="800"></video>
+        </figure>
+        <figure class="sub-shot sub-shot--wide">
+          <a href="/assets/projects/winston/croft-login.png" target="_blank" rel="noopener"><img src="/assets/projects/winston/croft-login-view.webp" srcset="/assets/projects/winston/croft-login-view-sm.webp 700w, /assets/projects/winston/croft-login-view.webp 1400w" sizes="(max-width: 600px) 100vw, 560px" alt="Page de connexion de Croft : la théière en pixels, le mot Croft en Croft Serif et la devise at your service en petites capitales au-dessus du formulaire" width="1400" height="875" loading="lazy" decoding="async"></a>
+        </figure>
+        <figure class="sub-shot sub-shot--wide">
+          <a href="/assets/projects/winston/croft-dashboard.png" target="_blank" rel="noopener"><img src="/assets/projects/winston/croft-dashboard-view.webp" srcset="/assets/projects/winston/croft-dashboard-view-sm.webp 700w, /assets/projects/winston/croft-dashboard-view.webp 1400w" sizes="(max-width: 600px) 100vw, 560px" alt="Tableau de bord comptable de Croft : la barre latérale, un sous-titre en italique sous le titre, et les registres CHF, EUR et USD aux montants floutés" width="1400" height="875" loading="lazy" decoding="async"></a>
         </figure>
         </div>
         <h2>Fonctionnalités</h2>
         <ul class="viewer__features">
-          <li>Gestion des devis, factures et notes de frais</li>
-          <li>Création et suivi des contrats</li>
-          <li>Génération et export PDF de tous les documents</li>
-          <li>Gestion multi-sociétés depuis un seul tableau de bord</li>
-          <li>Génération de posts LinkedIn par IA (GPT-4o-mini)</li>
-          <li>Publication LinkedIn directe via OAuth</li>
-          <li>Backend Firebase Authentication et Firestore</li>
-          <li>Architecture serverless Cloud Functions</li>
+          <li>Devis, factures et notes de frais, avec des PDF composés en Croft Serif</li>
+          <li>Clients, projets, suivi du temps et contrats</li>
+          <li>Plusieurs sociétés depuis un seul tableau de bord, avec rôles membre et comptable</li>
+          <li>Posts pour les réseaux sociaux générés par IA (Gemini) à partir d'articles, publiés sur LinkedIn</li>
+          <li>Serveur MCP : Claude peut consulter les données et préparer des factures</li>
+          <li>Théière en pixels animée pour le logo et les écrans de chargement</li>
+          <li>Backend Firebase Authentication, Firestore et Cloud Functions</li>
         </ul>
         <h2>Technologies</h2>
         <div class="viewer__tech">
-          <span class="tech-tag">Flutter Web</span> <span class="tech-tag">Dart</span> <span class="tech-tag">Firebase</span> <span class="tech-tag">OpenAI GPT-4o-mini</span> <span class="tech-tag">LinkedIn API</span> <span class="tech-tag">Cloud Functions</span>
+          <span class="tech-tag">Flutter Web</span> <span class="tech-tag">Dart</span> <span class="tech-tag">Firebase</span> <span class="tech-tag">Cloud Functions</span> <span class="tech-tag">Gemini</span> <span class="tech-tag">LinkedIn API</span> <span class="tech-tag">MCP</span>
         </div>
 
         <section class="sub-related" aria-labelledby="related-title">
           <h2 id="related-title">Projets proches</h2>
           <ul class="sub-list">
+          <li>
+            <a href="/projets/croft-serif/">
+              <img src="/assets/projects/croft-serif/croft-serif-card.webp" alt="" width="720" height="450" loading="lazy" decoding="async">
+              <span><strong>Croft Serif</strong> <em>Police de caractères</em><span>Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome</span></span>
+            </a>
+          </li>
           <li>
             <a href="/projets/maya/">
               <img src="/assets/projects/maya/maya-fr-card.webp" alt="" width="720" height="450" loading="lazy" decoding="async">
@@ -170,12 +184,6 @@
             <a href="/projets/exploreum/">
               <img src="/assets/projects/exploreum/exploreum-fr-card.webp" alt="" width="720" height="450" loading="lazy" decoding="async">
               <span><strong>Exploreum</strong> <em>App ludo-éducative</em><span>Musées, villes et balades deviennent des histoires interactives à jouer sur son téléphone</span></span>
-            </a>
-          </li>
-          <li>
-            <a href="/projets/propos/">
-              <img src="/assets/projects/propos/propos-1-thumb.webp" alt="" width="720" height="420" loading="lazy" decoding="async">
-              <span><strong>PropOS</strong> <em>Outil cinéma et TV</em><span>Faux écrans de téléphone pour les tournages, déclenchés en direct depuis une régie et affichés en miroir</span></span>
             </a>
           </li>
           </ul>

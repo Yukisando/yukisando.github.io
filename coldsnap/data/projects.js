@@ -470,46 +470,51 @@ const COLDSNAP_ALL_PROJECTS = [
     category: 'Flutter Apps',
     fit: ['web', 'company'],
     type: 'Web App',
-    title: 'Winston',
-    shortDescription: 'Company-wide admin butler: accounting, contracts, invoicing and AI-powered LinkedIn management in one dashboard',
-    description: 'Winston runs the paperwork of a group of companies from one dashboard, so quotes, invoices, expenses and contracts stop living in separate tools. Every document is generated and exported as PDF, and a built-in content tool turns news articles into LinkedIn posts with GPT-4o-mini and publishes them.',
-    icon: '🤖',
-    thumbnail: '/assets/projects/winston/winston-1-thumb.webp?v=20261110',
+    title: 'Croft',
+    shortDescription: 'The admin butler of a group of companies: invoices, quotes, expenses, contracts, projects and social posts in one dashboard',
+    description: 'Croft runs the paperwork of a group of companies from one dashboard, so quotes, invoices, expenses, clients, projects, time tracking and contracts stop living in separate tools. Every document exports as a PDF set in Croft Serif, the typeface we drew for it. A built-in content tool turns news articles into social media posts with Gemini and publishes them, and an MCP server lets Claude look up records and draft invoices.\n\nIts butler keeps a pixel teapot: idle, it lets off a little steam; while a page loads, it comes to the boil. Croft was called Winston until December 2026.',
+    icon: '🫖',
+    thumbnail: '/assets/projects/winston/croft-card.webp',
     media: [
-      '/assets/projects/winston/winston-1.png?v=20261110'
+      '/assets/projects/winston/croft-teapot.mp4',
+      '/assets/projects/winston/croft-login.png',
+      '/assets/projects/winston/croft-dashboard.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'Winston accounting dashboard with CHF, EUR and USD ledgers and status overview'
+      'The Croft pixel teapot letting off steam above the word Croft, beside a loading card where the teapot boils and rattles its lid',
+      'Croft sign-in page: the pixel teapot, the word Croft in Croft Serif and the motto at your service in small capitals above the sign-in form',
+      'Croft accounting dashboard: the sidebar, an italic subtitle under the page title, and CHF, EUR and USD ledgers with their amounts blurred'
     ],
-    tech: ['Flutter Web', 'Dart', 'Firebase', 'OpenAI GPT-4o-mini', 'LinkedIn API', 'Cloud Functions'],
+    tech: ['Flutter Web', 'Dart', 'Firebase', 'Cloud Functions', 'Gemini', 'LinkedIn API', 'MCP'],
     features: [
-      'Quotes, invoices, and business expense management',
-      'Contract creation and tracking',
-      'PDF generation and export for all documents',
-      'Multi-company management from a single dashboard',
-      'AI LinkedIn post generation from articles (GPT-4o-mini)',
-      'Direct LinkedIn publishing via OAuth',
-      'Firebase Authentication and Firestore backend',
-      'Serverless Cloud Functions architecture'
+      'Quotes, invoices and expenses, with PDFs set in Croft Serif like the rest of the app',
+      'Clients, projects, time tracking and contracts',
+      'Several companies from one dashboard, with member and accountant roles',
+      'AI social media posts from news articles (Gemini), published to LinkedIn',
+      'MCP server: Claude can look up records and draft invoices',
+      'Animated pixel teapot for the logo and loading screens',
+      'Firebase Authentication, Firestore and Cloud Functions backend'
     ],
     links: [],
+    related: ['croft-serif'],
     fr: {
       alt: [
-        'Tableau de bord comptable Winston avec registres en CHF, EUR et USD et vue des statuts'
+        'La théière en pixels de Croft laisse échapper de la vapeur au-dessus du mot Croft, à côté d\'une carte de chargement où la théière bout et fait sauter son couvercle',
+        'Page de connexion de Croft : la théière en pixels, le mot Croft en Croft Serif et la devise at your service en petites capitales au-dessus du formulaire',
+        'Tableau de bord comptable de Croft : la barre latérale, un sous-titre en italique sous le titre, et les registres CHF, EUR et USD aux montants floutés'
       ],
       type: 'App web',
-      shortDescription: 'Le majordome administratif : comptabilité, contrats, facturation et LinkedIn assisté par IA dans un seul tableau de bord',
-      description: 'Winston gère la paperasse d\'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document est généré et exporté en PDF, et un outil de contenu intégré transforme des articles d\'actualité en posts LinkedIn avec GPT-4o-mini, puis les publie.',
+      shortDescription: 'Le majordome administratif d\'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord',
+      description: "Croft gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais, clients, projets, suivi du temps et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document s'exporte en PDF composé en Croft Serif, la police que nous avons dessinée pour lui. Un outil de contenu intégré transforme des articles d'actualité en posts pour les réseaux sociaux avec Gemini et les publie, et un serveur MCP permet à Claude de consulter les données et de préparer des factures.\n\nSon majordome a une théière en pixels : au repos, elle laisse échapper un peu de vapeur ; pendant qu'une page charge, elle se met à bouillir. Croft s'appelait Winston jusqu'en décembre 2026.",
       features: [
-        'Gestion des devis, factures et notes de frais',
-        'Création et suivi des contrats',
-        'Génération et export PDF de tous les documents',
-        'Gestion multi-sociétés depuis un seul tableau de bord',
-        'Génération de posts LinkedIn par IA (GPT-4o-mini)',
-        'Publication LinkedIn directe via OAuth',
-        'Backend Firebase Authentication et Firestore',
-        'Architecture serverless Cloud Functions'
+        'Devis, factures et notes de frais, avec des PDF composés en Croft Serif',
+        'Clients, projets, suivi du temps et contrats',
+        'Plusieurs sociétés depuis un seul tableau de bord, avec rôles membre et comptable',
+        'Posts pour les réseaux sociaux générés par IA (Gemini) à partir d\'articles, publiés sur LinkedIn',
+        'Serveur MCP : Claude peut consulter les données et préparer des factures',
+        'Théière en pixels animée pour le logo et les écrans de chargement',
+        'Backend Firebase Authentication, Firestore et Cloud Functions'
       ]
     }
   },
@@ -1713,8 +1718,8 @@ const COLDSNAP_ALL_PROJECTS = [
     title: 'Cooldown Sans',
     // The viewer shows this page live instead of the screenshot (coldsnap.js, renderStage).
     playground: '/lab/cooldown/',
-    shortDescription: 'The typeface we built for all our projects, so that everyone can read them: dyslexic readers, people with low vision, children',
-    description: 'We use Cooldown Sans by default in all our projects. We make serious games, museum exhibits and learning tools, and the people who play them include children, dyslexic readers and people with low vision, so we built a typeface for them.\n\nDyslexia: d and q can end in a rounded tail, so they are never b and p turned around, and letters sit a little further apart.\n\nLow vision: the height of the lowercase letters adjusts, for small text and for kiosk screens read from a few steps away.\n\nFor fun: each letter can tilt its own way, as if written by hand, and dots can turn into little snowflakes, because a game should look like one.',
+    shortDescription: 'The typeface we built for our games, apps and exhibits, so that everyone can read them: dyslexic readers, people with low vision, children',
+    description: 'We use Cooldown Sans by default in our games, apps and exhibits. We make serious games, museum exhibits and learning tools, and the people who play them include children, dyslexic readers and people with low vision, so we built a typeface for them.\n\nDyslexia: d and q can end in a rounded tail, so they are never b and p turned around, and letters sit a little further apart.\n\nLow vision: the height of the lowercase letters adjusts, for small text and for kiosk screens read from a few steps away.\n\nFor fun: each letter can tilt its own way, as if written by hand, and dots can turn into little snowflakes, because a game should look like one.',
     icon: '❄',
     thumbnail: '/assets/projects/cooldown/cooldown-1-thumb.webp?v=20261120b',
     media: [
@@ -1734,13 +1739,14 @@ const COLDSNAP_ALL_PROJECTS = [
     links: [
       { label: 'GitHub', href: 'https://github.com/Yukisando/cooldown-font', icon: 'fa-github' }
     ],
+    related: ['croft-serif'],
     fr: {
       alt: [
         'Les mots Cooldown Sans avec un flocon, les lettres b d p q avec des queues sur d et q, Aa avec des minuscules plus hautes, le mot wobble aux lettres penchées, et les graisses de 300 à 700'
       ],
       type: 'Police de caractères',
-      shortDescription: 'La police que nous avons créée pour tous nos projets, pour que chacun puisse les lire : lecteurs dyslexiques, malvoyants, enfants',
-      description: "Nous utilisons Cooldown Sans par défaut dans tous nos projets. Nous faisons des serious games, des installations de musée et des outils pédagogiques, et parmi celles et ceux qui y jouent il y a des enfants, des lecteurs dyslexiques et des personnes malvoyantes : nous avons donc construit une police pour eux.\n\nDyslexie : d et q peuvent se terminer par une queue arrondie, pour ne jamais être un b ou un p retourné, et les lettres sont un peu plus espacées.\n\nBasse vision : la hauteur des minuscules se règle, pour les petits textes et les écrans de bornes lus à quelques pas.\n\nPour jouer : chaque lettre peut pencher à sa façon, comme écrite à la main, et les points peuvent devenir de petits flocons, parce qu'un jeu doit en avoir l'air.",
+      shortDescription: 'La police que nous avons créée pour nos jeux, apps et installations, pour que chacun puisse les lire : lecteurs dyslexiques, malvoyants, enfants',
+      description: "Nous utilisons Cooldown Sans par défaut dans nos jeux, apps et installations. Nous faisons des serious games, des installations de musée et des outils pédagogiques, et parmi celles et ceux qui y jouent il y a des enfants, des lecteurs dyslexiques et des personnes malvoyantes : nous avons donc construit une police pour eux.\n\nDyslexie : d et q peuvent se terminer par une queue arrondie, pour ne jamais être un b ou un p retourné, et les lettres sont un peu plus espacées.\n\nBasse vision : la hauteur des minuscules se règle, pour les petits textes et les écrans de bornes lus à quelques pas.\n\nPour jouer : chaque lettre peut pencher à sa façon, comme écrite à la main, et les points peuvent devenir de petits flocons, parce qu'un jeu doit en avoir l'air.",
       features: [
         'Queues sur d et q (jeu stylistique ss03) : b, d, p et q ne se ressemblent plus en miroir',
         'Hauteur des minuscules réglable pour les petits textes et les écrans lus de loin',
@@ -1751,6 +1757,50 @@ const COLDSNAP_ALL_PROJECTS = [
     }
   },
 
+  {
+    id: 'croft-serif',
+    category: 'Open Source',
+    type: 'Typeface',
+    title: 'Croft Serif',
+    shortDescription: "A refined, understated serif with the quiet elegance of an English manor and the composed character of a butler",
+    description: "A refined, understated typeface with the quiet elegance of a traditional English manor and the composed, attentive character of a distinguished butler.\n\nTimeless and carefully considered, with a touch of old-world charm, but never stiff, pompous or overly ornate. It feels welcoming, dependable and effortlessly sophisticated.",
+    icon: '🫖',
+    thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp',
+    media: [
+      '/assets/projects/croft-serif/croft-serif-1.png',
+      '/assets/projects/croft-serif/croft-serif-2.png'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif',
+      'The characters ij: 12.50… !? set very large in Croft Serif'
+    ],
+    features: [
+      'Lining, tabular figures by default: amounts line up in tables and invoices',
+      'Croft Serif SC: true small capitals for mottos and labels',
+      'Regular, Medium, SemiBold and Bold, with italics; Western and Central European accents, € and typographic punctuation',
+      'Sets all of Croft, from the sidebar to its invoice and quote PDFs',
+      'Drawn from EB Garamond, free under the SIL Open Font License'
+    ],
+    links: [],
+    related: ['winston', 'cooldown'],
+    fr: {
+      alt: [
+        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif',
+        'Les caractères ij: 12.50… !? composés en très grand en Croft Serif'
+      ],
+      type: 'Police de caractères',
+      shortDescription: "Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome",
+      description: "Une police raffinée et discrète, avec l'élégance tranquille d'un manoir anglais traditionnel et le caractère posé et prévenant d'un majordome distingué.\n\nIntemporelle et soigneusement pensée, avec une touche de charme d'antan, mais jamais guindée, pompeuse ou trop ornée. Elle se veut accueillante, fiable et naturellement raffinée.",
+      features: [
+        'Chiffres alignés et à chasse fixe par défaut : les montants s\'alignent dans les tableaux et factures',
+        'Croft Serif SC : de vraies petites capitales pour devises et étiquettes',
+        'Regular, Medium, SemiBold et Bold, avec italiques ; accents d\'Europe de l\'Ouest et centrale, € et ponctuation typographique',
+        'Compose tout Croft, de la barre latérale aux factures et devis PDF',
+        'Dessinée à partir d\'EB Garamond, libre sous licence SIL Open Font License'
+      ]
+    }
+  },
 ];
 
 // hidden: true = unlisted. The project keeps its pages (/projets/<id>/, /en/projects/<id>/) so its
