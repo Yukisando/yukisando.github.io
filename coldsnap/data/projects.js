@@ -1719,7 +1719,7 @@ const COLDSNAP_ALL_PROJECTS = [
     // The viewer shows this page live instead of the screenshot (coldsnap.js, renderStage).
     playground: '/lab/cooldown/',
     shortDescription: 'The typeface we built for our games, apps and exhibits, so that everyone can read them: dyslexic readers, people with low vision, children',
-    description: 'We use Cooldown Sans by default in our games, apps and exhibits (our professional tools get its sibling, Croft Serif). We make serious games, museum exhibits and learning tools, and the people who play them include children, dyslexic readers and people with low vision, so we built a typeface for them.\n\nDyslexia: d and q can end in a rounded tail, so they are never b and p turned around, and letters sit a little further apart.\n\nLow vision: the height of the lowercase letters adjusts, for small text and for kiosk screens read from a few steps away.\n\nFor fun: each letter can tilt its own way, as if written by hand, and dots can turn into little snowflakes, because a game should look like one.',
+    description: 'We use Cooldown Sans by default in our games, apps and exhibits. We make serious games, museum exhibits and learning tools, and the people who play them include children, dyslexic readers and people with low vision, so we built a typeface for them.\n\nDyslexia: d and q can end in a rounded tail, so they are never b and p turned around, and letters sit a little further apart.\n\nLow vision: the height of the lowercase letters adjusts, for small text and for kiosk screens read from a few steps away.\n\nFor fun: each letter can tilt its own way, as if written by hand, and dots can turn into little snowflakes, because a game should look like one.',
     icon: '❄',
     thumbnail: '/assets/projects/cooldown/cooldown-1-thumb.webp?v=20261120b',
     media: [
@@ -1746,7 +1746,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'Police de caractères',
       shortDescription: 'La police que nous avons créée pour nos jeux, apps et installations, pour que chacun puisse les lire : lecteurs dyslexiques, malvoyants, enfants',
-      description: "Nous utilisons Cooldown Sans par défaut dans nos jeux, apps et installations (nos outils professionnels ont sa sœur, Croft Serif). Nous faisons des serious games, des installations de musée et des outils pédagogiques, et parmi celles et ceux qui y jouent il y a des enfants, des lecteurs dyslexiques et des personnes malvoyantes : nous avons donc construit une police pour eux.\n\nDyslexie : d et q peuvent se terminer par une queue arrondie, pour ne jamais être un b ou un p retourné, et les lettres sont un peu plus espacées.\n\nBasse vision : la hauteur des minuscules se règle, pour les petits textes et les écrans de bornes lus à quelques pas.\n\nPour jouer : chaque lettre peut pencher à sa façon, comme écrite à la main, et les points peuvent devenir de petits flocons, parce qu'un jeu doit en avoir l'air.",
+      description: "Nous utilisons Cooldown Sans par défaut dans nos jeux, apps et installations. Nous faisons des serious games, des installations de musée et des outils pédagogiques, et parmi celles et ceux qui y jouent il y a des enfants, des lecteurs dyslexiques et des personnes malvoyantes : nous avons donc construit une police pour eux.\n\nDyslexie : d et q peuvent se terminer par une queue arrondie, pour ne jamais être un b ou un p retourné, et les lettres sont un peu plus espacées.\n\nBasse vision : la hauteur des minuscules se règle, pour les petits textes et les écrans de bornes lus à quelques pas.\n\nPour jouer : chaque lettre peut pencher à sa façon, comme écrite à la main, et les points peuvent devenir de petits flocons, parce qu'un jeu doit en avoir l'air.",
       features: [
         'Queues sur d et q (jeu stylistique ss03) : b, d, p et q ne se ressemblent plus en miroir',
         'Hauteur des minuscules réglable pour les petits textes et les écrans lus de loin',
@@ -1763,7 +1763,7 @@ const COLDSNAP_ALL_PROJECTS = [
     type: 'Typeface',
     title: 'Croft Serif',
     shortDescription: "A refined, understated serif with the quiet elegance of an English manor and the composed character of a butler",
-    description: "Croft Serif carries Croft's identity into type: the quiet elegance of a traditional English manor, and the composed, attentive character of a distinguished butler.\n\nTimeless and carefully considered, with a touch of old-world charm, but never stiff, pompous or overly ornate. It feels welcoming, dependable and effortlessly sophisticated.\n\nIt sets all of Croft, and now all of our professional work. Cooldown Sans keeps the playful projects.",
+    description: "A refined, understated typeface with the quiet elegance of a traditional English manor and the composed, attentive character of a distinguished butler.\n\nTimeless and carefully considered, with a touch of old-world charm, but never stiff, pompous or overly ornate. It feels welcoming, dependable and effortlessly sophisticated.",
     icon: '🫖',
     thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp',
     media: [
@@ -1791,7 +1791,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'Police de caractères',
       shortDescription: "Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome",
-      description: "Croft Serif porte l'identité de Croft jusque dans la typographie : l'élégance discrète d'un manoir anglais traditionnel, et le caractère posé et prévenant d'un majordome distingué.\n\nIntemporelle et soigneusement pensée, avec une touche de charme d'antan, mais jamais guindée, pompeuse ou trop ornée. Elle se veut accueillante, fiable et naturellement raffinée.\n\nElle compose tout Croft, et désormais tous nos projets professionnels. Cooldown Sans garde les projets ludiques.",
+      description: "Une police raffinée et discrète, avec l'élégance tranquille d'un manoir anglais traditionnel et le caractère posé et prévenant d'un majordome distingué.\n\nIntemporelle et soigneusement pensée, avec une touche de charme d'antan, mais jamais guindée, pompeuse ou trop ornée. Elle se veut accueillante, fiable et naturellement raffinée.",
       features: [
         'Chiffres alignés et à chasse fixe par défaut : les montants s\'alignent dans les tableaux et factures',
         'Croft Serif SC : de vraies petites capitales pour devises et étiquettes',
