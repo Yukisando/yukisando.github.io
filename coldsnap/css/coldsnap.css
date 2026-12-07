@@ -1752,8 +1752,17 @@ video.viewer__shot {
   border: 1px solid var(--border-color);
   cursor: pointer;
   transition: transform 0.35s var(--ease-out), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+/* The first cards slide in once the shelf comes on screen (js renderShelf) */
+.project-card.is-entering {
   animation: cardIn 0.5s var(--ease-out) both;
   animation-delay: calc(var(--i, 0) * 35ms);
+}
+
+.project-grid.is-waiting .project-card.is-entering {
+  animation: none;
+  opacity: 0;
 }
 
 @keyframes cardIn {

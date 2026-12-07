@@ -1054,6 +1054,12 @@ function initViewer() {
 }
 
 // ── Shelf ──────────────────────────────────────────────────
+// Only the first cards play the entrance, and only once the shelf is on screen. On a fresh load
+// it sits under the hero, where ~30 cards animating at once cost frames for an effect nobody saw
+// (Nathan, 2026-12-07: performance over effect).
+const ENTER_CARDS = 8;
+let shelfSeen = false;
+
 function renderShelf() {
   const grid = document.getElementById('projectGrid');
   if (!grid) return;
@@ -1065,7 +1071,12 @@ function renderShelf() {
     : '') + createProjectCard(project, i)).join('');
   // Stagger index for the entrance animation, set through the CSSOM (style="" in markup
   // is blocked by the CSP).
-  grid.querySelectorAll('.project-card[data-i]').forEach(card => card.style.setProperty('--i', card.dataset.i));
+  grid.querySelectorAll('.project-card[data-i]').forEach(card => {
+    if (+card.dataset.i >= ENTER_CARDS) return;
+    card.classList.add('is-entering');
+    card.style.setProperty('--i', card.dataset.i);
+  });
+  grid.classList.toggle('is-waiting', !shelfSeen);
   updateShelfFold();
 }
 
@@ -1124,6 +1135,13 @@ function setShelfOpen(open) {
 
 function initShelf() {
   const grid = document.getElementById('projectGrid');
+  const seen = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    shelfSeen = true;
+    grid.classList.remove('is-waiting');
+    seen.disconnect();
+  }, { rootMargin: '0px 0px -60px 0px' });
+  seen.observe(grid);
   document.getElementById('shelfToggle').addEventListener('click', () => setShelfOpen(!shelfOpen));
 
   grid.addEventListener('click', e => {
@@ -1192,6 +1210,9 @@ function initHeroCards() {
 
   let W = table.clientWidth;
   let H = table.clientHeight;
+  // The table's size is read only when it changes: reading it in every frame forced a full
+  // layout per frame while the page was still settling.
+  new ResizeObserver(() => { W = table.clientWidth; H = table.clientHeight; }).observe(table);
   const launchTime = Date.now();
   const cards = [];
   let animId = null;
@@ -1222,8 +1243,11 @@ function initHeroCards() {
     el.dataset.projectId = project.id;
 
     const thumbnail = i18n.field(project, 'thumbnail');
+    // Cards are 148 px wide: the 360 px copy is plenty, even on a 2x screen.
+    const small = thumbnail && mediaVariant(thumbnail, 'sm.webp');
+    const smallSize = small && (window.CS_MEDIA_SIZES || {})[small.split('?')[0]];
     const thumb = thumbnail
-      ? `<img src="${thumbnail}" alt="" draggable="false">`
+      ? `<img src="${smallSize ? small : thumbnail}" alt=""${smallSize ? ` width="${smallSize[0]}" height="${smallSize[1]}"` : ''} decoding="async" draggable="false">`
       : `<div class="physics-card-icon">${project.icon || '🎮'}</div>`;
 
     el.innerHTML = `
@@ -1618,8 +1642,6 @@ function initHeroCards() {
     lastTs = ts;
     const dt = Math.min(rawDt / 16.67, 3);
 
-    W = table.clientWidth;
-    H = table.clientHeight;
     const elapsed = Date.now() - launchTime;
 
     if (frozen) return;
