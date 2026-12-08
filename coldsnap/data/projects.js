@@ -236,7 +236,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.maya', icon: 'fa-android', style: 'play-store' },
-      { label: 'App Store', href: 'https://apps.apple.com/fr/app/id6820991824', icon: 'fa-apple', style: 'app-store', soon: true },
+      { label: 'App Store', href: 'https://apps.apple.com/fr/app/id6820991824', icon: 'fa-apple', style: 'app-store' },
       { label: 'Try the App', labelFr: 'Essayer l\'app', href: 'https://app.mayaville.fr/', icon: 'fa-mobile' },
       { label: 'Visit Website', labelFr: 'Site web', href: 'https://mayaville.fr/', icon: 'fa-globe', secondary: true },
     ],
@@ -318,8 +318,8 @@ const COLDSNAP_ALL_PROJECTS = [
       'Natural offline voices; no account, no ads, no tracking'
     ],
     links: [
-      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.parrot', icon: 'fa-android', style: 'play-store', soon: true },
-      { label: 'App Store', href: 'https://apps.apple.com/', icon: 'fa-apple', style: 'app-store', soon: true }
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.parrot', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/parrot/id6842426516', icon: 'fa-apple', style: 'app-store' }
     ],
     fr: {
       alt: [
