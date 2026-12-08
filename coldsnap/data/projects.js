@@ -990,6 +990,69 @@ const COLDSNAP_ALL_PROJECTS = [
     }
   },
   {
+    id: 'cupcast',
+    category: 'Flutter Apps',
+    fit: ['app', 'public'],
+    type: 'Mobile App',
+    title: 'CupCast',
+    shortDescription: 'Daily cup reading: show the bottom of your cup and get your sign of the day',
+    description: 'CupCast brings traditional cup reading to the phone. After your drink, turn the cup and show its bottom to the camera: CupCast checks it really is a cup, reads its figures from the handle down to the bottom, and seals a sign of the day that stays fixed until midnight. The same cup gives the same sign all day. Each sign has a clarity (clear, faint or veiled), a title drawn from its figures and a short reading for the day ahead. A journal keeps past signs. A one-time Premium purchase adds the deep reading and up to three cups a day. Everything runs on the phone: no account, no ads, photos never leave it.',
+    icon: '☕',
+    thumbnail: '/assets/projects/cupcast/cupcast-card.webp',
+    media: [
+      '/assets/projects/cupcast/cupcast-en-1.jpg',
+      '/assets/projects/cupcast/cupcast-en-2.jpg',
+      '/assets/projects/cupcast/cupcast-en-3.jpg',
+      '/assets/projects/cupcast/cupcast-en-4.jpg'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'Home screen: the photo of the day\'s cup and its sealed sign',
+      'A sign of the day with its clarity, its reading and the offer to read it deeper',
+      'The cup rite: drink, turn the cup, show its bottom, one cup one sign',
+      'The sign journal with three past cups and their clarity'
+    ],
+    tech: ['Flutter', 'Dart', 'Camera', 'On-device image recognition', 'In-app purchase'],
+    features: [
+      'Live camera guide that only seals a real cup',
+      'Same cup, same sign all day',
+      'Sign clarity: clear, faint or veiled',
+      'Readings built from traditional cup figures, in French and English',
+      'Sign journal, and sharing with the cup photo',
+      'Premium one-time purchase: deep reading, up to three cups a day',
+      'Fully offline: no account, no ads, photos stay on the phone'
+    ],
+    links: [
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.cupcast', icon: 'fa-android', style: 'play-store' }
+    ],
+    fr: {
+      alt: [
+        'Accueil : la photo de la tasse du jour et son signe scellé',
+        'Un signe du jour avec sa netteté, sa lecture et l\'offre de l\'approfondir',
+        'Le rite de la tasse : boire, tourner la tasse, présenter le fond, une tasse un signe',
+        'Le journal des signes avec trois tasses passées et leur netteté'
+      ],
+      type: 'App mobile',
+      shortDescription: 'Lecture de tasse du jour : présentez le fond de votre tasse, recevez votre signe',
+      description: 'CupCast met la lecture de tasse traditionnelle dans le téléphone. Après votre boisson, tournez la tasse et présentez son fond à la caméra : CupCast vérifie que c\'est bien une tasse, lit ses figures de l\'anse jusqu\'au fond et scelle un signe du jour qui reste fixe jusqu\'à minuit. La même tasse donne le même signe toute la journée. Chaque signe a une netteté (net, ténu ou voilé), un titre tiré de ses figures et une courte lecture pour la journée. Un journal garde les signes passés. Un achat Premium unique ajoute la lecture approfondie et jusqu\'à trois tasses par jour. Tout tourne sur le téléphone : sans compte, sans publicité, les photos n\'en sortent jamais.',
+      media: [
+        '/assets/projects/cupcast/cupcast-fr-1.jpg',
+        '/assets/projects/cupcast/cupcast-fr-2.jpg',
+        '/assets/projects/cupcast/cupcast-fr-3.jpg',
+        '/assets/projects/cupcast/cupcast-fr-4.jpg'
+      ],
+      features: [
+        'Guide caméra en direct qui ne scelle qu\'une vraie tasse',
+        'Même tasse, même signe toute la journée',
+        'Netteté du signe : net, ténu ou voilé',
+        'Lectures tirées des figures traditionnelles de la tasse, en français et en anglais',
+        'Journal des signes, et partage avec la photo de la tasse',
+        'Achat Premium unique : lecture approfondie, jusqu\'à trois tasses par jour',
+        'Entièrement hors ligne : sans compte, sans publicité, les photos restent sur le téléphone'
+      ]
+    }
+  },
+  {
     id: 'badger',
     category: 'Flutter Apps',
     fit: ['app', 'company'],

@@ -31,6 +31,7 @@ ColdSnap is a gamification studio based in Mouans-Sartoux (French Riviera, Franc
 - [Prismo](https://coldsnap.fr/en/projects/prismo/) (VR Training): Standalone VR on Meta Quest that makes people want to work in care jobs: 360° scenes, an impairment simulator for two, a scenario workshop
 - [PropOS](https://coldsnap.fr/en/projects/propos/) (Film & TV Tool): Fake phone screens for film and TV sets, triggered live from a control room and mirrored in real time
 - [Sandlog](https://coldsnap.fr/en/projects/sandlog/) (Mobile App): Voice dream journal: open the app, speak, and your dream is saved automatically
+- [CupCast](https://coldsnap.fr/en/projects/cupcast/) (Mobile App): Daily cup reading: show the bottom of your cup and get your sign of the day
 - [Badger](https://coldsnap.fr/en/projects/badger/) (Mobile App): NFC-powered digital business card, share contacts by tapping phones
 - [ColisMarket](https://coldsnap.fr/en/projects/colismarket/) (Mobile App): Parcel relay point management app with OCR scanning for package tracking
 - [Patoune](https://coldsnap.fr/en/projects/patoune/) (Mobile App): Cat claw trimming tracker to visualize and schedule your cat's nail maintenance
