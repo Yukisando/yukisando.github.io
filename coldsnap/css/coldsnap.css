@@ -2367,8 +2367,9 @@ video.viewer__shot {
   left: 0;
   right: 0;
   bottom: 0;
+  /* No backdrop-filter: under a 90% black it barely showed, and Firefox re-blurred the whole
+     screen every frame of the card-opening fade (27 fps instead of 120, 2026-12-09). */
   background: rgba(0, 0, 0, 0.9);
-  backdrop-filter: blur(5px);
   z-index: 2000;
   display: none;
   align-items: center;

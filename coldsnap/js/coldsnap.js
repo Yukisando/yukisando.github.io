@@ -64,6 +64,9 @@ function syncProjectModalMedia() {
     if (!video) return;
 
     if (index === currentSlide) {
+      // While the card is still opening, the video waits (playCardOpen starts it after):
+      // decoding it during the flight made the Croft popup stutter.
+      if (cardAnimations.length) return;
       video.play().catch((error) => console.log('Video autoplay failed:', error));
     } else {
       video.pause();
@@ -261,7 +264,9 @@ function playCardOpen(card) {
   cardAnimations = animations;
 
   Promise.all(animations.map(animation => animation.finished)).then(() => {
-    if (cardAnimations === animations) stopCardAnimations();
+    if (cardAnimations !== animations) return;
+    stopCardAnimations();
+    syncProjectModalMedia();
   }).catch(() => {});
 }
 
@@ -361,7 +366,7 @@ function openModal(projectRef, fromCard) {
     const slides = media.map((item, index) => {
       if (item.endsWith('.mp4') || item.endsWith('.webm')) {
         return `<div class="carousel-slide ${index === 0 ? 'active' : ''}">
-          <video src="${item}" controls autoplay muted loop playsinline preload="metadata"></video>
+          <video src="${item}" controls muted loop playsinline preload="metadata"></video>
         </div>`;
       } else {
         return `<div class="carousel-slide ${index === 0 ? 'active' : ''}">
@@ -458,13 +463,14 @@ function openModal(projectRef, fromCard) {
   modal.classList.add('active');
   document.body.style.overflow = 'hidden';
 
+  // The card animation starts first, so the carousel knows to hold its video until it ends.
+  modalCard = fromCard || null;
+  if (modalCard && !prefersReducedMotion()) playCardOpen(modalCard);
+
   // Initialize carousel
   if (media && media.length > 0) {
     initCarousel();
   }
-
-  modalCard = fromCard || null;
-  if (modalCard && !prefersReducedMotion()) playCardOpen(modalCard);
 }
 
 function closeModal(event) {
