@@ -35,10 +35,6 @@ function escapeAttr(value) {
   return String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;');
 }
 
-// Current carousel state
-let currentSlide = 0;
-let totalSlides = 0;
-
 // Zoom state
 let zoomImages = [];
 const zoomAlts = new Map(); // original file -> description
@@ -54,66 +50,6 @@ function stopProjectModalMedia(reset = false) {
       video.currentTime = 0;
     }
   });
-}
-
-function syncProjectModalMedia() {
-  const slides = document.querySelectorAll('.carousel-slide');
-
-  slides.forEach((slide, index) => {
-    const video = slide.querySelector('video');
-    if (!video) return;
-
-    if (index === currentSlide) {
-      // While the card is still opening, the video waits (playCardOpen starts it after):
-      // decoding it during the flight made the Croft popup stutter.
-      if (cardAnimations.length) return;
-      video.play().catch((error) => console.log('Video autoplay failed:', error));
-    } else {
-      video.pause();
-      video.currentTime = 0;
-    }
-  });
-}
-
-// Carousel functions
-function initCarousel() {
-  currentSlide = 0;
-  updateCarousel();
-}
-
-function updateCarousel() {
-  const slides = document.querySelectorAll('.carousel-slide');
-  const dots = document.querySelectorAll('.carousel-dot');
-  const counter = document.querySelector('.carousel-counter');
-  
-  slides.forEach((slide, index) => {
-    slide.classList.toggle('active', index === currentSlide);
-  });
-
-  syncProjectModalMedia();
-  
-  dots.forEach((dot, index) => {
-    dot.classList.toggle('active', index === currentSlide);
-  });
-  
-  if (counter) {
-    counter.textContent = `${currentSlide + 1} / ${totalSlides}`;
-  }
-}
-
-function nextSlide() {
-  currentSlide = (currentSlide + 1) % totalSlides;
-  updateCarousel();
-}
-
-function prevSlide() {
-  currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
-  updateCarousel();
-}
-
-function goToSlide(index) {
-  currentSlide = index;
-  updateCarousel();
 }
 
 // Zoom functions
@@ -266,7 +202,7 @@ function playCardOpen(card) {
   Promise.all(animations.map(animation => animation.finished)).then(() => {
     if (cardAnimations !== animations) return;
     stopCardAnimations();
-    syncProjectModalMedia();
+    popupView.root.querySelectorAll('video').forEach(video => video.play().catch(() => {}));
   }).catch(() => {});
 }
 
@@ -347,130 +283,21 @@ function openModal(projectRef, fromCard) {
     ? projectRef
     : COLDSNAP_PROJECTS.find(p => p.id === projectRef);
   if (!project) return;
-  const field = name => i18n.field(project, name);
 
   const modal = document.getElementById('projectModal');
-  const modalBody = document.getElementById('modalBody');
-  const modalFooter = document.getElementById('modalFooter');
-
   stopProjectModalMedia(true);
-  
-  // Build carousel HTML for media
-  const media = field('media');
-  let galleryHTML = '';
-  if (media && media.length > 0) {
-    totalSlides = media.length;
-    
-    zoomImages = media.filter(m => !m.endsWith('.mp4') && !m.endsWith('.webm'));
-
-    const slides = media.map((item, index) => {
-      if (item.endsWith('.mp4') || item.endsWith('.webm')) {
-        return `<div class="carousel-slide ${index === 0 ? 'active' : ''}">
-          <video src="${item}" controls muted loop playsinline preload="metadata"></video>
-        </div>`;
-      } else {
-        return `<div class="carousel-slide ${index === 0 ? 'active' : ''}">
-          <img src="${item}" alt="${escapeAttr(project.title)}" loading="lazy" data-zoom="${escapeAttr(item)}">
-        </div>`;
-      }
-    }).join('');
-    
-    const dots = media.map((_, index) => 
-      `<button class="carousel-dot ${index === 0 ? 'active' : ''}" data-slide="${index}"></button>`
-    ).join('');
-    
-    galleryHTML = `
-      <div class="modal-carousel">
-        <div class="carousel-container">
-          ${slides}
-          ${media.length > 1 ? `
-            <button class="carousel-btn prev"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-left"/></svg></button>
-            <button class="carousel-btn next"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-right"/></svg></button>
-          ` : ''}
-        </div>
-        ${media.length > 1 ? `
-          <div class="carousel-dots">${dots}</div>
-          <div class="carousel-counter">1 / ${media.length}</div>
-        ` : ''}
-      </div>
-    `;
-  }
-  
-  let techHTML = '';
-  if (project.tech && project.tech.length > 0) {
-    techHTML = `
-      <h3>${i18n.t('modal.tech')}</h3>
-      <div class="modal-tech-stack">
-        ${project.tech.map(t => `<span class="tech-tag">${t}</span>`).join('')}
-      </div>
-    `;
-  }
-  
-  let linksHTML = '';
-  if (project.links && project.links.length > 0) {
-    linksHTML = `
-      <div class="modal-links">
-        ${project.links.map(link => {
-    if (link.copy) return copyButtonHTML(link);
-    if (link.soon) {
-      return `
-      <span class="modal-link ${link.style || ''} soon" aria-disabled="true">
-        ${link.icon ? `${icon(link.icon)}` : ''}
-        ${i18n.lang === 'fr' && link.labelFr ? link.labelFr : link.label}
-        <small class="soon-tag">${i18n.lang === 'fr' ? 'bientôt' : 'soon'}</small>
-      </span>
-    `;
-    }
-          const external = !link.href.startsWith('mailto:');
-          return `
-          <a href="${escapeAttr(resolveHref(link.href))}" class="modal-link ${link.style ? link.style : (link.secondary ? 'secondary' : '')}"${external ? ' target="_blank" rel="noopener"' : ''}>
-            ${link.icon ? `${icon(link.icon)}` : ''}
-            ${i18n.lang === 'fr' && link.labelFr ? link.labelFr : link.label}
-          </a>
-        `;
-        }).join('')}
-      </div>
-    `;
-  }
-
-  const description = field('description');
-  const features = field('features');
-
-  modalBody.innerHTML = `
-    <div class="modal-header">
-      <span class="project-type">${field('type')}</span>
-      <h2>${field('title')}</h2>
-    </div>
-    ${galleryHTML}
-    <div class="modal-body">
-      ${description ? `<p>${description}</p>` : ''}
-      ${features ? `
-        <h3>${i18n.t('modal.features')}</h3>
-        <ul>
-          ${features.map(f => `<li>${f}</li>`).join('')}
-        </ul>
-      ` : ''}
-      ${techHTML}
-    </div>
-  `;
-
-  if (modalFooter) {
-    const footerHTML = coinSlotHTML(project) + linksHTML;
-    modalFooter.innerHTML = footerHTML;
-    modalFooter.classList.toggle('is-empty', !footerHTML);
-  }
-  
   modal.classList.add('active');
   document.body.style.overflow = 'hidden';
 
-  // The card animation starts first, so the carousel knows to hold its video until it ends.
+  // The card animation starts first, so the stage knows to hold its video until it ends.
   modalCard = fromCard || null;
   if (modalCard && !prefersReducedMotion()) playCardOpen(modalCard);
 
-  // Initialize carousel
-  if (media && media.length > 0) {
-    initCarousel();
-  }
+  popupView.project = project;
+  popupView.index = 0;
+  popupView.expanded = false;
+  popupView.root.scrollTop = 0;
+  renderView(popupView);
 }
 
 function closeModal(event) {
@@ -483,7 +310,8 @@ function closeModal(event) {
 
   const card = modalCard;
   modalCard = null;
-  if (card && !prefersReducedMotion()) {
+  if (card && popupView.project !== card.project) card.el.style.visibility = '';
+  else if (card && !prefersReducedMotion()) {
     modalClosing = true;
     playCardClose(card).then(() => {
       resetModal();
@@ -502,18 +330,9 @@ function closeModal(event) {
 function resetModal() {
   const modal = document.getElementById('projectModal');
   modal.classList.remove('active');
-  const modalBody = document.getElementById('modalBody');
-  const modalFooter = document.getElementById('modalFooter');
-  if (modalBody) {
-    modalBody.innerHTML = '';
-  }
-  if (modalFooter) {
-    modalFooter.innerHTML = '';
-    modalFooter.classList.add('is-empty');
-  }
+  popupView.project = null;
+  popupView.root.innerHTML = '';
   document.body.style.overflow = '';
-  currentSlide = 0;
-  totalSlides = 0;
 }
 
 // Close modal with Escape key
@@ -521,6 +340,8 @@ document.addEventListener('keydown', function(event) {
   const zoomActive = document.getElementById('zoomModal').classList.contains('active');
   const modalActive = document.getElementById('projectModal').classList.contains('active');
   if (!zoomActive && !modalActive) return;
+  // The popup's own view already handled this key (focus inside it).
+  if (event.defaultPrevented) return;
 
   if (event.key === 'Escape') {
     if (zoomActive) closeZoom();
@@ -528,11 +349,11 @@ document.addEventListener('keydown', function(event) {
   }
   if (event.key === 'ArrowRight') {
     if (zoomActive) nextZoom();
-    else nextSlide();
+    else stepMedia(popupView, 1);
   }
   if (event.key === 'ArrowLeft') {
     if (zoomActive) prevZoom();
-    else prevSlide();
+    else stepMedia(popupView, -1);
   }
 });
 
@@ -554,10 +375,41 @@ const CATEGORY_ICONS = {
 };
 let activeFilter = 'all';
 let activeProjectId = null;
-let viewerMedia = [];
-let viewerMediaIndex = 0;
 let viewerFlip = 0;
-let viewerExpanded = false;
+
+// One project view, drawn in two places: the viewer under Work (with the pager through the
+// filtered projects) and the popup a hero card opens into. Same content in both (Nathan, 2026-12-09).
+const mainView = {
+  key: 'viewer',
+  pager: true,
+  media: [],
+  index: 0,
+  expanded: false,
+  get root() { return document.getElementById('projectViewer'); },
+  get project() { return COLDSNAP_PROJECTS.find(p => p.id === activeProjectId); },
+  get near() { return viewerNear; },
+  related: id => openRelated(id),
+};
+const popupView = {
+  key: 'popup',
+  pager: false,
+  media: [],
+  index: 0,
+  expanded: false,
+  project: null,
+  near: true,
+  get root() { return document.getElementById('modalBody'); },
+  related(id) {
+    const project = COLDSNAP_PROJECTS.find(p => p.id === id);
+    if (!project) return;
+    stopProjectModalMedia(true);
+    this.project = project;
+    this.index = 0;
+    this.expanded = false;
+    this.root.scrollTop = 0;
+    renderView(this);
+  },
+};
 let shelfOpen = false;
 
 const isVideo = src => /\.(mp4|webm)(\?|$)/i.test(src);
@@ -636,7 +488,7 @@ function setFilter(category) {
   renderFilters();
   const list = visibleProjects();
   if (list.some(p => p.id === activeProjectId)) {
-    renderViewer();
+    renderView(mainView);
   } else if (list.length) {
     showProject((list.find(p => p.featured) || list[0]).id, { animate: true });
   }
@@ -668,7 +520,7 @@ function renderWork() {
         </div>
       </div>
     `;
-    initViewer();
+    bindView(mainView);
     initShelf();
     watchViewer();
   }
@@ -683,7 +535,7 @@ function renderWork() {
       requestAnimationFrame(() => document.getElementById('work').scrollIntoView({ behavior: 'instant' }));
     }
   }
-  renderViewer();
+  renderView(mainView);
   renderShelf();
 }
 
@@ -693,8 +545,8 @@ function showProject(id, { animate = false, scroll = false, direction = 1 } = {}
   if (!project || !viewer) return;
   const changed = id !== activeProjectId;
   activeProjectId = id;
-  viewerMediaIndex = 0;
-  if (changed) viewerExpanded = false;
+  mainView.index = 0;
+  if (changed) mainView.expanded = false;
   markActiveCard();
 
   // ?project=<id> makes the current project shareable.
@@ -714,7 +566,7 @@ function showProject(id, { animate = false, scroll = false, direction = 1 } = {}
     ? document.activeElement.dataset.step
     : null;
   const swap = () => {
-    renderViewer();
+    renderView(mainView);
     if (step) {
       const again = viewer.querySelector(`[data-step="${step}"]`);
       if (again) again.focus();
@@ -747,21 +599,24 @@ function showProject(id, { animate = false, scroll = false, direction = 1 } = {}
   setTimeout(comeBack, 320);
 }
 
-function renderViewer() {
-  const viewer = document.getElementById('projectViewer');
-  const project = COLDSNAP_PROJECTS.find(p => p.id === activeProjectId);
+function renderView(view) {
+  const viewer = view.root;
+  const project = view.project;
   if (!viewer || !project) return;
   const field = name => i18n.field(project, name);
-  const list = visibleProjects();
+  const list = view.pager ? visibleProjects() : [];
   const index = list.findIndex(p => p.id === project.id);
+  // The wizard card isn't a real project: no page to link to.
+  const hasPage = COLDSNAP_PROJECTS.includes(project);
+  const extraId = view.key + 'Extra';
 
-  viewerMedia = projectMedia(project);
-  viewerMediaIndex = Math.min(viewerMediaIndex, Math.max(0, viewerMedia.length - 1));
+  view.media = projectMedia(project);
+  view.index = Math.min(view.index, Math.max(0, view.media.length - 1));
 
-  const strip = viewerMedia.length > 1 ? `
+  const strip = view.media.length > 1 ? `
     <div class="viewer__strip">
-      ${viewerMedia.map((m, i) => `
-        <button type="button" class="viewer__thumb" data-media="${i}" aria-label="${i + 1} / ${viewerMedia.length}: ${escapeAttr(m.alt)}">
+      ${view.media.map((m, i) => `
+        <button type="button" class="viewer__thumb" data-media="${i}" aria-label="${i + 1} / ${view.media.length}: ${escapeAttr(m.alt)}">
           <img src="${escapeAttr(m.mini)}" data-fallback="${escapeAttr(m.full)}" alt="" loading="lazy" draggable="false">
           ${m.video ? '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#play"/></svg>' : ''}
         </button>
@@ -827,11 +682,11 @@ function renderViewer() {
 
   viewer.classList.toggle('is-foldable', foldable);
   viewer.classList.toggle('has-playground', Boolean(project.playground));
-  viewer.classList.toggle('is-expanded', viewerExpanded);
-  viewer.setAttribute('aria-label', project.title);
+  viewer.classList.toggle('is-expanded', view.expanded);
+  viewer.setAttribute('aria-label', field('title'));
   viewer.innerHTML = `
     <div class="viewer__media">
-      <div class="viewer__stage" id="viewerStage"></div>
+      <div class="viewer__stage"></div>
       ${strip}
     </div>
     <div class="viewer__body">
@@ -844,21 +699,21 @@ function renderViewer() {
             <button type="button" class="viewer__step" data-step="1" aria-label="${escapeAttr(i18n.t('viewer.next'))}"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-right"/></svg></button>
           </div>` : ''}
       </div>
-      <h3 class="viewer__title"><a href="${i18n.lang === 'fr' ? '/projets/' : '/en/projects/'}${project.id}/">${project.title}</a></h3>
+      <h3 class="viewer__title">${hasPage ? `<a href="${i18n.lang === 'fr' ? '/projets/' : '/en/projects/'}${project.id}/">${field('title')}</a>` : field('title')}</h3>
       <p class="viewer__desc">${description}</p>
       ${stats ? `<div class="viewer__stats">${stats}</div>` : ''}
-      ${extra ? `<div class="viewer__extra" id="viewerExtra">${extra}</div>` : ''}
+      ${extra ? `<div class="viewer__extra" id="${extraId}">${extra}</div>` : ''}
       ${foldable ? `
-        <button type="button" class="viewer__toggle" data-toggle aria-expanded="${viewerExpanded}" aria-controls="viewerExtra">
-          ${i18n.t(viewerExpanded ? 'viewer.less' : 'viewer.more')} ${icon(viewerExpanded ? 'chevron-up' : 'chevron-down')}
+        <button type="button" class="viewer__toggle" data-toggle aria-expanded="${view.expanded}" aria-controls="${extraId}">
+          ${i18n.t(view.expanded ? 'viewer.less' : 'viewer.more')} ${icon(view.expanded ? 'chevron-up' : 'chevron-down')}
         </button>` : ''}
       ${coinSlotHTML(project)}
       ${links ? `<div class="viewer__links">${links}</div>` : ''}
       ${relatedHTML}
     </div>
   `;
-  renderStage();
-  preloadNeighbours(list, index);
+  renderStage(view);
+  if (view.pager) preloadNeighbours(list, index);
 }
 
 // Fetch the pictures of the next and previous projects in the background,
@@ -896,7 +751,7 @@ function watchViewer() {
     if (!entries.some(e => e.isIntersecting)) return;
     observer.disconnect();
     viewerNear = true;
-    renderStage();
+    renderStage(mainView);
     if (pendingPreload) {
       const run = pendingPreload;
       pendingPreload = null;
@@ -928,14 +783,14 @@ function preloadNeighbours(list, index) {
   else setTimeout(run, 300);
 }
 
-function renderStage() {
-  const stage = document.getElementById('viewerStage');
+function renderStage(view) {
+  const stage = view.root && view.root.querySelector('.viewer__stage');
   if (!stage) return;
-  const project = COLDSNAP_PROJECTS.find(p => p.id === activeProjectId);
-  const item = viewerMedia[viewerMediaIndex];
-  const many = viewerMedia.length > 1;
+  const project = view.project;
+  const item = view.media[view.index];
+  const many = view.media.length > 1;
 
-  if (!viewerNear) {
+  if (!view.near) {
     stage.innerHTML = '';
     return;
   }
@@ -949,11 +804,14 @@ function renderStage() {
     return;
   }
 
+  // In the popup, a video waits while the card is still flying open (playCardOpen starts it):
+  // decoding it during the flight made the Croft popup stutter.
+  const holdVideo = view === popupView && cardAnimations.length > 0;
   let shot;
   if (!item) {
     shot = `<div class="viewer__placeholder">${project.icon || '🎮'}</div>`;
   } else if (item.video) {
-    shot = `<video class="viewer__shot" src="${escapeAttr(item.src)}" data-fallback="${escapeAttr(item.full)}" poster="${escapeAttr(item.view)}" aria-label="${escapeAttr(item.alt)}" autoplay muted loop playsinline controls preload="metadata"></video>`;
+    shot = `<video class="viewer__shot" src="${escapeAttr(item.src)}" data-fallback="${escapeAttr(item.full)}" poster="${escapeAttr(item.view)}" aria-label="${escapeAttr(item.alt)}"${holdVideo ? '' : ' autoplay'} muted loop playsinline controls preload="metadata"></video>`;
   } else {
     shot = `
       <button type="button" class="viewer__zoom" aria-label="${escapeAttr(i18n.t('viewer.zoom'))}">
@@ -967,21 +825,21 @@ function renderStage() {
     ${many ? `
       <button type="button" class="viewer__arrow prev" data-media-step="-1" aria-label="${escapeAttr(i18n.t('viewer.prevMedia'))}"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-left"/></svg></button>
       <button type="button" class="viewer__arrow next" data-media-step="1" aria-label="${escapeAttr(i18n.t('viewer.nextMedia'))}"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-right"/></svg></button>
-      <span class="viewer__count">${viewerMediaIndex + 1} / ${viewerMedia.length}</span>
+      <span class="viewer__count">${view.index + 1} / ${view.media.length}</span>
     ` : ''}
   `;
 
-  document.querySelectorAll('#projectViewer .viewer__thumb').forEach((thumb, i) => {
-    thumb.classList.toggle('is-active', i === viewerMediaIndex);
-    if (i === viewerMediaIndex) thumb.setAttribute('aria-current', 'true');
+  view.root.querySelectorAll('.viewer__thumb').forEach((thumb, i) => {
+    thumb.classList.toggle('is-active', i === view.index);
+    if (i === view.index) thumb.setAttribute('aria-current', 'true');
     else thumb.removeAttribute('aria-current');
   });
 }
 
-function stepMedia(step) {
-  if (viewerMedia.length < 2) return;
-  viewerMediaIndex = (viewerMediaIndex + step + viewerMedia.length) % viewerMedia.length;
-  renderStage();
+function stepMedia(view, step) {
+  if (view.media.length < 2) return;
+  view.index = (view.index + step + view.media.length) % view.media.length;
+  renderStage(view);
 }
 
 function stepProject(step) {
@@ -1003,26 +861,26 @@ function openRelated(id) {
   document.getElementById('projectViewer').focus({ preventScroll: true });
 }
 
-function initViewer() {
-  const viewer = document.getElementById('projectViewer');
+function bindView(view) {
+  const viewer = view.root;
 
   viewer.addEventListener('click', e => {
     const target = e.target.closest('button');
     if (!target || !viewer.contains(target)) return;
     if (target.hasAttribute('data-toggle')) {
       // Unfold in place: no re-render, so the page stays where it is and focus stays on the button.
-      viewerExpanded = !viewerExpanded;
-      viewer.classList.toggle('is-expanded', viewerExpanded);
-      target.setAttribute('aria-expanded', String(viewerExpanded));
-      target.innerHTML = `${i18n.t(viewerExpanded ? 'viewer.less' : 'viewer.more')} ${icon(viewerExpanded ? 'chevron-up' : 'chevron-down')}`;
+      view.expanded = !view.expanded;
+      viewer.classList.toggle('is-expanded', view.expanded);
+      target.setAttribute('aria-expanded', String(view.expanded));
+      target.innerHTML = `${i18n.t(view.expanded ? 'viewer.less' : 'viewer.more')} ${icon(view.expanded ? 'chevron-up' : 'chevron-down')}`;
     }
     else if (target.dataset.step) stepProject(Number(target.dataset.step));
-    else if (target.dataset.related) openRelated(target.dataset.related);
-    else if (target.dataset.mediaStep) stepMedia(Number(target.dataset.mediaStep));
-    else if (target.dataset.media) { viewerMediaIndex = Number(target.dataset.media); renderStage(); }
+    else if (target.dataset.related) view.related(target.dataset.related);
+    else if (target.dataset.mediaStep) stepMedia(view, Number(target.dataset.mediaStep));
+    else if (target.dataset.media) { view.index = Number(target.dataset.media); renderStage(view); }
     else if (target.classList.contains('viewer__zoom')) {
-      zoomImages = viewerMedia.filter(m => !m.video).map(m => m.full);
-      openZoom(viewerMedia[viewerMediaIndex].full);
+      zoomImages = view.media.filter(m => !m.video).map(m => m.full);
+      openZoom(view.media[view.index].full);
     }
   });
 
@@ -1042,8 +900,8 @@ function initViewer() {
     if (e.target.closest('video, a')) return;
     e.preventDefault();
     const step = e.key === 'ArrowRight' ? 1 : -1;
-    if (e.target.closest('.viewer__body')) stepProject(step);
-    else stepMedia(step);
+    if (e.target.closest('.viewer__body')) { if (view.pager) stepProject(step); }
+    else stepMedia(view, step);
   });
 
   // Swipe through the media on touch screens.
@@ -1055,7 +913,7 @@ function initViewer() {
     if (touchX === null) return;
     const dx = e.changedTouches[0].clientX - touchX;
     touchX = null;
-    if (Math.abs(dx) > 40) stepMedia(dx < 0 ? 1 : -1);
+    if (Math.abs(dx) > 40) stepMedia(view, dx < 0 ? 1 : -1);
   }, { passive: true });
 }
 
@@ -1981,14 +1839,7 @@ function bindOverlays() {
   if (modal) {
     modal.addEventListener('click', closeModal); // closes only on the backdrop itself
     modal.querySelector('.modal-close').addEventListener('click', () => closeModal());
-    document.getElementById('modalBody').addEventListener('click', event => {
-      const target = event.target.closest('[data-zoom], [data-slide], .carousel-btn');
-      if (!target) return;
-      if (target.dataset.zoom) openZoom(target.dataset.zoom);
-      else if (target.dataset.slide) goToSlide(Number(target.dataset.slide));
-      else if (target.classList.contains('prev')) prevSlide();
-      else nextSlide();
-    });
+    bindView(popupView);
   }
   const zoom = document.getElementById('zoomModal');
   if (zoom) {
@@ -2019,6 +1870,7 @@ document.addEventListener('DOMContentLoaded', () => {
   i18n.onChange(() => {
     renderFilters();
     renderWork();
+    if (popupView.project) renderView(popupView);
   });
 });
 

@@ -2382,9 +2382,9 @@ video.viewer__shot {
 }
 
 .modal-content {
-  background: var(--bg-card);
-  border-radius: 20px;
-  max-width: 900px;
+  background: var(--bg-raised);
+  border-radius: 24px;
+  max-width: 1120px;
   max-height: 90vh;
   width: 100%;
   overflow: hidden;
@@ -2399,7 +2399,24 @@ video.viewer__shot {
   overflow-y: auto;
   flex: 1 1 auto;
   min-height: 0;
-  padding-bottom: 10px;
+}
+
+/* The popup holds the same project view as the viewer under Work, on the popup's own frame. */
+.viewer--popup {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  min-height: 0;
+}
+
+.viewer--popup .viewer__media {
+  top: 0;
+}
+
+/* Room for the close button in the corner */
+.viewer--popup .viewer__top {
+  padding-right: 48px;
 }
 
 .modal-close {
@@ -2420,134 +2437,6 @@ video.viewer__shot {
 
 .modal-close:hover {
   background: rgba(255, 255, 255, 0.2);
-}
-
-.modal-header {
-  padding: 30px 30px 0;
-}
-
-.modal-header h2 {
-  font-size: 2rem;
-  margin-bottom: 10px;
-  padding-right: 50px;
-}
-
-.modal-header .project-type {
-  color: var(--orange);
-  font-weight: 600;
-  text-transform: uppercase;
-  font-size: 0.85rem;
-  letter-spacing: 0.5px;
-}
-
-/* Carousel Styles */
-.modal-carousel {
-  padding: 20px 30px;
-  position: relative;
-}
-
-.carousel-container {
-  position: relative;
-  width: 100%;
-  height: 350px;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--bg-darker);
-}
-
-.carousel-slide {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.4s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.carousel-slide.active {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.carousel-slide img,
-.carousel-slide video {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  cursor: pointer;
-  transition: transform 0.3s ease;
-}
-
-.carousel-slide img:hover {
-  transform: scale(1.02);
-}
-
-.carousel-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0, 0, 0, 0.7);
-  color: white;
-  border: none;
-  width: 45px;
-  height: 45px;
-  border-radius: 50%;
-  cursor: pointer;
-  font-size: 1.2rem;
-  transition: var(--transition);
-  z-index: 10;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.carousel-btn:hover {
-  background: var(--accent);
-  color: var(--on-orange);
-}
-
-.carousel-btn.prev {
-  left: 10px;
-}
-
-.carousel-btn.next {
-  right: 10px;
-}
-
-.carousel-dots {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 15px;
-}
-
-.carousel-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--border-color);
-  border: none;
-  cursor: pointer;
-  transition: var(--transition);
-  padding: 0;
-}
-
-.carousel-dot.active {
-  background: var(--orange);
-  width: 28px;
-  border-radius: 4px;
-}
-
-.carousel-counter {
-  text-align: center;
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  margin-top: 10px;
 }
 
 /* Zoom Modal */
@@ -2629,69 +2518,6 @@ video.viewer__shot {
   right: 20px;
 }
 
-.modal-gallery {
-  padding: 20px 30px;
-}
-
-.modal-gallery img,
-.modal-gallery video {
-  width: 100%;
-  border-radius: 12px;
-  margin-bottom: 15px;
-}
-
-.modal-body {
-  padding: 0 30px 30px;
-}
-
-.modal-body h3 {
-  color: var(--text-primary);
-  margin: 25px 0 15px;
-  font-size: 1.2rem;
-}
-
-.modal-body p {
-  color: var(--text-secondary);
-  line-height: 1.8;
-}
-
-.modal-tech-stack {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 15px;
-}
-
-.modal-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.modal-footer {
-  display: flex;
-  justify-content: flex-start;
-  margin: 0 30px 30px;
-  padding: 18px 20px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 16px;
-  background:
-    linear-gradient(180deg, rgba(38, 40, 64, 0.96) 0%, rgba(28, 30, 45, 0.98) 100%);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.04),
-    0 10px 24px rgba(0, 0, 0, 0.18);
-  flex: 0 0 auto;
-}
-
-.modal-footer.is-empty {
-  display: none;
-}
-
-.modal-footer .modal-links {
-  width: 100%;
-  margin-top: 0;
-}
-
 .modal-link {
   display: inline-flex;
   align-items: center;
@@ -2766,41 +2592,6 @@ video.viewer__shot {
   transform: translateY(-2px);
 }
 /* Responsive adjustments */
-@media (max-width: 768px) {
-  .carousel-container {
-    height: 250px;
-  }
-  
-  .carousel-btn {
-    width: 35px;
-    height: 35px;
-    font-size: 1rem;
-  }
-  
-  .modal-header h2 {
-    font-size: 1.5rem;
-  }
-  
-  .modal-carousel,
-  .modal-body {
-    padding: 15px 20px;
-  }
-
-  .modal-footer {
-    margin: 0 20px 20px;
-    padding: 16px;
-  }
-
-  .modal-footer .modal-links {
-    flex-direction: column;
-  }
-
-  .modal-footer .modal-link {
-    width: 100%;
-    justify-content: center;
-  }
-}
-
 /* ── Easter eggs ────────────────────────────────────────── */
 .toast {
   position: fixed;
@@ -3695,10 +3486,6 @@ kbd {
 
   .cs-nav__name {
     font-size: 1.15rem;
-  }
-
-  .carousel-container {
-    height: 200px;
   }
 
   /* Compact two-up project tiles; details live in the viewer */
