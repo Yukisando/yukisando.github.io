@@ -135,14 +135,21 @@ function cardTableTransform(card) {
   return `translate(${x}px, ${y}px) rotate(${angle}deg) scale(${card.scale})`;
 }
 
-// Where the card is held up in front of the viewer: centred and upright.
+// Where the card is held up, upright: over the popup's main picture, so opening it shows
+// the project through the card. Without a picture on screen, the middle of the window.
 function cardStage(card) {
   const w = card.el.offsetWidth;
   const h = card.el.offsetHeight;
-  const scale = Math.min(1.8, innerHeight * 0.5 / h, innerWidth * 0.5 / w);
+  const pic = popupView.root && popupView.root.querySelector('.viewer__stage');
+  const r = pic && pic.getBoundingClientRect();
+  const onScreen = r && r.width > w && r.height > h && r.top >= 0 && r.bottom <= innerHeight;
+  const cx = onScreen ? r.left + r.width / 2 : innerWidth / 2;
+  const cy = onScreen ? r.top + r.height / 2 : innerHeight / 2;
+  const room = onScreen ? Math.min(r.height * 0.92 / h, r.width * 0.92 / w) : Infinity;
+  const scale = Math.min(1.8, room, innerHeight * 0.5 / h, innerWidth * 0.5 / w);
   return {
-    scale,
-    transform: `translate(${innerWidth / 2 - w / 2}px, ${innerHeight / 2 - h / 2}px) rotate(0deg) scale(${scale})`,
+    scale, cx, cy,
+    transform: `translate(${cx - w / 2}px, ${cy - h / 2}px) rotate(0deg) scale(${scale})`,
   };
 }
 
@@ -151,8 +158,8 @@ function cardClipPath(panel, card, stage) {
   const rect = panel.getBoundingClientRect();
   const w = card.el.offsetWidth * stage.scale;
   const h = card.el.offsetHeight * stage.scale;
-  const left = Math.max(0, innerWidth / 2 - w / 2 - rect.left);
-  const top = Math.max(0, innerHeight / 2 - h / 2 - rect.top);
+  const left = Math.max(0, stage.cx - w / 2 - rect.left);
+  const top = Math.max(0, stage.cy - h / 2 - rect.top);
   const right = Math.max(0, rect.width - left - w);
   const bottom = Math.max(0, rect.height - top - h);
   return `inset(${top}px ${right}px ${bottom}px ${left}px round ${14 * stage.scale}px)`;
@@ -166,9 +173,15 @@ function playCardOpen(card) {
   const cover = flight.querySelector('.card-flight-cover');
   const stage = cardStage(card);
   const cardClip = cardClipPath(panel, card, stage);
+  // The card flies up, its cover swings open like a book and you peer inside: the popup shows
+  // only through the card's shape until the cover lies open, then grows to full size
+  // (Nathan, 2026-12-09: give the card time to open before the popup takes over).
   const fly = 420;
-  const swing = 560;
-  const total = fly + swing;
+  const swing = 720;
+  const hold = 140;
+  const grow = 440;
+  const total = fly + swing + hold + grow;
+  const at = ms => ms / total;
   card.el.style.visibility = 'hidden';
 
   const animations = [
@@ -181,20 +194,20 @@ function playCardOpen(card) {
     // its 3D and show the front face mirrored instead of the card back.
     cover.animate([
       { transform: 'rotateY(0deg)' },
-      { transform: 'rotateY(-180deg)', offset: 0.65 },
       { transform: 'rotateY(-180deg)' },
-    ], { delay: fly, duration: swing, easing: 'cubic-bezier(0.45, 0, 0.2, 1)', fill: 'backwards' }),
+    ], { delay: fly, duration: swing, easing: 'cubic-bezier(0.45, 0, 0.2, 1)', fill: 'both' }),
     flight.animate([
       { opacity: 1 },
-      { opacity: 1, offset: 0.65 },
+      { opacity: 1, offset: at(fly + swing + hold) },
+      { opacity: 0, offset: at(fly + swing + hold + grow * 0.5) },
       { opacity: 0 },
-    ], { delay: fly, duration: swing, easing: 'cubic-bezier(0.45, 0, 0.2, 1)', fill: 'forwards' }),
+    ], { duration: total, fill: 'forwards' }),
     panel.animate([
       { opacity: 0, clipPath: cardClip },
-      { opacity: 0, clipPath: cardClip, offset: fly / total },
-      { opacity: 1, clipPath: cardClip, offset: fly / total },
-      { opacity: 1, clipPath: cardClip, offset: (fly + swing * 0.3) / total, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' },
-      { opacity: 1, clipPath: 'inset(0px 0px 0px 0px round 20px)' },
+      { opacity: 0, clipPath: cardClip, offset: at(fly) },
+      { opacity: 1, clipPath: cardClip, offset: at(fly) },
+      { opacity: 1, clipPath: cardClip, offset: at(fly + swing + hold), easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' },
+      { opacity: 1, clipPath: 'inset(0px 0px 0px 0px round 24px)' },
     ], { duration: total }),
   ];
   cardAnimations = animations;
@@ -202,6 +215,7 @@ function playCardOpen(card) {
   Promise.all(animations.map(animation => animation.finished)).then(() => {
     if (cardAnimations !== animations) return;
     stopCardAnimations();
+    popupView.holdVideo = false;
     popupView.root.querySelectorAll('video').forEach(video => video.play().catch(() => {}));
   }).catch(() => {});
 }
@@ -229,7 +243,7 @@ function playCardClose(card) {
       { opacity: 0 },
     ], options),
     panel.animate([
-      { opacity: 1, clipPath: 'inset(0px 0px 0px 0px round 20px)', easing: 'cubic-bezier(0.4, 0, 0.2, 1)' },
+      { opacity: 1, clipPath: 'inset(0px 0px 0px 0px round 24px)', easing: 'cubic-bezier(0.4, 0, 0.2, 1)' },
       { opacity: 1, clipPath: cardClip, offset: shrunk },
       { opacity: 1, clipPath: cardClip, offset: closed },
       { opacity: 0, clipPath: cardClip, offset: closed },
@@ -289,15 +303,17 @@ function openModal(projectRef, fromCard) {
   modal.classList.add('active');
   document.body.style.overflow = 'hidden';
 
-  // The card animation starts first, so the stage knows to hold its video until it ends.
+  // Drawn before the card flies, so the flight can aim at the popup's picture.
+  // While the card opens, a video waits: decoding it during the flight made the Croft popup stutter.
   modalCard = fromCard || null;
-  if (modalCard && !prefersReducedMotion()) playCardOpen(modalCard);
-
+  const animate = Boolean(modalCard) && !prefersReducedMotion();
   popupView.project = project;
   popupView.index = 0;
   popupView.expanded = false;
-  popupView.root.scrollTop = 0;
+  popupView.holdVideo = animate;
   renderView(popupView);
+  popupView.root.scrollTop = 0;
+  if (animate) playCardOpen(modalCard);
 }
 
 function closeModal(event) {
@@ -404,6 +420,7 @@ const popupView = {
     if (!project) return;
     stopProjectModalMedia(true);
     this.project = project;
+    this.holdVideo = false;
     this.index = 0;
     this.expanded = false;
     this.root.scrollTop = 0;
@@ -804,9 +821,8 @@ function renderStage(view) {
     return;
   }
 
-  // In the popup, a video waits while the card is still flying open (playCardOpen starts it):
-  // decoding it during the flight made the Croft popup stutter.
-  const holdVideo = view === popupView && cardAnimations.length > 0;
+  // In the popup, a video waits while the card is still opening (playCardOpen starts it).
+  const holdVideo = Boolean(view.holdVideo);
   let shot;
   if (!item) {
     shot = `<div class="viewer__placeholder">${project.icon || '🎮'}</div>`;
