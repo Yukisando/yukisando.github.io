@@ -728,6 +728,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.seba', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/seba/id6825742362', icon: 'fa-apple', style: 'app-store' },
     ],
     fr: {
       alt: [
@@ -1084,6 +1085,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.badger', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/badger/id6827158543', icon: 'fa-apple', style: 'app-store' },
     ],
     fr: {
       alt: [
