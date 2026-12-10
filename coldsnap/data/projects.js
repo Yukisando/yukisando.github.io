@@ -728,6 +728,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.seba', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/seba/id6825742362', icon: 'fa-apple', style: 'app-store' },
     ],
     fr: {
       alt: [
@@ -1058,49 +1059,63 @@ const COLDSNAP_ALL_PROJECTS = [
     fit: ['app', 'company'],
     type: 'Mobile App',
     title: 'Badger',
-    shortDescription: 'NFC-powered digital business card, share contacts by tapping phones',
-    description: 'A modern replacement for physical business cards. Badger lets you share your contact details instantly by tapping phones via NFC, or via QR code as a fallback. Create beautiful digital card profiles, export as VCF, and manage all your shared contacts in one place.',
+    shortDescription: 'Digital business card: share your details by QR code, contact file or NFC tag',
+    description: 'Badger replaces paper business cards. Fill in your card once, then hand it over in seconds: the other person scans your QR code or opens a contact file, and your details land straight in their phone. You can also write your card to an NFC tag or sticker. Every card you receive is kept in one list, ready to add to your phone contacts. It works without an account; sign in only if you want your cards synced to another phone.',
     icon: '🪪',
-    thumbnail: '/assets/projects/badger/badger-card.webp',
+    thumbnail: '/assets/projects/badger/badger-card.webp?v=20261209',
     media: [
-      '/assets/projects/badger/badger-1.jpg',
-      '/assets/projects/badger/badger-2.jpg?v=20261110',
-      '/assets/projects/badger/badger-3.jpg'
+      '/assets/projects/badger/badger-en-1.jpg',
+      '/assets/projects/badger/badger-en-2.jpg',
+      '/assets/projects/badger/badger-en-3.jpg',
+      '/assets/projects/badger/badger-en-4.jpg',
+      '/assets/projects/badger/badger-en-5.jpg'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'Badger profile screen with contact card settings and cloud sync',
-      'Digital business card ready to share, with phone, email and website',
-      'Share screen: show or scan a QR code, NFC and contact file'
+      'Your card, always on you: the Badger home screen with a business card ready to hand over',
+      'One scan and they have your details: a full-screen QR code of the card',
+      'Straight into their phone contacts: a received card with Add to phone contacts',
+      'Every card you receive, in one list: the My contacts screen',
+      'Set it up once, in your colours: the card editor with colour choices and details'
     ],
-    tech: ['Flutter', 'Dart', 'NFC', 'Firebase', 'QR Code', 'Material Design 3'],
+    tech: ['Flutter', 'Dart', 'QR Code', 'NFC', 'vCard', 'Firebase'],
     features: [
-      'NFC contact sharing (NDEF format)',
-      'QR code fallback for non-NFC devices',
-      'Beautiful digital card templates',
-      'VCF export and sharing',
-      'Firebase profile cloud storage',
-      'Material Design 3 UI'
+      'QR code exchange that works between Android and iPhone',
+      'Contact file (.vcf) sent through any app',
+      'Write your card to an NFC tag or sticker, or read one',
+      'Card with photo and a colour of your choice',
+      'Every received card kept in one list, one tap to add it to the phone contacts',
+      'Works without an account; optional cloud sync to find your cards on another phone'
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.badger', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/badger/id6827158543', icon: 'fa-apple', style: 'app-store' },
     ],
     fr: {
       alt: [
-        'Écran profil de Badger avec réglages de la carte de contact et synchronisation',
-        'Carte de visite numérique prête à partager, avec téléphone, e-mail et site web',
-        'Écran de partage : afficher ou scanner un QR code, NFC et fichier contact'
+        'Votre carte de visite, toujours sur vous : l\'écran d\'accueil de Badger avec une carte de visite prête à transmettre',
+        'Un scan, et c\'est transmis : le QR code de la carte en plein écran',
+        'Directement dans les contacts du téléphone : une carte reçue avec Ajouter aux contacts',
+        'Toutes les cartes reçues, au même endroit : l\'écran Mes contacts',
+        'Créée une fois, à vos couleurs : l\'éditeur de carte avec le choix des couleurs et les coordonnées'
       ],
       type: 'App mobile',
-      shortDescription: 'Carte de visite numérique NFC : partagez vos coordonnées en rapprochant deux téléphones',
-      description: 'Le remplaçant moderne de la carte de visite papier. Badger partage vos coordonnées instantanément en rapprochant deux téléphones (NFC), ou par QR code en secours. Créez de belles cartes numériques, exportez-les en VCF et retrouvez tous vos contacts au même endroit.',
+      shortDescription: 'Carte de visite numérique : partagez vos coordonnées par QR code, fichier contact ou tag NFC',
+      description: 'Badger remplace la carte de visite papier. Remplissez votre carte une fois, puis transmettez-la en quelques secondes : votre interlocuteur scanne votre QR code ou ouvre un fichier contact, et vos coordonnées arrivent directement dans son téléphone. Vous pouvez aussi écrire votre carte sur un tag ou un sticker NFC. Chaque carte reçue est gardée dans une seule liste, prête à être ajoutée aux contacts du téléphone. Badger fonctionne sans compte ; connectez-vous seulement si vous voulez retrouver vos cartes sur un autre téléphone.',
+      media: [
+        '/assets/projects/badger/badger-fr-1.jpg',
+        '/assets/projects/badger/badger-fr-2.jpg',
+        '/assets/projects/badger/badger-fr-3.jpg',
+        '/assets/projects/badger/badger-fr-4.jpg',
+        '/assets/projects/badger/badger-fr-5.jpg'
+      ],
       features: [
-        'Partage de contact NFC (format NDEF)',
-        'QR code pour les appareils sans NFC',
-        'Modèles de cartes soignés',
-        'Export et partage VCF',
-        'Profils stockés sur Firebase',
-        'Interface Material Design 3'
+        'Échange par QR code, entre Android et iPhone',
+        'Fichier contact (.vcf) envoyé par l\'application de votre choix',
+        'Écriture de votre carte sur un tag ou un sticker NFC, ou lecture d\'un tag',
+        'Carte avec photo et la couleur de votre choix',
+        'Toutes les cartes reçues dans une liste, ajoutées aux contacts du téléphone en un geste',
+        'Fonctionne sans compte ; synchronisation facultative pour retrouver vos cartes sur un autre téléphone'
       ]
     }
   },
