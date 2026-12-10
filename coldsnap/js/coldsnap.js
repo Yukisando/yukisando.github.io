@@ -176,11 +176,11 @@ function playCardOpen(card) {
   // The card flies up, its cover swings open like a book and you peer inside: the popup shows
   // only through the card's shape until the cover lies open, then grows to full size
   // (Nathan, 2026-12-09: give the card time to open before the popup takes over).
-  // About 15% quicker than first tuned (Nathan, 2026-12-10).
-  const fly = 360;
-  const swing = 620;
-  const hold = 110;
-  const grow = 380;
+  // A third quicker again (Nathan, 2026-12-10): about 1 s in all.
+  const fly = 240;
+  const swing = 415;
+  const hold = 75;
+  const grow = 255;
   const total = fly + swing + hold + grow;
   const at = ms => ms / total;
   card.el.style.visibility = 'hidden';
