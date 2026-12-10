@@ -1851,9 +1851,9 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: "A refined, understated serif with the quiet elegance of an English manor and the composed character of a butler",
     description: "A refined, understated typeface with the quiet elegance of a traditional English manor and the composed, attentive character of a distinguished butler.\n\nTimeless and carefully considered, with a touch of old-world charm, but never stiff, pompous or overly ornate. It feels welcoming, dependable and effortlessly sophisticated.",
     icon: '🫖',
-    thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp',
+    thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp?v=20261210',
     media: [
-      '/assets/projects/croft-serif/croft-serif-1.png',
+      '/assets/projects/croft-serif/croft-serif-1.png?v=20261210',
       '/assets/projects/croft-serif/croft-sans-1.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
