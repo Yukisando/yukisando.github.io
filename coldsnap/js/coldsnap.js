@@ -176,10 +176,11 @@ function playCardOpen(card) {
   // The card flies up, its cover swings open like a book and you peer inside: the popup shows
   // only through the card's shape until the cover lies open, then grows to full size
   // (Nathan, 2026-12-09: give the card time to open before the popup takes over).
-  const fly = 420;
-  const swing = 720;
-  const hold = 140;
-  const grow = 440;
+  // About 15% quicker than first tuned (Nathan, 2026-12-10).
+  const fly = 360;
+  const swing = 620;
+  const hold = 110;
+  const grow = 380;
   const total = fly + swing + hold + grow;
   const at = ms => ms / total;
   card.el.style.visibility = 'hidden';
@@ -730,7 +731,18 @@ function renderView(view) {
     </div>
   `;
   renderStage(view);
+  preloadProject(view);
   if (view.pager) preloadNeighbours(list, index);
+}
+
+// Every screenshot of the open project, fetched as soon as it shows, so clicking a
+// thumbnail swaps the picture at once instead of flashing its alt text (Nathan, 2026-12-10).
+function preloadProject(view) {
+  if (!view.near || !view.project || view.project.playground) return;
+  view.media.forEach(m => {
+    preloadImage(m.view, m.full, SHOT_SIZES);
+    preloadImage(m.mini, m.full);
+  });
 }
 
 // Fetch the pictures of the next and previous projects in the background,
@@ -769,6 +781,7 @@ function watchViewer() {
     observer.disconnect();
     viewerNear = true;
     renderStage(mainView);
+    preloadProject(mainView);
     if (pendingPreload) {
       const run = pendingPreload;
       pendingPreload = null;
@@ -854,8 +867,29 @@ function renderStage(view) {
 
 function stepMedia(view, step) {
   if (view.media.length < 2) return;
-  view.index = (view.index + step + view.media.length) % view.media.length;
-  renderStage(view);
+  showMedia(view, (view.index + step + view.media.length) % view.media.length);
+}
+
+// Switching screenshots keeps the current one up until the next is decoded (at most a short
+// wait), so the stage never shows an empty frame between the two.
+function showMedia(view, index) {
+  view.index = index;
+  const item = view.media[index];
+  const token = view.swap = (view.swap || 0) + 1;
+  const pending = item && !item.video && preloaded.get(item.view);
+  if (!pending || !pending.decode || pending.dataset.ready) {
+    renderStage(view);
+    return;
+  }
+  // The thumbnail strip follows the click at once; only the big picture waits.
+  view.root.querySelectorAll('.viewer__thumb').forEach((thumb, i) => thumb.classList.toggle('is-active', i === index));
+  const show = () => {
+    if (token !== view.swap) return;
+    view.swap++;
+    renderStage(view);
+  };
+  pending.decode().then(() => { pending.dataset.ready = '1'; show(); }, show);
+  setTimeout(show, 250);
 }
 
 function stepProject(step) {
@@ -893,7 +927,7 @@ function bindView(view) {
     else if (target.dataset.step) stepProject(Number(target.dataset.step));
     else if (target.dataset.related) view.related(target.dataset.related);
     else if (target.dataset.mediaStep) stepMedia(view, Number(target.dataset.mediaStep));
-    else if (target.dataset.media) { view.index = Number(target.dataset.media); renderStage(view); }
+    else if (target.dataset.media) showMedia(view, Number(target.dataset.media));
     else if (target.classList.contains('viewer__zoom')) {
       zoomImages = view.media.filter(m => !m.video).map(m => m.full);
       openZoom(view.media[view.index].full);
