@@ -474,13 +474,13 @@ const COLDSNAP_ALL_PROJECTS = [
     shortDescription: 'The admin butler of a group of companies: invoices, quotes, expenses, contracts, projects and social posts in one dashboard',
     description: 'Croft runs the paperwork of a group of companies from one dashboard, so quotes, invoices, expenses, clients, projects, time tracking and contracts stop living in separate tools. Every document exports as a PDF set in Croft Serif, the typeface we drew for it. A built-in content tool turns news articles into social media posts with Gemini and publishes them, and an MCP server lets Claude look up records and draft invoices.\n\nIts butler keeps a pixel teapot: idle, it lets off a little steam; while a page loads, it comes to the boil. Croft was called Winston until December 2026.',
     icon: '🫖',
-    thumbnail: '/assets/projects/winston/croft-intro-card.webp',
+    thumbnail: '/assets/projects/winston/croft-intro-card.webp?v=20261210',
     media: [
-      '/assets/projects/winston/croft-intro.mp4',
-      '/assets/projects/winston/croft-accounting.png',
-      '/assets/projects/winston/croft-invoices.png',
-      '/assets/projects/winston/croft-expenses.png',
-      '/assets/projects/winston/croft-tasks.png'
+      '/assets/projects/winston/croft-intro.mp4?v=20261210',
+      '/assets/projects/winston/croft-accounting.png?v=20261210',
+      '/assets/projects/winston/croft-invoices.png?v=20261210',
+      '/assets/projects/winston/croft-expenses.png?v=20261210',
+      '/assets/projects/winston/croft-tasks.png?v=20261210'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
@@ -492,7 +492,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     tech: ['Flutter Web', 'Dart', 'Firebase', 'Cloud Functions', 'Gemini', 'LinkedIn API', 'MCP'],
     features: [
-      'Quotes, invoices and expenses, with PDFs set in Croft Serif like the rest of the app',
+      'Quotes, invoices and expenses, with PDFs set in Croft Serif and Croft Sans like the rest of the app',
       'Clients, projects, time tracking and contracts',
       'Several companies from one dashboard, with member and accountant roles',
       'AI social media posts from news articles (Gemini), published to LinkedIn',
@@ -514,7 +514,7 @@ const COLDSNAP_ALL_PROJECTS = [
       shortDescription: 'Le majordome administratif d\'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord',
       description: "Croft gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais, clients, projets, suivi du temps et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document s'exporte en PDF composé en Croft Serif, la police que nous avons dessinée pour lui. Un outil de contenu intégré transforme des articles d'actualité en posts pour les réseaux sociaux avec Gemini et les publie, et un serveur MCP permet à Claude de consulter les données et de préparer des factures.\n\nSon majordome a une théière en pixels : au repos, elle laisse échapper un peu de vapeur ; pendant qu'une page charge, elle se met à bouillir. Croft s'appelait Winston jusqu'en décembre 2026.",
       features: [
-        'Devis, factures et notes de frais, avec des PDF composés en Croft Serif',
+        'Devis, factures et notes de frais, avec des PDF composés en Croft Serif et Croft Sans',
         'Clients, projets, suivi du temps et contrats',
         'Plusieurs sociétés depuis un seul tableau de bord, avec rôles membre et comptable',
         'Posts pour les réseaux sociaux générés par IA (Gemini) à partir d\'articles, publiés sur LinkedIn',
@@ -1854,12 +1854,12 @@ const COLDSNAP_ALL_PROJECTS = [
     thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp?v=20261210',
     media: [
       '/assets/projects/croft-serif/croft-serif-1.png?v=20261210',
-      '/assets/projects/croft-serif/croft-sans-1.png'
+      '/assets/projects/croft-serif/croft-sans-1.png?v=20261210'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif',
-      'An invoices page in the Croft app: titles in Croft Serif, the table of invoices, amounts, menus and a client form in Croft Sans'
+      'The Croft teapot, at your service in small capitals, and the names Croft Serif and Croft Sans with their letters and figures, beside an invoice with its title and total in Croft Serif and its lines in Croft Sans',
+      'The accounting dashboard in the Croft app: page and ledger titles in Croft Serif, menus, labels and figures in Croft Sans'
     ],
     features: [
       'Lining, tabular figures by default: amounts line up in tables and invoices',
@@ -1873,8 +1873,8 @@ const COLDSNAP_ALL_PROJECTS = [
     related: ['winston', 'cooldown'],
     fr: {
       alt: [
-        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif',
-        'Une page de factures dans l\'app Croft : titres en Croft Serif, tableau des factures, montants, menus et fiche client en Croft Sans'
+        'La théière Croft, at your service en petites capitales, et les noms Croft Serif et Croft Sans avec leurs lettres et chiffres, à côté d\'une facture au titre et au total en Croft Serif, aux lignes en Croft Sans',
+        'Le tableau de bord comptable de l\'app Croft : titres de page et de registres en Croft Serif, menus, libellés et montants en Croft Sans'
       ],
       type: 'Police de caractères',
       shortDescription: "Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome",
