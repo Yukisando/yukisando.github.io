@@ -1853,24 +1853,28 @@ const COLDSNAP_ALL_PROJECTS = [
     icon: '🫖',
     thumbnail: '/assets/projects/croft-serif/croft-serif-card.webp',
     media: [
-      '/assets/projects/croft-serif/croft-serif-1.png'
+      '/assets/projects/croft-serif/croft-serif-1.png',
+      '/assets/projects/croft-serif/croft-sans-1.png'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
-      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif'
+      'The Croft teapot above the words Croft Serif, at your service in small capitals and a statement of account, beside an invoice set in Croft Serif',
+      'An invoices page in the Croft app: titles in Croft Serif, the table of invoices, amounts, menus and a client form in Croft Sans'
     ],
     features: [
       'Lining, tabular figures by default: amounts line up in tables and invoices',
       'Croft Serif SC: true small capitals for mottos and labels',
       'Regular, Medium, SemiBold and Bold, with italics; Western and Central European accents, € and typographic punctuation',
-      'Sets all of Croft, from the sidebar to its invoice and quote PDFs',
-      'Drawn from EB Garamond, free under the SIL Open Font License'
+      'Croft Sans, its companion for screens: open and easy to read at small sizes, Regular to Bold with italics',
+      'Together they set all of Croft, from the sidebar to its invoice and quote PDFs',
+      'Drawn from EB Garamond and Source Sans 3, free under the SIL Open Font License'
     ],
     links: [],
     related: ['winston', 'cooldown'],
     fr: {
       alt: [
-        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif'
+        'La théière Croft au-dessus des mots Croft Serif, at your service en petites capitales et un relevé de compte, à côté d\'une facture composée en Croft Serif',
+        'Une page de factures dans l\'app Croft : titres en Croft Serif, tableau des factures, montants, menus et fiche client en Croft Sans'
       ],
       type: 'Police de caractères',
       shortDescription: "Un serif raffiné et discret, avec l'élégance tranquille d'un manoir anglais et le caractère posé d'un majordome",
@@ -1879,8 +1883,9 @@ const COLDSNAP_ALL_PROJECTS = [
         'Chiffres alignés et à chasse fixe par défaut : les montants s\'alignent dans les tableaux et factures',
         'Croft Serif SC : de vraies petites capitales pour devises et étiquettes',
         'Regular, Medium, SemiBold et Bold, avec italiques ; accents d\'Europe de l\'Ouest et centrale, € et ponctuation typographique',
-        'Compose tout Croft, de la barre latérale aux factures et devis PDF',
-        'Dessinée à partir d\'EB Garamond, libre sous licence SIL Open Font License'
+        'Croft Sans, sa compagne pour l\'écran : ouverte et lisible même en petit, du Regular au Bold avec italiques',
+        'À elles deux, elles composent tout Croft, de la barre latérale aux factures et devis PDF',
+        'Dessinées à partir d\'EB Garamond et de Source Sans 3, libres sous licence SIL Open Font License'
       ]
     }
   },

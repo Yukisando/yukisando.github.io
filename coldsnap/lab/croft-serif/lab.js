@@ -1,4 +1,4 @@
-// Croft Serif playground, built like the Cooldown one (/lab/cooldown/lab.js): the weight slider
+// Croft Serif (and Croft Sans) playground, built like the Cooldown one (/lab/cooldown/lab.js): the weight slider
 // steps through the static cuts, size and letter-spacing ease, switches turn on italics and the
 // Croft Serif SC small caps, and three preset buttons show what it was made for (invoices, mottos,
 // letters). The "why" text lives in the project description, not here. ?lang=en for English.
@@ -14,39 +14,42 @@
   const T = {
     fr: {
       weight: 'Graisse', size: 'Taille', track: 'Interlettrage',
-      ital: 'Italique', smcp: 'Petites capitales', hint: 'Écrivez ici',
+      sans: 'Sans', ital: 'Italique', smcp: 'Petites capitales', hint: 'Écrivez ici',
       sample: 'Croft Serif · ij: 12.50… !?',
       presets: {
         invoice: ['Facture', 'Total dû · CHF 12 450.00'],
         motto: ['Devise', 'At your service · Croft & Cie'],
-        letter: ['Lettre', 'Cher Monsieur, · votre thé est servi.']
+        letter: ['Lettre', 'Cher Monsieur, · votre thé est servi.'],
+        screen: ['Écran', '12 factures · CHF 21 907.00, tout est en ordre.']
       }
     },
     en: {
       weight: 'Weight', size: 'Size', track: 'Letter spacing',
-      ital: 'Italic', smcp: 'Small capitals', hint: 'Type here',
+      sans: 'Sans', ital: 'Italic', smcp: 'Small capitals', hint: 'Type here',
       sample: 'Croft Serif · ij: 12.50… !?',
       presets: {
         invoice: ['Invoice', 'Amount due · CHF 12,450.00'],
         motto: ['Motto', 'At your service · Croft & Co.'],
-        letter: ['Letter', 'Dear Sir, · your tea is served.']
+        letter: ['Letter', 'Dear Sir, · your tea is served.'],
+        screen: ['Screen', '12 invoices · CHF 21,907.00, all in order.']
       }
     }
   }[lang];
 
   const WEIGHTS = [[400, 'Regular'], [500, 'Medium'], [600, 'SemiBold'], [700, 'Bold']];
   const EASED = ['size', 'track'];
-  const DEFAULT = { wght: 0, size: 1, track: 0, ital: false, smcp: false };
+  const DEFAULT = { wght: 0, size: 1, track: 0, sans: false, ital: false, smcp: false };
   const PRESETS = {
-    invoice: { wght: 2, size: 1, track: 0, ital: false, smcp: false },
-    motto: { wght: 0, size: 0.85, track: 0.12, ital: false, smcp: true },
-    letter: { wght: 0, size: 1.05, track: 0, ital: true, smcp: false }
+    invoice: { wght: 2, size: 1, track: 0, sans: false, ital: false, smcp: false },
+    motto: { wght: 0, size: 0.85, track: 0.12, sans: false, ital: false, smcp: true },
+    letter: { wght: 0, size: 1.05, track: 0, sans: false, ital: true, smcp: false },
+    screen: { wght: 0, size: 0.9, track: 0, sans: true, ital: false, smcp: false }
   };
 
   const $ = id => document.getElementById(id);
   const sample = $('sample'), css = $('css'), wghtName = $('wghtName');
   const sliders = { wght: $('wght'), size: $('size'), track: $('track') };
-  const ital = $('ital'), smcp = $('smcp');
+  const sans = $('sans'), ital = $('ital'), smcp = $('smcp');
 
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T[el.dataset.t]; });
   sample.dataset.hint = T.hint;
@@ -62,10 +65,14 @@
     wghtName.textContent = name;
     sample.style.fontWeight = w;
     sample.style.fontStyle = ital.checked ? 'italic' : 'normal';
-    sample.classList.toggle('is-sc', smcp.checked);
+    // Croft Sans has no small caps: the switch rests while Sans is on.
+    smcp.disabled = sans.checked;
+    const sc = smcp.checked && !sans.checked;
+    sample.classList.toggle('is-sans', sans.checked);
+    sample.classList.toggle('is-sc', sc);
     sample.style.fontSize = `calc(var(--base) * ${shown.size.toFixed(3)})`;
     sample.style.letterSpacing = `${shown.track.toFixed(3)}em`;
-    const family = smcp.checked ? '"Croft Serif SC"' : '"Croft Serif"';
+    const family = sans.checked ? '"Croft Sans"' : sc ? '"Croft Serif SC"' : '"Croft Serif"';
     const track = Math.round(target.track * 100) / 100;
     css.textContent =
       `font-family: ${family};\nfont-weight: ${w};` +
@@ -104,6 +111,7 @@
       target[a] = values[a];
       sliders[a].value = values[a];
     }
+    sans.checked = values.sans;
     ital.checked = values.ital;
     smcp.checked = values.smcp;
     wake();
@@ -145,7 +153,7 @@
       wake();
     });
   }
-  [ital, smcp].forEach(c => c.addEventListener('change', () => { select(null); render(); }));
+  [sans, ital, smcp].forEach(c => c.addEventListener('change', () => { select(null); render(); }));
 
   setSample(T.sample);
   setTargets(DEFAULT);
@@ -166,9 +174,10 @@
     sliders.track.value = target.track;
     if (t - lastFlip > 4) {
       lastFlip = t;
-      const step = Math.round(t / 4) % 4;
+      const step = Math.round(t / 4) % 5;
       ital.checked = step === 1;
-      smcp.checked = step === 3;
+      sans.checked = step === 2 || step === 3;
+      smcp.checked = step === 4;
     }
   };
   function stop() {

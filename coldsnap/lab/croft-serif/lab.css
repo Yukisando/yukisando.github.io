@@ -10,6 +10,12 @@
 @font-face { font-family: 'Croft Serif'; src: url('/fonts/croft-serif/CroftSerif-SemiBoldItalic.woff2') format('woff2'); font-weight: 600; font-style: italic; font-display: block; }
 @font-face { font-family: 'Croft Serif SC'; src: url('/fonts/croft-serif/CroftSerifSC-Regular.woff2') format('woff2'); font-weight: 400; font-display: block; }
 @font-face { font-family: 'Croft Serif SC'; src: url('/fonts/croft-serif/CroftSerifSC-SemiBold.woff2') format('woff2'); font-weight: 600; font-display: block; }
+@font-face { font-family: 'Croft Sans'; src: url('/fonts/croft-sans/CroftSans-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Sans'; src: url('/fonts/croft-sans/CroftSans-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Sans'; src: url('/fonts/croft-sans/CroftSans-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Sans'; src: url('/fonts/croft-sans/CroftSans-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Croft Sans'; src: url('/fonts/croft-sans/CroftSans-Italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: 'Croft Sans'; src: url('/fonts/croft-sans/CroftSans-SemiBoldItalic.woff2') format('woff2'); font-weight: 600; font-style: italic; font-display: block; }
 
 :root {
   --bg: #11151d;
@@ -78,6 +84,8 @@ html, body {
 .lab__sample:focus::after { content: none; }
 .lab__pairs { color: var(--accent); }
 .lab__sample.is-sc { font-family: 'Croft Serif SC', 'Croft Serif', Georgia, serif; }
+.lab__sample.is-sans { font-family: 'Croft Sans', system-ui, sans-serif; }
+.lab__switch:has(input:disabled) { opacity: 0.45; }
 
 .lab__slider output { color: var(--muted); font-weight: 500; }
 
