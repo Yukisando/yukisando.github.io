@@ -1067,6 +1067,11 @@ h1.hero__brand-text {
   height: 40px;
 }
 
+/* HES-SO Valais-Wallis: a tall block (five squares over the name), so it gets the whole row too. */
+.clients__track img[src*="hevs"] {
+  height: 40px;
+}
+
 /* A logo whose white parts vanish in the white silhouette (Valbilon's V) has its own idle
    version with those parts cut out, swapped for the colour logo on hover. */
 .clients__track .clients__hover,
