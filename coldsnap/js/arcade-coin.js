@@ -176,12 +176,12 @@
     if (!e.persisted) return;
     inserting = false;
     document.querySelectorAll('.crt-shutter').forEach(el => el.remove());
-    if (typeof renderViewer === 'function') renderViewer();
-    // The hero card popup may still be open with the coin already swallowed: put a fresh one back.
-    const modalSlot = document.querySelector('#modalFooter .coin-slot');
-    if (modalSlot && typeof coinSlotHTML === 'function') {
-      modalSlot.outerHTML = coinSlotHTML({ coinSlot: modalSlot.dataset.href });
-    }
+    // Every slot on the page (the viewer's, the hero card popup's) still holds the swallowed coin:
+    // each gets a fresh slot and coin, ready to be dropped in again.
+    if (typeof coinSlotHTML !== 'function') return;
+    document.querySelectorAll('.coin-slot').forEach(slot => {
+      slot.outerHTML = coinSlotHTML({ coinSlot: slot.dataset.href });
+    });
   });
 
   document.addEventListener('pointerdown', e => {
