@@ -792,7 +792,8 @@ const COLDSNAP_ALL_PROJECTS = [
       'Friends by code, leaderboard and one-for-one trades; no ads, no purchases'
     ],
     links: [
-      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.badalone', icon: 'fa-android', style: 'play-store' }
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.badalone', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/badalone/id6824229357', icon: 'fa-apple', style: 'app-store' }
     ],
     fr: {
       alt: [
