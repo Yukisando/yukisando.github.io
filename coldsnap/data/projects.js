@@ -160,6 +160,7 @@ const COLDSNAP_ALL_PROJECTS = [
       { label: 'Try the App', labelFr: 'Essayer l\'app', href: 'https://app.exploreum.eu/', icon: 'fa-play' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.exploreum', icon: 'fa-android', style: 'play-store' },
       { label: 'App Store', href: 'https://apps.apple.com/app/exploreum/id6822310253', icon: 'fa-apple', style: 'app-store' },
+      { label: 'See it on Valbilon', labelFr: 'Voir le projet sur Valbilon', href: 'https://valbilon.com/products/exploreum', icon: 'fa-external-link' },
     ],
     fr: {
       alt: [
@@ -502,7 +503,9 @@ const COLDSNAP_ALL_PROJECTS = [
       'Animated pixel teapot for the logo and loading screens',
       'Firebase Authentication, Firestore and Cloud Functions backend'
     ],
-    links: [],
+    links: [
+      { label: 'See it on Valbilon', labelFr: 'Voir le projet sur Valbilon', href: 'https://valbilon.com/products/croft', icon: 'fa-external-link' }
+    ],
     related: ['croft-serif'],
     fr: {
       alt: [
