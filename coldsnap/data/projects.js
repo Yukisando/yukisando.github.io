@@ -62,7 +62,7 @@ const COLDSNAP_ALL_PROJECTS = [
     title: 'CPPS Earthquake Museum',
     featured: true,
     shortDescription: 'Exhibit framework, touchscreen mini-games and an escape game for a public earthquake training centre',
-    description: 'A public earthquake training centre in Switzerland where visitors learn, by playing, what an earthquake is and how to react. The technology behind it: 27 interactive stations across 3 spaces with 30+ touchscreen mini-games, designed with seismologists and university professors; a fleet of 30 kiosk tablets updated remotely; Escape With Wallis, an hour-long escape game through the exhibit; and the reservation and payment platform for schools, companies and public services. The centre also houses Europe\'s largest earthquake simulator.',
+    description: 'A public earthquake training centre in Switzerland where visitors learn, by playing, what an earthquake is and how to react. The technology behind it: 27 interactive stations across 3 spaces with 30+ touchscreen mini-games, designed with seismologists and university professors; a fleet of 30 kiosk tablets updated remotely; Escape With Wallis, an hour-long escape game through the exhibit; and the reservation and payment platform for schools, companies and public services. The centre also houses Europe\'s largest earthquake simulator.\n\nMade with Valbilon, our partner in Switzerland, which runs the project.',
     icon: '🏛️',
     thumbnail: '/assets/projects/cpps/cpps-4-thumb.webp',
     media: [
@@ -107,7 +107,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'Installation muséale',
       shortDescription: 'Parcours d\'exposition, mini-jeux tactiles et escape game pour un centre public de formation aux séismes',
-      description: 'Un centre public de formation aux séismes, en Suisse, où l\'on apprend en jouant ce qu\'est un séisme et comment réagir. Toute la technologie derrière : 27 stations interactives sur 3 espaces avec plus de 30 mini-jeux tactiles, conçues avec des sismologues et des professeurs d\'université ; une flotte de 30 tablettes en mode kiosque mises à jour à distance ; Escape With Wallis, un escape game d\'une heure à travers l\'exposition ; et la plateforme de réservation et de paiement pour écoles, entreprises et services publics. Le centre abrite aussi le plus grand simulateur de séisme d\'Europe.',
+      description: 'Un centre public de formation aux séismes, en Suisse, où l\'on apprend en jouant ce qu\'est un séisme et comment réagir. Toute la technologie derrière : 27 stations interactives sur 3 espaces avec plus de 30 mini-jeux tactiles, conçues avec des sismologues et des professeurs d\'université ; une flotte de 30 tablettes en mode kiosque mises à jour à distance ; Escape With Wallis, un escape game d\'une heure à travers l\'exposition ; et la plateforme de réservation et de paiement pour écoles, entreprises et services publics. Le centre abrite aussi le plus grand simulateur de séisme d\'Europe.\n\nRéalisé avec Valbilon, notre partenaire en Suisse, qui pilote le projet.',
       features: [
         'Plus de 30 mini-jeux tactiles sur 3 espaces et 27 stations',
         'Flotte de 30 tablettes murales en kiosque, pilotées et mises à jour à distance',
@@ -125,7 +125,7 @@ const COLDSNAP_ALL_PROJECTS = [
     type: 'Edutainment App',
     title: 'Exploreum',
     shortDescription: 'Museums, towns and walks turned into interactive stories to play on your phone',
-    description: 'Exploreum turns a museum visit, a walk through town or an outdoor site into a story to play on a phone. Each experience mixes illustrated pages with quizzes, estimates, sorting challenges and map games; guided walks always show the next stop, and some experiences unlock on site with a QR code. No account, no ads, in French, English and German. Partner museums and venues run their own scenarios and events from a web back office.',
+    description: 'Exploreum turns a museum visit, a walk through town or an outdoor site into a story to play on a phone. Each experience mixes illustrated pages with quizzes, estimates, sorting challenges and map games; guided walks always show the next stop, and some experiences unlock on site with a QR code. No account, no ads, in French, English and German. Partner museums and venues run their own scenarios and events from a web back office.\n\nExploreum is a Valbilon product, which we design and build with Valbilon.',
     icon: '🧭',
     thumbnail: '/assets/projects/exploreum/exploreum-en-card.webp',
     media: [
@@ -171,7 +171,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'App ludo-éducative',
       shortDescription: 'Musées, villes et balades deviennent des histoires interactives à jouer sur son téléphone',
-      description: 'Exploreum transforme la visite d\'un musée, une balade en ville ou un site en plein air en une histoire à jouer sur son téléphone. Chaque expérience mêle pages illustrées, quiz, estimations, défis de tri et jeux sur carte ; les balades guidées montrent toujours la prochaine étape, et certaines expériences se débloquent sur place avec un QR code. Sans compte, sans publicité, en français, anglais et allemand. Les musées et lieux partenaires gèrent leurs scénarios et événements depuis un espace web.',
+      description: 'Exploreum transforme la visite d\'un musée, une balade en ville ou un site en plein air en une histoire à jouer sur son téléphone. Chaque expérience mêle pages illustrées, quiz, estimations, défis de tri et jeux sur carte ; les balades guidées montrent toujours la prochaine étape, et certaines expériences se débloquent sur place avec un QR code. Sans compte, sans publicité, en français, anglais et allemand. Les musées et lieux partenaires gèrent leurs scénarios et événements depuis un espace web.\n\nExploreum est un produit Valbilon, que nous concevons et développons avec Valbilon.',
       thumbnail: '/assets/projects/exploreum/exploreum-fr-card.webp',
       media: [
         '/assets/projects/exploreum/exploreum-fr-1.jpg',
@@ -425,7 +425,7 @@ const COLDSNAP_ALL_PROJECTS = [
     type: 'Touchscreen Installation',
     title: 'SDANA Natural Hazards Installation',
     shortDescription: 'Large-format educational touchscreen teaching visitors about natural hazards in Valais',
-    description: 'Helps visitors of the Valais natural hazards service (SDANA) understand avalanches, floods, storms and rockfall, and know how to react when one happens. On a very large touchscreen at the SDANA offices, each hazard unfolds in illustrated scenes, in several languages: what it is, how it forms, what to do.',
+    description: 'Helps visitors of the Valais natural hazards service (SDANA) understand avalanches, floods, storms and rockfall, and know how to react when one happens. On a very large touchscreen at the SDANA offices, each hazard unfolds in illustrated scenes, in several languages: what it is, how it forms, what to do.\n\nMade with Valbilon, our partner in Switzerland, which runs the project.',
     thumbnail: '/assets/projects/sdana/sdana-1-thumb.webp',
     media: [
       '/assets/projects/sdana/sdana-1.png',
@@ -446,7 +446,9 @@ const COLDSNAP_ALL_PROJECTS = [
       'Behaviour and safety guidance for visitors',
       'Multi-language navigation and content'
     ],
-    links: [],
+    links: [
+      { label: 'See it on Valbilon', labelFr: 'Voir le projet sur Valbilon', href: 'https://www.valbilon.com/projects/natural-disaster', icon: 'fa-external-link' }
+    ],
     fr: {
       alt: [
         'Écran d\'accueil de la borne Dangers naturels : panneaux illustrés d\'avalanches, crues, orages et chutes de pierres',
@@ -455,7 +457,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'Installation tactile',
       shortDescription: 'Grand écran tactile pédagogique sur les dangers naturels en Valais',
-      description: 'Aide les visiteurs du Service des dangers naturels du Valais (SDANA) à comprendre avalanches, crues, orages et chutes de pierres, et à savoir comment réagir. Sur un très grand écran tactile dans les locaux du SDANA, chaque danger se découvre en scènes illustrées et en plusieurs langues : ce que c\'est, comment il se forme, que faire.',
+      description: 'Aide les visiteurs du Service des dangers naturels du Valais (SDANA) à comprendre avalanches, crues, orages et chutes de pierres, et à savoir comment réagir. Sur un très grand écran tactile dans les locaux du SDANA, chaque danger se découvre en scènes illustrées et en plusieurs langues : ce que c\'est, comment il se forme, que faire.\n\nRéalisé avec Valbilon, notre partenaire en Suisse, qui pilote le projet.',
       features: [
         'Conçue pour un grand écran tactile public',
         'Couvre plusieurs dangers naturels et scénarios de risque',
@@ -472,7 +474,7 @@ const COLDSNAP_ALL_PROJECTS = [
     type: 'Web App',
     title: 'Croft',
     shortDescription: 'The admin butler of a group of companies: invoices, quotes, expenses, contracts, projects and social posts in one dashboard',
-    description: 'Croft runs the paperwork of a group of companies from one dashboard, so quotes, invoices, expenses, clients, projects, time tracking and contracts stop living in separate tools. Every document exports as a PDF set in Croft Serif, the typeface we drew for it. A built-in content tool turns news articles into social media posts with Gemini and publishes them, and an MCP server lets Claude look up records and draft invoices.\n\nIts butler keeps a pixel teapot: idle, it lets off a little steam; while a page loads, it comes to the boil. Croft was called Winston until December 2026.',
+    description: 'Croft runs the paperwork of a group of companies from one dashboard, so quotes, invoices, expenses, clients, projects, time tracking and contracts stop living in separate tools. Every document exports as a PDF set in Croft Serif, the typeface we drew for it. A built-in content tool turns news articles into social media posts with Gemini and publishes them, and an MCP server lets Claude look up records and draft invoices.\n\nIts butler keeps a pixel teapot: idle, it lets off a little steam; while a page loads, it comes to the boil. Croft was called Winston until December 2026.\n\nCroft is Valbilon\'s business admin app; we design and build it with Valbilon.',
     icon: '🫖',
     thumbnail: '/assets/projects/winston/croft-intro-card.webp?v=20261210',
     media: [
@@ -512,7 +514,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'App web',
       shortDescription: 'Le majordome administratif d\'un groupe de sociétés : factures, devis, frais, contrats, projets et posts sociaux dans un seul tableau de bord',
-      description: "Croft gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais, clients, projets, suivi du temps et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document s'exporte en PDF composé en Croft Serif, la police que nous avons dessinée pour lui. Un outil de contenu intégré transforme des articles d'actualité en posts pour les réseaux sociaux avec Gemini et les publie, et un serveur MCP permet à Claude de consulter les données et de préparer des factures.\n\nSon majordome a une théière en pixels : au repos, elle laisse échapper un peu de vapeur ; pendant qu'une page charge, elle se met à bouillir. Croft s'appelait Winston jusqu'en décembre 2026.",
+      description: "Croft gère la paperasse d'un groupe de sociétés depuis un seul tableau de bord : devis, factures, notes de frais, clients, projets, suivi du temps et contrats ne sont plus éparpillés entre plusieurs outils. Chaque document s'exporte en PDF composé en Croft Serif, la police que nous avons dessinée pour lui. Un outil de contenu intégré transforme des articles d'actualité en posts pour les réseaux sociaux avec Gemini et les publie, et un serveur MCP permet à Claude de consulter les données et de préparer des factures.\n\nSon majordome a une théière en pixels : au repos, elle laisse échapper un peu de vapeur ; pendant qu'une page charge, elle se met à bouillir. Croft s'appelait Winston jusqu'en décembre 2026.\n\nCroft est l'application de gestion de Valbilon ; nous la concevons et la développons avec Valbilon.",
       features: [
         'Devis, factures et notes de frais, avec des PDF composés en Croft Serif et Croft Sans',
         'Clients, projets, suivi du temps et contrats',

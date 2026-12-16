@@ -1105,6 +1105,14 @@ h1.hero__brand-text {
   padding: 72px 0 0;
 }
 
+.steps__partner {
+  margin: 32px auto 0;
+  max-width: 62ch;
+  text-align: center;
+  color: var(--text-secondary);
+}
+.steps__partner a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
 .section-head__lead {
   margin-top: 14px;
   color: var(--text-secondary);

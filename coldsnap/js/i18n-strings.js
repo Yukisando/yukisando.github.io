@@ -64,6 +64,7 @@
     'approach.3.text': 'Vous testez, vous nous dites ce qui marche et ce qui ne marche pas, et nous ajustons jusqu\'à ce que ce soit juste.',
     'approach.4.title': 'Nous nous en occupons ensuite',
     'approach.4.text': 'Après la livraison, nous restons disponibles pour les corrections, les mises à jour et les nouvelles fonctionnalités.',
+    'approach.partner': 'En Suisse, ColdSnap est le studio de gamification partenaire de Valbilon, à Sion : nous réalisons les jeux, Valbilon apporte la gestion de projet, l\'hébergement et la sécurité.',
     'clients.label': 'Ils ont travaillé avec nous',
     'clients.reviewAsk': 'Vous avez travaillé avec nous ?',
     'clients.reviewLink': 'Laissez-nous un avis',
