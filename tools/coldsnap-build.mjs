@@ -453,15 +453,39 @@ function projectPage(project, lang) {
           <a href="${escapeAttr(resolveHref(link.href))}" class="modal-link ${link.style || (link.secondary ? 'secondary' : '')}"${external ? ' target="_blank" rel="noopener"' : ''}>${link.icon ? icon(link.icon) + ' ' : ''}${escapeText(label)}</a>`;
   }).join('');
 
+  // Case study (optional): key facts, then chapters (challenge, what we built, result), then
+  // quotes, the way a client reads a project before calling (2026-12-17).
+  const cs = field(project, 'caseStudy', lang);
+  const caseStudy = cs ? `${cs.facts && cs.facts.length ? `
+        <dl class="case__facts">
+${cs.facts.map(f => `          <div><dt>${escapeText(f.label)}</dt><dd>${escapeText(f.value)}</dd></div>`).join('\n')}
+        </dl>` : ''}${(cs.chapters || []).map(c => `
+        <section class="case__chapter">
+          <h2>${escapeText(c.title)}</h2>${(c.body ? [].concat(c.body) : []).map(b => `
+          <p>${escapeText(b)}</p>`).join('')}${c.points && c.points.length ? `
+          <ul class="viewer__features">
+${c.points.map(p => `            <li>${escapeText(p)}</li>`).join('\n')}
+          </ul>` : ''}
+        </section>`).join('')}${cs.quotes && cs.quotes.length ? `
+        <section class="case__quotes">
+          <h2>${escapeText(cs.quotesTitle || '')}</h2>
+          <div class="case__quote-list">
+${cs.quotes.map(q => `            <figure class="case__quote">
+              <blockquote><p>${escapeText(q.text)}</p></blockquote>
+              <figcaption>${escapeText(q.who)}</figcaption>
+            </figure>`).join('\n')}
+          </div>
+        </section>` : ''}` : '';
+
   const content = `
       <article class="sub-project">
         <header class="sub-head">
           <p class="viewer__type">${icon(CATEGORY_ICONS[project.category] || 'folder')} ${escapeText(type)}</p>
           <h1>${escapeText(project.title)}</h1>
-          <p class="sub-lead">${escapeText(description)}</p>
+          <p class="sub-lead">${escapeText(cs && cs.lead ? cs.lead : description)}</p>
         </header>${stats ? `
         <div class="viewer__stats">${stats}
-        </div>` : ''}${gallery ? `
+        </div>` : ''}${caseStudy}${gallery ? `
         <div class="sub-gallery">${gallery}
         </div>` : ''}${features.length ? `
         <h2>${escapeText(say(lang, 'modal.features'))}</h2>

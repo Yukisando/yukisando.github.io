@@ -94,6 +94,44 @@ const COLDSNAP_ALL_PROJECTS = [
       'Designed with seismology experts and university professors',
       'Multi-language content'
     ],
+    // Case study: told as challenge -> what we built -> result. Facts from the Valbilon case studies
+    // (cpps-exhibit, escape-with-wallis, cpps-platform); quotes are real visitor reviews shown there.
+    caseStudy: {
+      lead: 'A public earthquake training centre in Sion, Switzerland, where visitors learn by playing what an earthquake is and how to react. It also houses Europe\'s largest earthquake simulator. Made with Valbilon.',
+      facts: [
+        { label: 'Client', value: 'CPPS, Centre pédagogique prévention séismes (Sion, Switzerland)' },
+        { label: 'Years', value: '2023–2024' },
+        { label: 'Our part', value: 'Exhibit software, touchscreen games, wall tablets, escape game and booking platform' },
+        { label: 'Languages', value: 'French, German, Italian, English' }
+      ],
+      chapters: [
+        {
+          title: 'The challenge',
+          body: 'The CPPS teaches the public what an earthquake is and how to react when one hits. The subject is hard to show: a quake is rare, invisible until it happens, and described in numbers few people can picture. The centre welcomes school classes, companies and public services, and one teacher cannot make sure thirty pupils really look at every exhibit.'
+        },
+        {
+          title: 'What we built',
+          body: 'The interactive layer of the whole centre, designed with seismologists and university professors.',
+          points: [
+            'Touchscreen games where visitors do the seismologist\'s work: they read real seismograms from three stations and draw circles on the map of Valais until the epicentre appears.',
+            'Magnitude made physical: energy shown as spheres that grow 32 times with each step, and the 1964 Alaska fault compared with Switzerland, a quarter of its size.',
+            '30 wall tablets in kiosk mode, one at every station, that explain the activity in front of them and quiz visitors on it. They are configured and updated remotely.',
+            'Escape With Wallis, an hour-long game that leads groups from kiosk to kiosk, so a class can visit the whole centre on its own.',
+            'The booking and payment platform for schools, companies and public bodies, with reports and accounting documents generated automatically.',
+            'One platform behind every screen: the centre edits a text once, in four languages, and every screen follows.'
+          ]
+        },
+        {
+          title: 'The result',
+          body: 'Around 30,000 people visit the centre each year. Escape With Wallis has been played more than 3,000 times and the booking platform serves 50,000 users a year. Classes can run their visit without a guide, and the CPPS team uses the same game to lead school groups.'
+        }
+      ],
+      quotesTitle: 'What visitors say',
+      quotes: [
+        { text: 'Wow, didn\'t expect to spend so much time in the center, but the game they had was absolutely amazing! It made the whole experience fly by!', who: 'A family of four' },
+        { text: 'Just completed the center\'s game and it was a blast! We need to come back with our kids, they\'re gonna love it!', who: 'A local couple' }
+      ]
+    },
     links: [
       { label: 'See it on Valbilon', labelFr: 'Voir le projet sur Valbilon', href: 'https://www.valbilon.com/projects/cpps-exhibit', icon: 'fa-external-link' }
     ],
@@ -115,7 +153,43 @@ const COLDSNAP_ALL_PROJECTS = [
         'Plateforme de réservation et de paiement, 50 000 utilisateurs par an',
         'Conçu avec des sismologues et des professeurs d\'université',
         'Contenus multilingues'
-      ]
+      ],
+      caseStudy: {
+        lead: 'Un centre public de formation aux séismes, à Sion, où l\'on apprend en jouant ce qu\'est un séisme et comment réagir. Il abrite aussi le plus grand simulateur de séisme d\'Europe. Réalisé avec Valbilon.',
+        facts: [
+          { label: 'Client', value: 'CPPS, Centre pédagogique prévention séismes (Sion, Suisse)' },
+          { label: 'Années', value: '2023–2024' },
+          { label: 'Notre part', value: 'Logiciels d\'exposition, jeux tactiles, tablettes murales, escape game et plateforme de réservation' },
+          { label: 'Langues', value: 'Français, allemand, italien, anglais' }
+        ],
+        chapters: [
+          {
+            title: 'Le défi',
+            body: 'Le CPPS apprend au public ce qu\'est un séisme et comment réagir quand la terre tremble. Le sujet se montre mal : un séisme est rare, invisible jusqu\'au moment où il frappe, et décrit par des chiffres que peu de gens arrivent à se représenter. Le centre accueille des classes, des entreprises et des services publics, et un enseignant seul ne peut pas s\'assurer que trente élèves regardent vraiment chaque expérience.'
+          },
+          {
+            title: 'Ce que nous avons construit',
+            body: 'Toute la couche interactive du centre, conçue avec des sismologues et des professeurs d\'université.',
+            points: [
+              'Des jeux tactiles où le visiteur fait lui-même le travail du sismologue : il lit de vrais sismogrammes enregistrés par trois stations et trace des cercles sur la carte du Valais jusqu\'à faire apparaître l\'épicentre.',
+              'La magnitude rendue concrète : l\'énergie devient une sphère 32 fois plus grosse à chaque degré, et la faille de l\'Alaska de 1964 est comparée à la Suisse, quatre fois plus petite.',
+              '30 tablettes murales en mode kiosque, une par station, qui expliquent l\'activité d\'en face et posent des questions dessus. Elles se configurent et se mettent à jour à distance.',
+              'Escape With Wallis, un jeu d\'une heure qui mène les groupes de borne en borne : une classe peut visiter tout le centre en autonomie.',
+              'La plateforme de réservation et de paiement pour les écoles, les entreprises et les services publics, avec rapports et documents comptables générés automatiquement.',
+              'Une seule plateforme derrière tous les écrans : le centre modifie un texte une fois, dans les quatre langues, et chaque écran suit.'
+            ]
+          },
+          {
+            title: 'Le résultat',
+            body: 'Le centre accueille environ 30 000 visiteurs par an. Escape With Wallis a été joué plus de 3 000 fois et la plateforme de réservation sert 50 000 utilisateurs par an. Les classes peuvent mener leur visite sans guide, et l\'équipe du CPPS utilise ce même jeu pour accompagner les groupes scolaires.'
+          }
+        ],
+        quotesTitle: 'Ce qu\'en disent les visiteurs',
+        quotes: [
+          { text: 'Je ne pensais pas passer autant de temps au centre, mais leur jeu était vraiment génial ! La visite est passée à toute vitesse.', who: 'Une famille de quatre (avis traduit de l\'anglais)' },
+          { text: 'On vient de finir le jeu du centre et c\'était super ! Il faut qu\'on revienne avec nos enfants, ils vont adorer.', who: 'Un couple de la région (avis traduit de l\'anglais)' }
+        ]
+      }
     }
   },
   {

@@ -3617,6 +3617,95 @@ kbd {
   font-size: 1.3rem;
 }
 
+/* Case study (projects with caseStudy in data/projects.js): key facts, then the challenge,
+   what we built and the result, then quotes. */
+.case__facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 16px 24px;
+  margin: 0 0 8px;
+}
+
+.case__facts dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.case__facts dd {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.case__chapter {
+  max-width: 72ch;
+}
+
+.case__chapter p {
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.case__chapter .viewer__features {
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.case__quotes {
+  margin-bottom: 12px;
+}
+
+.case__quote-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+}
+
+.case__quote {
+  margin: 0;
+  padding: 20px 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: var(--bg-card);
+}
+
+.case__quote blockquote {
+  margin: 0;
+}
+
+.case__quote blockquote p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.case__quote blockquote p::before {
+  content: '“';
+  color: var(--orange);
+}
+
+.case__quote blockquote p::after {
+  content: '”';
+  color: var(--orange);
+}
+
+.case__quote figcaption {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+html[lang="fr"] .case__quote blockquote p::before {
+  content: '« ';
+}
+
+html[lang="fr"] .case__quote blockquote p::after {
+  content: ' »';
+}
+
 .sub-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
