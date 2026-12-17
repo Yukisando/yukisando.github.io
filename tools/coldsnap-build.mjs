@@ -369,6 +369,188 @@ for (const service of SERVICES) {
 }
 const servicesOf = project => SERVICES.filter(sv => sv.projects.includes(project.id));
 
+// Service page content (2026-12-17, after studying digiworks.fr): what the service is, what we
+// make, then the projects, then common questions (also sent to search engines as FAQPage).
+// Facts only from published projects; no prices or delays we can't promise.
+const SERVICE_LABELS = {
+  fr: { makes: 'Ce que nous réalisons', projects: 'Projets', faq: 'Questions fréquentes', free: 'Le premier échange est gratuit et sans engagement.' },
+  en: { makes: 'What we make', projects: 'Projects', faq: 'Common questions', free: 'The first conversation is free and commits you to nothing.' },
+};
+const SERVICE_CONTENT = {
+  installations: {
+    fr: {
+      body: [
+        "Une installation interactive transforme ce que le visiteur regarde en quelque chose qu'il fait : retrouver l'épicentre d'un séisme sur une carte, comprendre un danger naturel sur un grand écran tactile, se mettre à la place d'un soignant en réalité virtuelle.",
+        "Nous concevons les jeux avec vos experts, nous développons le logiciel des bornes et nous préparons ce qui les fait vivre après l'ouverture : plusieurs langues, textes modifiables, mises à jour à distance.",
+      ],
+      makes: [
+        'Bornes et grands écrans tactiles avec mini-jeux pédagogiques',
+        'Tablettes murales en mode kiosque, pilotées et mises à jour à distance',
+        'Escape games et parcours qui relient toute une exposition',
+        'Expériences en réalité virtuelle autonomes sur Meta Quest',
+        'Plateformes de réservation et de paiement pour les groupes',
+      ],
+      faq: [
+        { q: 'Pour quels lieux concevez-vous des installations ?', a: "Musées, centres de formation et lieux de visite. Nos installations au CPPS, à Sion, accueillent environ 30 000 visiteurs par an." },
+        { q: 'Qui écrit le contenu ?', a: "Vous, ou les experts avec qui vous travaillez : nous en faisons des jeux. Au CPPS, les jeux ont été conçus avec des sismologues et des professeurs d'université." },
+        { q: "Peut-on modifier les textes après l'ouverture ?", a: "Nous le prévoyons dès le départ. Au CPPS, l'équipe modifie un texte une fois, dans les quatre langues, et chaque écran suit." },
+        { q: "Que se passe-t-il après l'ouverture ?", a: "Nous restons disponibles pour les corrections, les mises à jour et les nouveaux contenus. Les tablettes du CPPS se mettent à jour à distance, sans intervention sur place." },
+        { q: 'Travaillez-vous en Suisse ?', a: "Oui, avec Valbilon, à Sion. Le CPPS et l'écran tactile du SDANA, en Valais, ont été réalisés ensemble." },
+        { q: 'Combien coûte une installation ?', a: "Cela dépend du nombre de postes, des jeux et du matériel. Le premier échange est gratuit ; ensuite, nous envoyons un devis clair." },
+      ],
+    },
+    en: {
+      body: [
+        "An interactive installation turns what visitors look at into something they do: find the epicentre of an earthquake on a map, understand a natural hazard on a large touchscreen, step into a carer's shoes in virtual reality.",
+        'We design the games with your experts, build the kiosk software and prepare what keeps it running after opening day: several languages, editable texts, remote updates.',
+      ],
+      makes: [
+        'Touchscreen kiosks and large screens with educational mini-games',
+        'Wall tablets in kiosk mode, managed and updated remotely',
+        'Escape games and trails that tie a whole exhibition together',
+        'Standalone virtual reality on Meta Quest',
+        'Booking and payment platforms for groups',
+      ],
+      faq: [
+        { q: 'What kind of places do you work for?', a: 'Museums, training centres and visitor sites. Our installations at the CPPS in Sion welcome about 30,000 visitors a year.' },
+        { q: 'Who writes the content?', a: 'You, or the experts you work with: we turn it into games. At the CPPS, the games were designed with seismologists and university professors.' },
+        { q: 'Can the texts be changed after opening?', a: 'We plan for it from the start. At the CPPS, the team edits a text once, in all four languages, and every screen follows.' },
+        { q: 'What happens after opening?', a: "We stay on hand for fixes, updates and new content. The CPPS tablets update remotely, with no one on site." },
+        { q: 'Do you work in Switzerland?', a: 'Yes, with Valbilon in Sion. The CPPS and the SDANA touchscreen in Valais were made together.' },
+        { q: 'How much does an installation cost?', a: 'It depends on the number of stations, the games and the hardware. The first conversation is free; after it, we send a clear quote.' },
+      ],
+    },
+  },
+  'serious-games': {
+    fr: {
+      body: [
+        "Un bon jeu éducatif fait faire quelque chose : chercher, choisir, se tromper et recommencer. Nous partons de ce que votre public doit retenir, puis nous choisissons la forme qui le sert le mieux.",
+        "Au CPPS, Escape With Wallis suit les quatre piliers de l'apprentissage issus des sciences cognitives : l'attention, l'engagement actif, le retour immédiat et la consolidation. Il a été joué plus de 3 000 fois.",
+      ],
+      makes: [
+        'Escape games et parcours guidés dans un musée ou une ville',
+        'Mini-jeux tactiles qui expliquent une notion scientifique',
+        'Formations en réalité virtuelle : scènes à 360°, simulateurs, ateliers de scénarios',
+        "Jeux de cartes à collectionner qui font découvrir des œuvres d'art ou des inventions",
+        'Tableaux de bord pour suivre la participation',
+      ],
+      faq: [
+        { q: 'Quelle différence entre un jeu éducatif et la gamification ?', a: "Un jeu éducatif est un jeu à part entière, conçu pour faire apprendre. La gamification ajoute des mécaniques de jeu (défis, points, récompenses, classements) à une activité qui existe déjà, comme une visite ou une formation. Nous faisons les deux." },
+        { q: 'Pour quel public ?', a: "Des classes, des visiteurs de musée, des professionnels en formation et le grand public. Avec Escape With Wallis, une classe peut visiter tout le CPPS en autonomie." },
+        { q: 'Comment savoir si le jeu fait vraiment apprendre ?', a: "Chaque étape demande une action et donne un retour immédiat, et la participation se suit : classement partagé au CPPS, tableau de bord dans Exploreum avec les parties terminées et le moment où l'attention baisse." },
+        { q: 'Le jeu peut-il se jouer sur le téléphone des visiteurs ?', a: "Oui. Exploreum transforme musées, villes et balades en histoires à jouer sur son téléphone, à partir de QR codes." },
+        { q: 'Faites-vous de la réalité virtuelle ?', a: "Oui, en autonome sur Meta Quest. Prismo fait découvrir les métiers du soin avec des scènes à 360°, un simulateur de handicap à deux et un atelier de scénarios." },
+        { q: 'Quel budget prévoir ?', a: "Cela dépend de la forme et du contenu. Le premier échange est gratuit ; ensuite, nous envoyons un devis clair, et vous avez vite un prototype à tester." },
+      ],
+    },
+    en: {
+      body: [
+        'A good educational game makes people do something: search, choose, get it wrong and try again. We start from what your audience should remember, then pick the form that serves it best.',
+        'At the CPPS, Escape With Wallis follows the four pillars of learning from cognitive science: attention, active engagement, immediate feedback and consolidation. It has been played more than 3,000 times.',
+      ],
+      makes: [
+        'Escape games and guided trails through a museum or a town',
+        'Touchscreen mini-games that explain a scientific idea',
+        'Virtual reality training: 360° scenes, simulators, scenario workshops',
+        'Collectible card games that introduce artworks or inventions',
+        'Dashboards to follow participation',
+      ],
+      faq: [
+        { q: 'What is the difference between an educational game and gamification?', a: 'An educational game is a game in its own right, made to teach. Gamification adds game mechanics (challenges, points, rewards, leaderboards) to an activity that already exists, such as a visit or a training course. We do both.' },
+        { q: 'Who is it for?', a: 'School classes, museum visitors, professionals in training and the general public. With Escape With Wallis, a class can visit the whole CPPS on its own.' },
+        { q: 'How do you know the game actually teaches?', a: 'Every step asks for an action and gives immediate feedback, and participation can be followed: a shared leaderboard at the CPPS, an Exploreum dashboard showing completed games and where attention drops.' },
+        { q: "Can visitors play on their own phones?", a: 'Yes. Exploreum turns museums, towns and walks into stories to play on a phone, starting from QR codes.' },
+        { q: 'Do you make virtual reality?', a: 'Yes, standalone on Meta Quest. Prismo introduces care jobs with 360° scenes, an impairment simulator for two and a scenario workshop.' },
+        { q: 'What budget should we plan?', a: 'It depends on the format and the content. The first conversation is free; after it, we send a clear quote, and you soon have a prototype to try.' },
+      ],
+    },
+  },
+  'mobile-apps': {
+    fr: {
+      body: [
+        "Nous développons des applications sur mesure pour iPhone et Android avec Flutter : une seule base de code, publiée sur l'App Store et Google Play. Quand l'application doit être gérée, nous livrons aussi l'espace d'administration web.",
+        "Nos applications servent des communes, des clubs de sport, des musées et des joueurs : actualités et signalements pour les habitants avec Maya, réservation de cours de tennis avec SpinLab, cartes à collectionner avec Seba et Badalone.",
+      ],
+      makes: [
+        "Applications iOS et Android publiées sur les stores",
+        'Comptes, notifications, paiements et achats intégrés',
+        'Cartes et géolocalisation',
+        "Espaces d'administration web pour gérer contenus et utilisateurs",
+        'Mises à jour et suivi après la mise en ligne',
+      ],
+      faq: [
+        { q: 'Pourquoi Flutter ?', a: "Une seule base de code pour iPhone, Android et le web : moins de développement à financer, et les deux versions restent identiques." },
+        { q: 'Vous occupez-vous de la publication sur les stores ?', a: "Oui : fiches, captures d'écran, déclarations et envoi en validation sur l'App Store et Google Play." },
+        { q: 'Faut-il un serveur ?', a: "La plupart de nos applications s'appuient sur Firebase : comptes, base de données, notifications et fonctions côté serveur, sans machine à entretenir." },
+        { q: 'Et après la mise en ligne ?', a: "Nous restons disponibles pour les corrections, les nouvelles versions d'iOS et d'Android et les nouvelles fonctionnalités." },
+        { q: 'Combien coûte une application ?', a: "Cela dépend des écrans, des fonctions et de l'espace d'administration. Le premier échange est gratuit ; ensuite, nous envoyons un devis clair." },
+      ],
+    },
+    en: {
+      body: [
+        'We build custom apps for iPhone and Android with Flutter: one codebase, published on the App Store and Google Play. When the app needs managing, we also deliver the web admin space.',
+        'Our apps serve towns, sports clubs, museums and players: news and problem reports for residents with Maya, tennis lesson bookings with SpinLab, collectible cards with Seba and Badalone.',
+      ],
+      makes: [
+        'iOS and Android apps published on the stores',
+        'Accounts, notifications, payments and in-app purchases',
+        'Maps and location',
+        'Web admin spaces to manage content and users',
+        'Updates and follow-up after launch',
+      ],
+      faq: [
+        { q: 'Why Flutter?', a: 'One codebase for iPhone, Android and the web: less development to pay for, and both versions stay the same.' },
+        { q: 'Do you handle publishing on the stores?', a: 'Yes: listings, screenshots, declarations and submission for review on the App Store and Google Play.' },
+        { q: 'Do we need a server?', a: 'Most of our apps run on Firebase: accounts, database, notifications and server functions, with no machine to maintain.' },
+        { q: 'What happens after launch?', a: 'We stay on hand for fixes, new iOS and Android versions and new features.' },
+        { q: 'How much does an app cost?', a: 'It depends on the screens, the features and the admin space. The first conversation is free; after it, we send a clear quote.' },
+      ],
+    },
+  },
+  'web-apps': {
+    fr: {
+      body: [
+        "Plateformes, tableaux de bord et espaces d'administration : souvent la partie web des applications que nous livrons, parfois un outil à part entière.",
+        "Winston gère les factures, devis, dépenses et contrats d'un groupe de sociétés. PropOS pilote en direct de faux écrans de téléphone sur les tournages. L'Arcade fait jouer dans le navigateur à des jeux écrits pour de vraies consoles rétro, avec un classement partagé.",
+      ],
+      makes: [
+        "Espaces d'administration pour les applications mobiles",
+        'Outils internes : factures, devis, projets, contrats',
+        'Tableaux de bord et statistiques',
+        'Plateformes de réservation et de paiement',
+        'Jeux jouables dans le navigateur',
+      ],
+      faq: [
+        { q: 'Avec quelles technologies ?', a: "Flutter Web ou Next.js, avec Firebase ou Cloudflare côté serveur, selon le projet." },
+        { q: 'Une application web peut-elle remplacer une application mobile ?', a: "Souvent, pour un outil interne ou un tableau de bord. Pour les notifications ou une présence sur les stores, une application mobile reste plus adaptée, et le même code Flutter peut servir aux deux." },
+        { q: 'Pouvez-vous connecter nos outils existants ?', a: "Quand ils ont une API, oui. Winston, par exemple, publie sur LinkedIn et s'appuie sur l'IA Gemini." },
+        { q: 'Où la plateforme est-elle hébergée ?', a: "Sur Firebase (Google Cloud) ou sur Cloudflare, selon le projet." },
+        { q: 'Combien coûte une plateforme web ?', a: "Cela dépend des fonctions et des utilisateurs. Le premier échange est gratuit ; ensuite, nous envoyons un devis clair." },
+      ],
+    },
+    en: {
+      body: [
+        'Platforms, dashboards and admin spaces: often the web side of the apps we deliver, sometimes a tool in its own right.',
+        'Winston runs the invoices, quotes, expenses and contracts of a group of companies. PropOS drives fake phone screens live on film sets. The Arcade lets people play, in the browser, games written for real retro consoles, with a shared leaderboard.',
+      ],
+      makes: [
+        'Admin spaces for mobile apps',
+        'Internal tools: invoices, quotes, projects, contracts',
+        'Dashboards and statistics',
+        'Booking and payment platforms',
+        'Games playable in the browser',
+      ],
+      faq: [
+        { q: 'Which technologies?', a: 'Flutter Web or Next.js, with Firebase or Cloudflare on the server side, depending on the project.' },
+        { q: 'Can a web app replace a mobile app?', a: 'Often, for an internal tool or a dashboard. For notifications or a place on the stores, a mobile app fits better, and the same Flutter code can serve both.' },
+        { q: 'Can you connect our existing tools?', a: 'When they have an API, yes. Winston, for example, posts to LinkedIn and uses Gemini AI.' },
+        { q: 'Where is the platform hosted?', a: 'On Firebase (Google Cloud) or Cloudflare, depending on the project.' },
+        { q: 'How much does a web platform cost?', a: 'It depends on the features and the users. The first conversation is free; after it, we send a clear quote.' },
+      ],
+    },
+  },
+};
+
 // A project in a list: thumbnail, title, type, one-line description.
 function projectItem(p, lang) {
   const thumb = field(p, 'thumbnail', lang);
@@ -581,19 +763,37 @@ function servicePage(service, lang) {
   const projects = service.projects.map(id => PROJECTS.find(p => p.id === id));
   const others = SERVICES.filter(sv => sv !== service).map(sv =>
     `<a href="${sv.path[lang]}">${escapeText(sv[lang].title)}</a>`).join(' · ');
+  const more = (SERVICE_CONTENT[service.id] || {})[lang] || {};
+  const L = SERVICE_LABELS[lang];
   const content = `
       <header class="sub-head">
         <h1>${escapeText(text.title)}</h1>
         <p class="sub-lead">${escapeText(text.intro)}</p>
-      </header>
-      <section class="sub-group">
+      </header>${(more.body || []).length ? `
+      <div class="svc__body">
+${more.body.map(b => `        <p>${escapeText(b)}</p>`).join('\n')}
+      </div>` : ''}${(more.makes || []).length ? `
+      <h2 class="svc__h2">${escapeText(L.makes)}</h2>
+      <ul class="viewer__features svc__makes">
+${more.makes.map(m => `        <li>${escapeText(m)}</li>`).join('\n')}
+      </ul>` : ''}
+      <section class="sub-group">${more.body ? `
+        <h2>${escapeText(L.projects)}</h2>` : ''}
         <ul class="sub-list">
 ${projects.map(p => projectItem(p, lang)).join('\n')}
         </ul>
-      </section>
+      </section>${(more.faq || []).length ? `
+      <section class="svc__faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="svc__h2">${escapeText(L.faq)}</h2>
+${more.faq.map(f => `        <details class="svc__q">
+          <summary>${escapeText(f.q)}</summary>
+          <p>${escapeText(f.a)}</p>
+        </details>`).join('\n')}
+      </section>` : ''}
       <p class="sub-related__more">${others}</p>
       <p class="sub-actions">
         <a class="btn btn--primary" href="${LANGS[lang].home}#contact">${escapeText(say(lang, 'nav.cta'))} ${icon('arrow-right')}</a>
+        <span class="svc__free">${escapeText(L.free)}</span>
       </p>`;
   const trail = [[say(lang, 'project.home'), LANGS[lang].home], [text.title, null, url]];
   const page = {
@@ -616,7 +816,11 @@ ${projects.map(p => projectItem(p, lang)).join('\n')}
     image: ogImage(lang),
     crumbs: crumbs(trail),
     content,
-    jsonld: jsonld([page, breadcrumbLd(trail)]),
+    jsonld: jsonld([page, breadcrumbLd(trail), ...((more.faq || []).length ? [{
+      '@type': 'FAQPage',
+      '@id': url + '#faq',
+      mainEntity: more.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }] : [])]),
   }, service.path.fr, service.path.en) };
 }
 

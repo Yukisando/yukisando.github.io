@@ -32,7 +32,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20261028a" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261104a" />
   <link rel="preload" href="/fonts/Cooldown-web.woff2?v=20261207a" as="font" type="font/woff2" crossorigin>
-  <link href="/css/coldsnap.min.css?v=b01deba249" rel="stylesheet">
+  <link href="/css/coldsnap.min.css?v=f12c969e15" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -143,6 +143,52 @@
             "item": "https://coldsnap.fr/applications-mobiles/"
           }
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://coldsnap.fr/applications-mobiles/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Pourquoi Flutter ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Une seule base de code pour iPhone, Android et le web : moins de développement à financer, et les deux versions restent identiques."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vous occupez-vous de la publication sur les stores ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui : fiches, captures d'écran, déclarations et envoi en validation sur l'App Store et Google Play."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Faut-il un serveur ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La plupart de nos applications s'appuient sur Firebase : comptes, base de données, notifications et fonctions côté serveur, sans machine à entretenir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Et après la mise en ligne ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nous restons disponibles pour les corrections, les nouvelles versions d'iOS et d'Android et les nouvelles fonctionnalités."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte une application ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cela dépend des écrans, des fonctions et de l'espace d'administration. Le premier échange est gratuit ; ensuite, nous envoyons un devis clair."
+            }
+          }
+        ]
       }
     ]
   }
@@ -198,7 +244,20 @@
         <h1>Applications mobiles iOS et Android</h1>
         <p class="sub-lead">Applications sur mesure pour iPhone et Android, développées avec Flutter : une seule base de code pour les deux plateformes, publiée sur l'App Store et Google Play, avec un espace d'administration web quand il en faut un.</p>
       </header>
+      <div class="svc__body">
+        <p>Nous développons des applications sur mesure pour iPhone et Android avec Flutter : une seule base de code, publiée sur l'App Store et Google Play. Quand l'application doit être gérée, nous livrons aussi l'espace d'administration web.</p>
+        <p>Nos applications servent des communes, des clubs de sport, des musées et des joueurs : actualités et signalements pour les habitants avec Maya, réservation de cours de tennis avec SpinLab, cartes à collectionner avec Seba et Badalone.</p>
+      </div>
+      <h2 class="svc__h2">Ce que nous réalisons</h2>
+      <ul class="viewer__features svc__makes">
+        <li>Applications iOS et Android publiées sur les stores</li>
+        <li>Comptes, notifications, paiements et achats intégrés</li>
+        <li>Cartes et géolocalisation</li>
+        <li>Espaces d'administration web pour gérer contenus et utilisateurs</li>
+        <li>Mises à jour et suivi après la mise en ligne</li>
+      </ul>
       <section class="sub-group">
+        <h2>Projets</h2>
         <ul class="sub-list">
           <li>
             <a href="/projets/exploreum/">
@@ -274,9 +333,33 @@
           </li>
         </ul>
       </section>
+      <section class="svc__faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="svc__h2">Questions fréquentes</h2>
+        <details class="svc__q">
+          <summary>Pourquoi Flutter ?</summary>
+          <p>Une seule base de code pour iPhone, Android et le web : moins de développement à financer, et les deux versions restent identiques.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Vous occupez-vous de la publication sur les stores ?</summary>
+          <p>Oui : fiches, captures d'écran, déclarations et envoi en validation sur l'App Store et Google Play.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Faut-il un serveur ?</summary>
+          <p>La plupart de nos applications s'appuient sur Firebase : comptes, base de données, notifications et fonctions côté serveur, sans machine à entretenir.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Et après la mise en ligne ?</summary>
+          <p>Nous restons disponibles pour les corrections, les nouvelles versions d'iOS et d'Android et les nouvelles fonctionnalités.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Combien coûte une application ?</summary>
+          <p>Cela dépend des écrans, des fonctions et de l'espace d'administration. Le premier échange est gratuit ; ensuite, nous envoyons un devis clair.</p>
+        </details>
+      </section>
       <p class="sub-related__more"><a href="/installations-interactives/">Installations interactives pour musées et lieux de visite</a> · <a href="/jeux-educatifs/">Jeux éducatifs et serious games</a> · <a href="/applications-web/">Applications et plateformes web</a></p>
       <p class="sub-actions">
         <a class="btn btn--primary" href="/#contact">Démarrer un projet <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+        <span class="svc__free">Le premier échange est gratuit et sans engagement.</span>
       </p>
     </div>
   </main>

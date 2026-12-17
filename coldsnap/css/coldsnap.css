@@ -1923,6 +1923,38 @@ video.viewer__shot {
   background: var(--bg-darker);
 }
 
+/* Why us: three points above the steps (2026-12-17). */
+.strengths {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 56px;
+}
+
+.strength {
+  padding: 22px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background: var(--bg-card);
+}
+
+.strength h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.strength p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .strengths {
+    grid-template-columns: 1fr;
+  }
+}
+
 .steps {
   list-style: none;
   display: grid;
@@ -2006,6 +2038,18 @@ video.viewer__shot {
   font-size: 1.08rem;
   color: var(--text-secondary);
   margin-bottom: 30px;
+}
+
+/* Free first step, under the contact lead (2026-12-17). */
+.contact__copy p.contact__free {
+  margin-top: -18px;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.contact__copy p.contact__free::before {
+  content: '✦ ';
+  color: var(--orange);
 }
 
 .contact__facts {
@@ -3615,6 +3659,70 @@ kbd {
 .sub-group h2 {
   margin: 36px 0 14px;
   font-size: 1.3rem;
+}
+
+/* Service pages: body, what we make, FAQ, free first step (2026-12-17). */
+.svc__body {
+  display: grid;
+  gap: 12px;
+  max-width: 72ch;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.svc__h2 {
+  margin: 36px 0 14px;
+  font-size: 1.3rem;
+}
+
+.svc__makes {
+  max-width: 72ch;
+  font-size: 0.95rem;
+}
+
+.svc__faq {
+  max-width: 72ch;
+  margin-bottom: 24px;
+}
+
+.svc__q {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.svc__q summary {
+  cursor: pointer;
+  padding: 14px 28px 14px 0;
+  font-weight: 700;
+  list-style: none;
+  position: relative;
+}
+
+.svc__q summary::-webkit-details-marker {
+  display: none;
+}
+
+.svc__q summary::after {
+  content: '+';
+  position: absolute;
+  right: 4px;
+  top: 12px;
+  font-size: 1.2rem;
+  color: var(--orange);
+  transition: transform 0.2s ease;
+}
+
+.svc__q[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.svc__q p {
+  padding: 0 0 16px;
+  color: var(--text-secondary);
+}
+
+.svc__free {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
 }
 
 /* Case study (projects with caseStudy in data/projects.js): key facts, then the challenge,

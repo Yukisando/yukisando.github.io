@@ -32,7 +32,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20261028a" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261104a" />
   <link rel="preload" href="/fonts/Cooldown-web.woff2?v=20261207a" as="font" type="font/woff2" crossorigin>
-  <link href="/css/coldsnap.min.css?v=b01deba249" rel="stylesheet">
+  <link href="/css/coldsnap.min.css?v=f12c969e15" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -143,6 +143,52 @@
             "item": "https://coldsnap.fr/en/mobile-apps/"
           }
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://coldsnap.fr/en/mobile-apps/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why Flutter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One codebase for iPhone, Android and the web: less development to pay for, and both versions stay the same."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you handle publishing on the stores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes: listings, screenshots, declarations and submission for review on the App Store and Google Play."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most of our apps run on Firebase: accounts, database, notifications and server functions, with no machine to maintain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after launch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We stay on hand for fixes, new iOS and Android versions and new features."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does an app cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the screens, the features and the admin space. The first conversation is free; after it, we send a clear quote."
+            }
+          }
+        ]
       }
     ]
   }
@@ -198,7 +244,20 @@
         <h1>iOS and Android mobile apps</h1>
         <p class="sub-lead">Custom apps for iPhone and Android, built with Flutter: one codebase for both platforms, published on the App Store and Google Play, with a web admin space when one is needed.</p>
       </header>
+      <div class="svc__body">
+        <p>We build custom apps for iPhone and Android with Flutter: one codebase, published on the App Store and Google Play. When the app needs managing, we also deliver the web admin space.</p>
+        <p>Our apps serve towns, sports clubs, museums and players: news and problem reports for residents with Maya, tennis lesson bookings with SpinLab, collectible cards with Seba and Badalone.</p>
+      </div>
+      <h2 class="svc__h2">What we make</h2>
+      <ul class="viewer__features svc__makes">
+        <li>iOS and Android apps published on the stores</li>
+        <li>Accounts, notifications, payments and in-app purchases</li>
+        <li>Maps and location</li>
+        <li>Web admin spaces to manage content and users</li>
+        <li>Updates and follow-up after launch</li>
+      </ul>
       <section class="sub-group">
+        <h2>Projects</h2>
         <ul class="sub-list">
           <li>
             <a href="/en/projects/exploreum/">
@@ -274,9 +333,33 @@
           </li>
         </ul>
       </section>
+      <section class="svc__faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="svc__h2">Common questions</h2>
+        <details class="svc__q">
+          <summary>Why Flutter?</summary>
+          <p>One codebase for iPhone, Android and the web: less development to pay for, and both versions stay the same.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Do you handle publishing on the stores?</summary>
+          <p>Yes: listings, screenshots, declarations and submission for review on the App Store and Google Play.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Do we need a server?</summary>
+          <p>Most of our apps run on Firebase: accounts, database, notifications and server functions, with no machine to maintain.</p>
+        </details>
+        <details class="svc__q">
+          <summary>What happens after launch?</summary>
+          <p>We stay on hand for fixes, new iOS and Android versions and new features.</p>
+        </details>
+        <details class="svc__q">
+          <summary>How much does an app cost?</summary>
+          <p>It depends on the screens, the features and the admin space. The first conversation is free; after it, we send a clear quote.</p>
+        </details>
+      </section>
       <p class="sub-related__more"><a href="/en/interactive-installations/">Interactive installations for museums and visitor sites</a> · <a href="/en/educational-games/">Educational games and serious games</a> · <a href="/en/web-apps/">Web apps and platforms</a></p>
       <p class="sub-actions">
         <a class="btn btn--primary" href="/en/#contact">Start a project <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+        <span class="svc__free">The first conversation is free and commits you to nothing.</span>
       </p>
     </div>
   </main>

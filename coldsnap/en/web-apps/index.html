@@ -32,7 +32,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20261028a" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261104a" />
   <link rel="preload" href="/fonts/Cooldown-web.woff2?v=20261207a" as="font" type="font/woff2" crossorigin>
-  <link href="/css/coldsnap.min.css?v=b01deba249" rel="stylesheet">
+  <link href="/css/coldsnap.min.css?v=f12c969e15" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -113,6 +113,52 @@
             "item": "https://coldsnap.fr/en/web-apps/"
           }
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://coldsnap.fr/en/web-apps/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which technologies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Web or Next.js, with Firebase or Cloudflare on the server side, depending on the project."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a web app replace a mobile app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often, for an internal tool or a dashboard. For notifications or a place on the stores, a mobile app fits better, and the same Flutter code can serve both."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you connect our existing tools?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When they have an API, yes. Winston, for example, posts to LinkedIn and uses Gemini AI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is the platform hosted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Firebase (Google Cloud) or Cloudflare, depending on the project."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a web platform cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the features and the users. The first conversation is free; after it, we send a clear quote."
+            }
+          }
+        ]
       }
     ]
   }
@@ -168,7 +214,20 @@
         <h1>Web apps and platforms</h1>
         <p class="sub-lead">Web platforms, dashboards and admin spaces: the web side of the apps we deliver, or a web tool in its own right.</p>
       </header>
+      <div class="svc__body">
+        <p>Platforms, dashboards and admin spaces: often the web side of the apps we deliver, sometimes a tool in its own right.</p>
+        <p>Winston runs the invoices, quotes, expenses and contracts of a group of companies. PropOS drives fake phone screens live on film sets. The Arcade lets people play, in the browser, games written for real retro consoles, with a shared leaderboard.</p>
+      </div>
+      <h2 class="svc__h2">What we make</h2>
+      <ul class="viewer__features svc__makes">
+        <li>Admin spaces for mobile apps</li>
+        <li>Internal tools: invoices, quotes, projects, contracts</li>
+        <li>Dashboards and statistics</li>
+        <li>Booking and payment platforms</li>
+        <li>Games playable in the browser</li>
+      </ul>
       <section class="sub-group">
+        <h2>Projects</h2>
         <ul class="sub-list">
           <li>
             <a href="/en/projects/winston/">
@@ -208,9 +267,33 @@
           </li>
         </ul>
       </section>
+      <section class="svc__faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="svc__h2">Common questions</h2>
+        <details class="svc__q">
+          <summary>Which technologies?</summary>
+          <p>Flutter Web or Next.js, with Firebase or Cloudflare on the server side, depending on the project.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Can a web app replace a mobile app?</summary>
+          <p>Often, for an internal tool or a dashboard. For notifications or a place on the stores, a mobile app fits better, and the same Flutter code can serve both.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Can you connect our existing tools?</summary>
+          <p>When they have an API, yes. Winston, for example, posts to LinkedIn and uses Gemini AI.</p>
+        </details>
+        <details class="svc__q">
+          <summary>Where is the platform hosted?</summary>
+          <p>On Firebase (Google Cloud) or Cloudflare, depending on the project.</p>
+        </details>
+        <details class="svc__q">
+          <summary>How much does a web platform cost?</summary>
+          <p>It depends on the features and the users. The first conversation is free; after it, we send a clear quote.</p>
+        </details>
+      </section>
       <p class="sub-related__more"><a href="/en/interactive-installations/">Interactive installations for museums and visitor sites</a> · <a href="/en/educational-games/">Educational games and serious games</a> · <a href="/en/mobile-apps/">iOS and Android mobile apps</a></p>
       <p class="sub-actions">
         <a class="btn btn--primary" href="/en/#contact">Start a project <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+        <span class="svc__free">The first conversation is free and commits you to nothing.</span>
       </p>
     </div>
   </main>
