@@ -1252,6 +1252,63 @@ const COLDSNAP_ALL_PROJECTS = [
     }
   },
   {
+    id: 'lilas',
+    category: 'Flutter Apps',
+    fit: ['app'],
+    type: 'Mobile App',
+    title: 'Lilas',
+    shortDescription: 'A work-hours log that keeps everything on the phone, entered in a few taps',
+    description: 'Lilas is a quiet logbook for working hours that change from one day to the next. A time slot goes in as eight digits on a large keypad, the usual slots wait at the top, and each month shows its total and the days worked at a glance.\n\nSoft lilac tones and a winking flower clock keep it friendly, never childish. Everything stays on the phone: no account, no server, no tracking. A backup file carries the hours over to a new phone.',
+    thumbnail: '/assets/projects/lilas/lilas-card.webp',
+    media: [
+      '/assets/projects/lilas/lilas-1.jpg',
+      '/assets/projects/lilas/lilas-2.jpg',
+      '/assets/projects/lilas/lilas-3.jpg',
+      '/assets/projects/lilas/lilas-4.jpg'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'Lilas month view: hours and days worked this month, a calendar with each day\'s hours, and the list of time slots',
+      'Adding a time slot: favourite slots pinned at the top, tags, and a large number keypad',
+      'One day in Lilas: two time slots, a tag, the day type and a note field',
+      'Lilas settings: evening reminder, tags, and saving or restoring a backup file'
+    ],
+    tech: ['Flutter', 'Dart', 'SharedPreferences', 'Local notifications'],
+    features: [
+      'Time slots typed in eight digits',
+      'Pinned favourite slots',
+      'Monthly total and days worked',
+      'Day types: work, rest, leave, sick, public holiday',
+      'Optional evening reminder',
+      'Backup file to move to a new phone',
+      'No account, all data stays on the phone'
+    ],
+    links: [
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.lilas', icon: 'fa-android', style: 'play-store', soon: true },
+      { label: 'App Store', href: 'https://apps.apple.com/app/id6849189938', icon: 'fa-apple', style: 'app-store', soon: true },
+    ],
+    fr: {
+      alt: [
+        'Lilas, vue du mois : heures et jours travaillés du mois, un calendrier avec les heures de chaque jour et la liste des créneaux',
+        'Ajout d\'un créneau : créneaux favoris épinglés en haut, pastilles et grand pavé numérique',
+        'Une journée dans Lilas : deux créneaux, une pastille, le type de jour et une note',
+        'Réglages de Lilas : rappel du soir, pastilles, sauvegarde et récupération d\'un fichier'
+      ],
+      type: 'App mobile',
+      shortDescription: 'Un carnet d\'heures de travail qui garde tout sur le téléphone, rempli en quelques touches',
+      description: 'Lilas est un carnet tranquille pour des horaires de travail qui changent d\'un jour à l\'autre. Un créneau se saisit en huit chiffres sur un grand pavé, les créneaux habituels attendent en haut, et chaque mois affiche d\'un coup d\'œil son total d\'heures et ses jours travaillés.\n\nDes tons lilas doux et une horloge-fleur qui fait un clin d\'œil la rendent accueillante, sans jamais faire enfantin. Tout reste sur le téléphone : pas de compte, pas de serveur, aucun suivi. Un fichier de sauvegarde emporte les heures vers un nouveau téléphone.',
+      features: [
+        'Créneaux saisis en huit chiffres',
+        'Créneaux favoris épinglés',
+        'Total du mois et jours travaillés',
+        'Types de jour : travail, repos, congé, maladie, férié',
+        'Rappel du soir en option',
+        'Fichier de sauvegarde pour changer de téléphone',
+        'Sans compte, tout reste sur le téléphone'
+      ]
+    }
+  },
+  {
     id: 'patoune',
     category: 'Flutter Apps',
     fit: ['app'],

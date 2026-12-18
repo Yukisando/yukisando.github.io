@@ -34,6 +34,7 @@ ColdSnap is a gamification studio based in Mouans-Sartoux (French Riviera, Franc
 - [CupCast](https://coldsnap.fr/en/projects/cupcast/) (Mobile App): Daily cup reading: show the bottom of your cup and get your sign of the day
 - [Badger](https://coldsnap.fr/en/projects/badger/) (Mobile App): Digital business card: share your details by QR code, contact file or NFC tag
 - [ColisMarket](https://coldsnap.fr/en/projects/colismarket/) (Mobile App): Parcel relay point management app with OCR scanning for package tracking
+- [Lilas](https://coldsnap.fr/en/projects/lilas/) (Mobile App): A work-hours log that keeps everything on the phone, entered in a few taps
 - [Patoune](https://coldsnap.fr/en/projects/patoune/) (Mobile App): Cat claw trimming tracker to visualize and schedule your cat's nail maintenance
 - [Posti](https://coldsnap.fr/en/projects/posti/) (Desktop App): Minimalist always-on-top system tray todo and notes app for desktop
 - [GrappleGroove](https://coldsnap.fr/en/projects/grapple-groove/) (PC Game): First-person grappling hook game in a giant playroom, with a campaign, a level editor and community levels
