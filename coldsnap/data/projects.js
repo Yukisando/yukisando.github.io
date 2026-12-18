@@ -62,7 +62,7 @@ const COLDSNAP_ALL_PROJECTS = [
     title: 'CPPS Earthquake Museum',
     featured: true,
     shortDescription: 'Exhibit framework, touchscreen mini-games and an escape game for a public earthquake training centre',
-    description: 'A public earthquake training centre in Switzerland where visitors learn, by playing, what an earthquake is and how to react. The technology behind it: 27 interactive stations across 3 spaces with 30+ touchscreen mini-games, designed with seismologists and university professors; a fleet of 30 kiosk tablets updated remotely; Escape With Wallis, an hour-long escape game through the exhibit; and the reservation and payment platform for schools, companies and public services. The centre also houses Europe\'s largest earthquake simulator.\n\nMade with Valbilon, in Switzerland.',
+    description: 'A public earthquake training centre in Switzerland where visitors learn, by playing, what an earthquake is and how to react. The technology behind it: 27 interactive stations across 3 spaces with 30+ touchscreen mini-games, designed with seismologists and university professors; a fleet of 30 kiosk tablets updated remotely; Escape With Wallis, an hour-long escape game through the exhibit; and the reservation and payment platform for schools, companies and public services. The centre also houses Europe\'s largest earthquake simulator.\n\nMade with Valbilon.',
     icon: '🏛️',
     thumbnail: '/assets/projects/cpps/cpps-4-thumb.webp',
     media: [
@@ -145,7 +145,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'Installation muséale',
       shortDescription: 'Parcours d\'exposition, mini-jeux tactiles et escape game pour un centre public de formation aux séismes',
-      description: 'Un centre public de formation aux séismes, en Suisse, où l\'on apprend en jouant ce qu\'est un séisme et comment réagir. Toute la technologie derrière : 27 stations interactives sur 3 espaces avec plus de 30 mini-jeux tactiles, conçues avec des sismologues et des professeurs d\'université ; une flotte de 30 tablettes en mode kiosque mises à jour à distance ; Escape With Wallis, un escape game d\'une heure à travers l\'exposition ; et la plateforme de réservation et de paiement pour écoles, entreprises et services publics. Le centre abrite aussi le plus grand simulateur de séisme d\'Europe.\n\nRéalisé avec Valbilon, en Suisse.',
+      description: 'Un centre public de formation aux séismes, en Suisse, où l\'on apprend en jouant ce qu\'est un séisme et comment réagir. Toute la technologie derrière : 27 stations interactives sur 3 espaces avec plus de 30 mini-jeux tactiles, conçues avec des sismologues et des professeurs d\'université ; une flotte de 30 tablettes en mode kiosque mises à jour à distance ; Escape With Wallis, un escape game d\'une heure à travers l\'exposition ; et la plateforme de réservation et de paiement pour écoles, entreprises et services publics. Le centre abrite aussi le plus grand simulateur de séisme d\'Europe.\n\nRéalisé avec Valbilon.',
       features: [
         'Plus de 30 mini-jeux tactiles sur 3 espaces et 27 stations',
         'Flotte de 30 tablettes murales en kiosque, pilotées et mises à jour à distance',
@@ -500,7 +500,7 @@ const COLDSNAP_ALL_PROJECTS = [
     type: 'Touchscreen Installation',
     title: 'SDANA Natural Hazards Installation',
     shortDescription: 'Large-format educational touchscreen teaching visitors about natural hazards in Valais',
-    description: 'Helps visitors of the Valais natural hazards service (SDANA) understand avalanches, floods, storms and rockfall, and know how to react when one happens. On a very large touchscreen at the SDANA offices, each hazard unfolds in illustrated scenes, in several languages: what it is, how it forms, what to do.\n\nMade with Valbilon, in Switzerland.',
+    description: 'Helps visitors of the Valais natural hazards service (SDANA) understand avalanches, floods, storms and rockfall, and know how to react when one happens. On a very large touchscreen at the SDANA offices, each hazard unfolds in illustrated scenes, in several languages: what it is, how it forms, what to do.\n\nMade with Valbilon.',
     thumbnail: '/assets/projects/sdana/sdana-1-thumb.webp',
     media: [
       '/assets/projects/sdana/sdana-1.png',
@@ -532,7 +532,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'Installation tactile',
       shortDescription: 'Grand écran tactile pédagogique sur les dangers naturels en Valais',
-      description: 'Aide les visiteurs du Service des dangers naturels du Valais (SDANA) à comprendre avalanches, crues, orages et chutes de pierres, et à savoir comment réagir. Sur un très grand écran tactile dans les locaux du SDANA, chaque danger se découvre en scènes illustrées et en plusieurs langues : ce que c\'est, comment il se forme, que faire.\n\nRéalisé avec Valbilon, en Suisse.',
+      description: 'Aide les visiteurs du Service des dangers naturels du Valais (SDANA) à comprendre avalanches, crues, orages et chutes de pierres, et à savoir comment réagir. Sur un très grand écran tactile dans les locaux du SDANA, chaque danger se découvre en scènes illustrées et en plusieurs langues : ce que c\'est, comment il se forme, que faire.\n\nRéalisé avec Valbilon.',
       features: [
         'Conçue pour un grand écran tactile public',
         'Couvre plusieurs dangers naturels et scénarios de risque',
