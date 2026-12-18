@@ -1284,7 +1284,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'No account, all data stays on the phone'
     ],
     links: [
-      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.lilas', icon: 'fa-android', style: 'play-store', soon: true },
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.lilas', icon: 'fa-android', style: 'play-store' },
       { label: 'App Store', href: 'https://apps.apple.com/app/id6849189938', icon: 'fa-apple', style: 'app-store', soon: true },
     ],
     fr: {
