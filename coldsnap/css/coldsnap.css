@@ -2081,12 +2081,6 @@ video.viewer__shot {
   font-size: 0.95rem;
 }
 
-.contact__facts .contact__swiss {
-  margin-top: 8px;
-  color: var(--text-muted);
-  font-size: 0.85rem;
-}
-
 .contact__facts a {
   color: var(--orange);
   font-weight: 600;
