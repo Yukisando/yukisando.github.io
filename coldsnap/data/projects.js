@@ -1458,12 +1458,12 @@ const COLDSNAP_ALL_PROJECTS = [
   },
   {
     id: 'keywee',
-    category: 'Open Source',
+    category: 'Flutter Apps',
     type: 'Windows App',
     title: 'Keywee',
     related: ['keywee-android'],
     shortDescription: 'Share one keyboard, mouse and clipboard between two Windows PCs and your Android phone, encrypted',
-    description: 'A tiny Windows tray app that lets one keyboard and mouse control two PCs on the same network, with the clipboard (text and pictures) shared both ways. One hotkey switches which PC you are on. It finds the other PC by itself, pairs with a passphrase and encrypts everything it sends (AES-256-GCM), and can optionally run as administrator to control elevated windows.\n\nSince version 2, your Android phone joins in: scan a QR code in the Settings and the Keywee Android app becomes a touchpad, keyboard and shared clipboard for every paired PC.\n\nA single self-contained exe: no install, no account, no PowerToys. It updates itself. Keywee was called ShareKM until version 1.5; ShareKM PCs update to Keywee by themselves. Free for non-commercial use, with the source on GitHub.',
+    description: 'A tiny Windows tray app that lets one keyboard and mouse control two PCs on the same network, with the clipboard (text and pictures) shared both ways. One hotkey switches which PC you are on. It finds the other PC by itself, pairs with a passphrase and encrypts everything it sends (AES-256-GCM), and can optionally run as administrator to control elevated windows.\n\nSince version 2, your Android phone joins in: scan a QR code in the Settings and the Keywee Android app becomes a touchpad, keyboard and shared clipboard for every paired PC.\n\nA single self-contained exe: no install, no account, no PowerToys. It updates itself. Keywee was called ShareKM until version 1.5; ShareKM PCs update to Keywee by themselves. Free for non-commercial use.',
     icon: '🥝',
     thumbnail: '/assets/projects/keywee/keywee-settings-thumb.webp',
     media: [
@@ -1496,8 +1496,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Single self-contained exe, starts with Windows'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/Keywee/releases/latest', icon: 'fa-download' },
-      { label: 'GitHub', href: 'https://github.com/Yukisando/Keywee', icon: 'fa-github', secondary: true }
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/keywee-releases/releases/latest', icon: 'fa-download' }
     ],
     fr: {
       alt: [
@@ -1509,7 +1508,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'App Windows',
       shortDescription: 'Partagez un clavier, une souris et le presse-papiers entre deux PC Windows et votre téléphone Android, en chiffré',
-      description: 'Une petite app Windows dans la barre système qui permet de piloter deux PC du même réseau avec un seul clavier et une seule souris, avec le presse-papiers (texte et images) partagé dans les deux sens. Un raccourci clavier suffit pour passer d\'un PC à l\'autre. Elle trouve l\'autre PC toute seule, s\'appaire avec une phrase secrète et chiffre tout ce qu\'elle envoie (AES-256-GCM), et peut tourner en administrateur pour piloter les fenêtres élevées.\n\nDepuis la version 2, votre téléphone Android s\'y ajoute : scannez un QR code dans les réglages et l\'app Android Keywee devient pavé tactile, clavier et presse-papiers partagé pour chaque PC appairé.\n\nUn seul exécutable autonome : sans installation, sans compte, sans PowerToys. Elle se met à jour toute seule. Keywee s\'appelait ShareKM jusqu\'à la version 1.5 ; les PC sous ShareKM passent à Keywee tout seuls. Gratuit pour un usage non commercial, code source sur GitHub.',
+      description: 'Une petite app Windows dans la barre système qui permet de piloter deux PC du même réseau avec un seul clavier et une seule souris, avec le presse-papiers (texte et images) partagé dans les deux sens. Un raccourci clavier suffit pour passer d\'un PC à l\'autre. Elle trouve l\'autre PC toute seule, s\'appaire avec une phrase secrète et chiffre tout ce qu\'elle envoie (AES-256-GCM), et peut tourner en administrateur pour piloter les fenêtres élevées.\n\nDepuis la version 2, votre téléphone Android s\'y ajoute : scannez un QR code dans les réglages et l\'app Android Keywee devient pavé tactile, clavier et presse-papiers partagé pour chaque PC appairé.\n\nUn seul exécutable autonome : sans installation, sans compte, sans PowerToys. Elle se met à jour toute seule. Keywee s\'appelait ShareKM jusqu\'à la version 1.5 ; les PC sous ShareKM passent à Keywee tout seuls. Gratuit pour un usage non commercial.',
       features: [
         'Un raccourci pour passer d\'un PC à l\'autre (modifiable avec un bouton Enregistrer)',
         'Détecte automatiquement les autres PC qui font tourner Keywee sur le réseau',
@@ -1527,12 +1526,12 @@ const COLDSNAP_ALL_PROJECTS = [
   },
   {
     id: 'keywee-android',
-    category: 'Open Source',
+    category: 'Flutter Apps',
     type: 'Android App',
     title: 'Keywee Android',
     related: ['keywee'],
     shortDescription: 'Your phone as a remote for your PCs: touchpad, keyboard, media keys and shared clipboard, with its own keyboard',
-    description: 'The phone side of Keywee. Pair it with a PC running Keywee for Windows by scanning a QR code, and the phone becomes a remote for that PC: a touchpad (tap to click, two fingers to scroll or right-click, double-tap and hold to drag), typing in any language with emoji, and a panel of keys the phone has not got: Esc, Tab, arrows, Home and End, Ctrl, Alt, Shift and Win combinations, play/pause and volume. With several PCs, tap one at the top to drive it.\n\nThe clipboard is shared with every paired PC: copy on a PC and paste on the phone, and the other way around, text and pictures. Android only lets the keyboard in use read the clipboard in the background, so the app comes with its own keyboard, the Keywee keyboard: with it, everything you copy on the phone reaches your PCs by itself, and your last copies sit above the keys, one tap to paste. It also does glide typing in French and English, autocorrect that learns your words, dictation, emoji and your own text shortcuts on a long press of the space bar.\n\nSame passphrase and AES-256-GCM encryption as the PCs, no account, no cloud. Installed from GitHub, it updates itself. Free for non-commercial use, with the source on GitHub.',
+    description: 'The phone side of Keywee. Pair it with a PC running Keywee for Windows by scanning a QR code, and the phone becomes a remote for that PC: a touchpad (tap to click, two fingers to scroll or right-click, double-tap and hold to drag), typing in any language with emoji, and a panel of keys the phone has not got: Esc, Tab, arrows, Home and End, Ctrl, Alt, Shift and Win combinations, play/pause and volume. With several PCs, tap one at the top to drive it.\n\nThe clipboard is shared with every paired PC: copy on a PC and paste on the phone, and the other way around, text and pictures. Android only lets the keyboard in use read the clipboard in the background, so the app comes with its own keyboard, the Keywee keyboard: with it, everything you copy on the phone reaches your PCs by itself, and your last copies sit above the keys, one tap to paste. It also does glide typing in French and English, autocorrect that learns your words, dictation, emoji and your own text shortcuts on a long press of the space bar.\n\nSame passphrase and AES-256-GCM encryption as the PCs, no account, no cloud. Installed from GitHub, it updates itself. Free for non-commercial use.',
     icon: '🥝',
     thumbnail: '/assets/projects/keywee-android/keywee-android-thumb.webp',
     media: [
@@ -1562,8 +1561,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Updates itself from GitHub'
     ],
     links: [
-      { label: 'Download the APK', labelFr: 'Télécharger l\'APK', href: 'https://github.com/Yukisando/Keywee/releases/latest/download/keywee.apk', icon: 'fa-android' },
-      { label: 'GitHub', href: 'https://github.com/Yukisando/Keywee', icon: 'fa-github', secondary: true }
+      { label: 'Download the APK', labelFr: 'Télécharger l\'APK', href: 'https://github.com/Yukisando/keywee-releases/releases/latest/download/keywee.apk', icon: 'fa-android' }
     ],
     fr: {
       alt: [
@@ -1574,7 +1572,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'App Android',
       shortDescription: 'Votre téléphone comme télécommande pour vos PC : pavé tactile, clavier, touches multimédia et presse-papiers partagé, avec son propre clavier',
-      description: 'Le côté téléphone de Keywee. Appairez-le à un PC qui fait tourner Keywee pour Windows en scannant un QR code, et le téléphone devient une télécommande pour ce PC : un pavé tactile (toucher pour cliquer, deux doigts pour défiler ou faire un clic droit, double-toucher et maintenir pour glisser-déposer), la saisie dans toutes les langues avec les emoji, et un panneau des touches qu\'un téléphone n\'a pas : Échap, Tab, flèches, Début et Fin, combinaisons Ctrl, Alt, Maj et Win, lecture/pause et volume. Avec plusieurs PC, touchez-en un en haut pour le piloter.\n\nLe presse-papiers est partagé avec chaque PC appairé : copiez sur un PC et collez sur le téléphone, et inversement, texte et images. Android ne laisse que le clavier en cours d\'utilisation lire le presse-papiers en arrière-plan, alors l\'app a son propre clavier, le clavier Keywee : avec lui, tout ce que vous copiez sur le téléphone arrive sur vos PC tout seul, et vos dernières copies sont au-dessus des touches, un toucher pour coller. Il fait aussi la saisie par glissement en français et en anglais, une correction automatique qui apprend vos mots, la dictée, les emoji et vos propres raccourcis texte par un appui long sur la barre d\'espace.\n\nMême phrase secrète et même chiffrement AES-256-GCM que les PC, sans compte, sans cloud. Installée depuis GitHub, elle se met à jour toute seule. Gratuit pour un usage non commercial, code source sur GitHub.',
+      description: 'Le côté téléphone de Keywee. Appairez-le à un PC qui fait tourner Keywee pour Windows en scannant un QR code, et le téléphone devient une télécommande pour ce PC : un pavé tactile (toucher pour cliquer, deux doigts pour défiler ou faire un clic droit, double-toucher et maintenir pour glisser-déposer), la saisie dans toutes les langues avec les emoji, et un panneau des touches qu\'un téléphone n\'a pas : Échap, Tab, flèches, Début et Fin, combinaisons Ctrl, Alt, Maj et Win, lecture/pause et volume. Avec plusieurs PC, touchez-en un en haut pour le piloter.\n\nLe presse-papiers est partagé avec chaque PC appairé : copiez sur un PC et collez sur le téléphone, et inversement, texte et images. Android ne laisse que le clavier en cours d\'utilisation lire le presse-papiers en arrière-plan, alors l\'app a son propre clavier, le clavier Keywee : avec lui, tout ce que vous copiez sur le téléphone arrive sur vos PC tout seul, et vos dernières copies sont au-dessus des touches, un toucher pour coller. Il fait aussi la saisie par glissement en français et en anglais, une correction automatique qui apprend vos mots, la dictée, les emoji et vos propres raccourcis texte par un appui long sur la barre d\'espace.\n\nMême phrase secrète et même chiffrement AES-256-GCM que les PC, sans compte, sans cloud. Installée depuis GitHub, elle se met à jour toute seule. Gratuit pour un usage non commercial.',
       features: [
         'Pavé tactile : glisser, toucher pour cliquer, deux doigts pour défiler ou faire un clic droit, double-toucher et maintenir pour glisser-déposer',
         'Tapez sur le PC dans toutes les langues, emoji compris',
@@ -1591,11 +1589,11 @@ const COLDSNAP_ALL_PROJECTS = [
   },
   {
     id: 'cropodile',
-    category: 'Open Source',
+    category: 'Flutter Apps',
     type: 'Windows App',
     title: 'Cropodile',
     shortDescription: 'Screenshots and short clips on Windows that stay exact when your monitors use different scaling',
-    description: 'A tiny Windows tray app for screenshots and short clips. Press a hotkey, drag a rectangle anywhere (across screens too) or click a window, and it snaps: the image goes to the clipboard and into a PNG. Another hotkey records the area as an MP4, for as long as you like, ready to send to a friend, a third copies the text in an area, read on your PC by Windows itself, and a fourth copies the colour of any pixel on your screens.\n\nWe built it for setups with monitors at different scaling, for example a 4K screen at 150% next to a 1440p screen at 100%, where other tools crop the wrong area. Cropodile works in real screen pixels everywhere, so what you select is exactly what you get, on every monitor and across them. HDR screens come out with the right colours instead of washed out.\n\nA single self-contained exe: no install, no account, no upload. It updates itself. Free for non-commercial use, with the source on GitHub.',
+    description: 'A tiny Windows tray app for screenshots and short clips. Press a hotkey, drag a rectangle anywhere (across screens too) or click a window, and it snaps: the image goes to the clipboard and into a PNG. Another hotkey records the area as an MP4, for as long as you like, ready to send to a friend, a third copies the text in an area, read on your PC by Windows itself, and a fourth copies the colour of any pixel on your screens.\n\nWe built it for setups with monitors at different scaling, for example a 4K screen at 150% next to a 1440p screen at 100%, where other tools crop the wrong area. Cropodile works in real screen pixels everywhere, so what you select is exactly what you get, on every monitor and across them. HDR screens come out with the right colours instead of washed out.\n\nA single self-contained exe: no install, no account, no upload. It updates itself. Free for non-commercial use.',
     icon: '🐊',
     thumbnail: '/assets/projects/cropodile/cropodile-1-thumb.webp',
     media: [
@@ -1637,8 +1635,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Single self-contained exe, no install, no account, no upload'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/Cropodile/releases/latest', icon: 'fa-download' },
-      { label: 'GitHub', href: 'https://github.com/Yukisando/Cropodile', icon: 'fa-github', secondary: true }
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/cropodile-releases/releases/latest', icon: 'fa-download' }
     ],
     fr: {
       alt: [
@@ -1654,7 +1651,7 @@ const COLDSNAP_ALL_PROJECTS = [
       ],
       type: 'App Windows',
       shortDescription: 'Captures d\'écran et courts clips sous Windows, exacts même quand vos écrans n\'ont pas la même mise à l\'échelle',
-      description: 'Une petite app Windows dans la barre système pour les captures d\'écran et les courts clips. Un raccourci, on trace un rectangle n\'importe où (à cheval sur deux écrans aussi) ou on clique une fenêtre, et c\'est pris : l\'image part dans le presse-papiers et dans un PNG. Un autre raccourci enregistre la zone en MP4, aussi longtemps que vous voulez, prêt à envoyer à un ami, un troisième copie le texte d\'une zone, lu sur votre PC par Windows lui-même, et un quatrième copie la couleur de n\'importe quel pixel de vos écrans.\n\nNous l\'avons faite pour les configurations où les écrans n\'ont pas la même mise à l\'échelle, par exemple un écran 4K à 150 % à côté d\'un écran 1440p à 100 %, là où d\'autres outils découpent la mauvaise zone. Cropodile travaille partout en vrais pixels d\'écran : ce que vous sélectionnez est exactement ce que vous obtenez, sur chaque écran et entre eux. Les écrans HDR gardent leurs vraies couleurs au lieu de sortir délavés.\n\nUn seul exécutable autonome : sans installation, sans compte, sans envoi en ligne. Il se met à jour tout seul. Gratuit pour un usage non commercial, code source sur GitHub.',
+      description: 'Une petite app Windows dans la barre système pour les captures d\'écran et les courts clips. Un raccourci, on trace un rectangle n\'importe où (à cheval sur deux écrans aussi) ou on clique une fenêtre, et c\'est pris : l\'image part dans le presse-papiers et dans un PNG. Un autre raccourci enregistre la zone en MP4, aussi longtemps que vous voulez, prêt à envoyer à un ami, un troisième copie le texte d\'une zone, lu sur votre PC par Windows lui-même, et un quatrième copie la couleur de n\'importe quel pixel de vos écrans.\n\nNous l\'avons faite pour les configurations où les écrans n\'ont pas la même mise à l\'échelle, par exemple un écran 4K à 150 % à côté d\'un écran 1440p à 100 %, là où d\'autres outils découpent la mauvaise zone. Cropodile travaille partout en vrais pixels d\'écran : ce que vous sélectionnez est exactement ce que vous obtenez, sur chaque écran et entre eux. Les écrans HDR gardent leurs vraies couleurs au lieu de sortir délavés.\n\nUn seul exécutable autonome : sans installation, sans compte, sans envoi en ligne. Il se met à jour tout seul. Gratuit pour un usage non commercial.',
       features: [
         'Zone (un clic sur une fenêtre prend juste cette fenêtre) ou tous les écrans, avec les raccourcis de ShareX par défaut (modifiables)',
         'Découpes exactes avec des écrans à mises à l\'échelle différentes, même à cheval sur deux écrans',
