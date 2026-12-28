@@ -744,6 +744,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Day/night cycle, seasons, workshop, skins and damage recap'
     ],
     links: [
+      { label: 'Play in the browser', labelFr: 'Jouer dans le navigateur', href: 'https://pygmak.coldsnap.fr/play', icon: 'fa-play' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.pygmak', icon: 'fa-android', style: 'play-store' }
     ],
     fr: {
