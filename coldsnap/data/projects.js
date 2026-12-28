@@ -734,7 +734,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Class and skins screen: cannon, laser and firework weapons',
       'Damage recap at the end of a run, split by weapon'
     ],
-    tech: ['Unity 6', 'C#', 'URP', 'UI Toolkit', 'Feel', 'LevelPlay Ads', 'Android'],
+    tech: ['Unity 6', 'C#', 'URP', 'UI Toolkit', 'Feel', 'LevelPlay Ads', 'Android', 'iOS'],
     features: [
       'Steer the flagship; the gun aims itself',
       'Three weapon classes: cannon, laser, firework',
@@ -744,7 +744,9 @@ const COLDSNAP_ALL_PROJECTS = [
       'Day/night cycle, seasons, workshop, skins and damage recap'
     ],
     links: [
-      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.pygmak', icon: 'fa-android', style: 'play-store' }
+      { label: 'Play in the browser', labelFr: 'Jouer dans le navigateur', href: 'https://pygmak.coldsnap.fr/play', icon: 'fa-play' },
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.pygmak', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/pygmak/id6822272519', icon: 'fa-apple', style: 'app-store' }
     ],
     fr: {
       alt: [

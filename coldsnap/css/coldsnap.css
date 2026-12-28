@@ -3838,6 +3838,9 @@ html[lang="fr"] .case__quote blockquote p::after {
 
 .sub-links {
   margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .sub-related {
