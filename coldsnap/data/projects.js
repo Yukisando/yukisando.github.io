@@ -745,7 +745,8 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Play in the browser', labelFr: 'Jouer dans le navigateur', href: 'https://pygmak.coldsnap.fr/play', icon: 'fa-play' },
-      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.pygmak', icon: 'fa-android', style: 'play-store' }
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.pygmak', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/pygmak/id6822272519', icon: 'fa-apple', style: 'app-store' }
     ],
     fr: {
       alt: [
