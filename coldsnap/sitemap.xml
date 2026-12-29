@@ -290,6 +290,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/badalone/"/>
   </url>
   <url>
+    <loc>https://coldsnap.fr/projets/u-turn/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/u-turn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/u-turn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/u-turn/"/>
+  </url>
+  <url>
+    <loc>https://coldsnap.fr/en/projects/u-turn/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/u-turn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/u-turn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/u-turn/"/>
+  </url>
+  <url>
     <loc>https://coldsnap.fr/projets/prismo/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
@@ -400,6 +416,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/lilas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/lilas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/lilas/"/>
+  </url>
+  <url>
+    <loc>https://coldsnap.fr/projets/papier/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/papier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/papier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/papier/"/>
+  </url>
+  <url>
+    <loc>https://coldsnap.fr/en/projects/papier/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://coldsnap.fr/projets/papier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coldsnap.fr/en/projects/papier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coldsnap.fr/projets/papier/"/>
   </url>
   <url>
     <loc>https://coldsnap.fr/projets/patoune/</loc>

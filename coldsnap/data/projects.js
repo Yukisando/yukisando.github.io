@@ -897,6 +897,78 @@ const COLDSNAP_ALL_PROJECTS = [
       ]
     }
   },
+  {
+    id: 'u-turn',
+    category: 'Games',
+    fit: ['game', 'app'],
+    type: 'Mobile Game',
+    title: 'U-Turn',
+    shortDescription: 'Mini-games for friends, in the car or around a table, on one phone or several',
+    description: 'U-Turn is a set of mini-games for a group of friends, made for long car journeys and just as much at home around a table. Bluffing, humming, spotting caravans, and a secret mission for each player until the podium on arrival.\n\nIt has the warm colours of an old travel poster and rules that fit in a few lines. One phone passed around is enough; with several, two cars can play together and talk by walkie-talkie.',
+    thumbnail: '/assets/projects/u-turn/u-turn-card-en.webp',
+    media: [
+      '/assets/projects/u-turn/u-turn-en-1.jpg',
+      '/assets/projects/u-turn/u-turn-en-2.jpg',
+      '/assets/projects/u-turn/u-turn-en-3.jpg',
+      '/assets/projects/u-turn/u-turn-en-4.jpg',
+      '/assets/projects/u-turn/u-turn-en-5.jpg',
+      '/assets/projects/u-turn/u-turn-en-6.jpg'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'The trip in U-Turn: a loaded red estate car on the road to Brighton, above a grid of mini-games',
+      'Road bingo: things to spot, such as a caravan or a tanker lorry',
+      'The spy: a list of possible places and a button to accuse',
+      'Headliner: the word Astronaut in large letters, held on the forehead',
+      'Which of us? A question for the group to vote on',
+      'The podium on arrival, with each player\'s points'
+    ],
+    tech: ['Flutter', 'Dart', 'Firebase', 'Cloudflare Workers'],
+    features: [
+      'Thirteen mini-games',
+      'Secret missions during the trip',
+      'One shared phone, or one each',
+      'Two cars in the same game',
+      'Walkie-talkie between cars',
+      '2 to 8 players per car',
+      'French and English, no account, no ads'
+    ],
+    links: [
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.uturn', icon: 'fa-android', style: 'play-store' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/id6852686811', icon: 'fa-apple', style: 'app-store', soon: true }
+    ],
+    fr: {
+      thumbnail: '/assets/projects/u-turn/u-turn-card-fr.webp',
+      media: [
+        '/assets/projects/u-turn/u-turn-fr-1.jpg',
+        '/assets/projects/u-turn/u-turn-fr-2.jpg',
+        '/assets/projects/u-turn/u-turn-fr-3.jpg',
+        '/assets/projects/u-turn/u-turn-fr-4.jpg',
+        '/assets/projects/u-turn/u-turn-fr-5.jpg',
+        '/assets/projects/u-turn/u-turn-fr-6.jpg'
+      ],
+      alt: [
+        'Le trajet dans U-Turn : un break rouge chargé roule vers sa destination, au-dessus de la grille des mini-jeux',
+        'Bingo de la route : ce qu\'il faut repérer, comme une caravane',
+        'L\'espion : la liste des lieux possibles et un bouton pour accuser',
+        'Tête d\'affiche : un mot en grandes lettres, tenu sur le front',
+        'Qui de nous ? Une question sur laquelle le groupe vote',
+        'Le podium à l\'arrivée, avec les points de chacun'
+      ],
+      type: 'Jeu mobile',
+      shortDescription: 'Des mini-jeux entre amis, en voiture ou à table, sur un ou plusieurs téléphones',
+      description: 'U-Turn réunit des mini-jeux entre amis, pensés pour les longs trajets en voiture et tout aussi à l\'aise autour d\'une table. On bluffe, on fredonne, on guette les caravanes, et chacun mène sa mission secrète jusqu\'au podium de l\'arrivée.\n\nDes couleurs chaudes d\'affiche de voyage, et des règles qui tiennent en quelques lignes. Un seul téléphone qui passe de main en main suffit ; à plusieurs, deux voitures jouent ensemble et se parlent au talkie-walkie.',
+      features: [
+        'Treize mini-jeux',
+        'Des missions secrètes pendant le trajet',
+        'Un téléphone partagé, ou un chacun',
+        'Deux voitures dans la même partie',
+        'Talkie-walkie entre les voitures',
+        'De 2 à 8 joueurs par voiture',
+        'En français et en anglais, sans compte ni publicité'
+      ]
+    }
+  },
   // ============================================
   // FLUTTER APPS (continued)
   // ============================================
@@ -1307,6 +1379,69 @@ const COLDSNAP_ALL_PROJECTS = [
         'Rappel du soir en option',
         'Fichier de sauvegarde pour changer de téléphone',
         'Sans compte, tout reste sur le téléphone'
+      ]
+    }
+  },
+  {
+    id: 'papier',
+    category: 'Flutter Apps',
+    fit: ['app'],
+    type: 'Android App',
+    title: 'Papier',
+    shortDescription: 'Picture collages on an A4 sheet, sized in centimetres and printed as shown',
+    description: 'Papier shows a real A4 sheet on the phone. Pictures are placed on it, moved, turned and sized to the exact centimetre, and the page prints the way it looks on screen.\n\nIt has the restraint of good stationery: ink on paper, few controls, nothing decorative. Precise enough for a photo that has to fit its frame, simple enough for a school project.',
+    thumbnail: '/assets/projects/papier/papier-card-en.webp',
+    media: [
+      '/assets/projects/papier/papier-en-1.jpg',
+      '/assets/projects/papier/papier-en-2.jpg',
+      '/assets/projects/papier/papier-en-3.jpg',
+      '/assets/projects/papier/papier-en-4.jpg'
+    ],
+    // Descriptions for screen readers and search, one per media item, same order.
+    alt: [
+      'An A4 sheet in Papier with four paintings arranged as a collage, and a Print button',
+      'Setting a picture\'s width and height in centimetres, with recent sizes below',
+      'Saved size templates: small frame, passport, postcard',
+      'Print screen: page preview, Wi-Fi printer, colour or black and white'
+    ],
+    tech: ['Flutter', 'Dart', 'PDF', 'IPP printing'],
+    features: [
+      'Picture sizes set in centimetres',
+      'Move, scale and rotate by touch',
+      'Saved size templates',
+      'Colour or black and white preview',
+      'Direct printing to a Wi-Fi printer',
+      'Pictures shared straight from the gallery',
+      'French and English, no account, no ads'
+    ],
+    links: [
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.papier', icon: 'fa-android', style: 'play-store' }
+    ],
+    fr: {
+      thumbnail: '/assets/projects/papier/papier-card-fr.webp',
+      media: [
+        '/assets/projects/papier/papier-fr-1.jpg',
+        '/assets/projects/papier/papier-fr-2.jpg',
+        '/assets/projects/papier/papier-fr-3.jpg',
+        '/assets/projects/papier/papier-fr-4.jpg'
+      ],
+      alt: [
+        'Une feuille A4 dans Papier avec quatre tableaux disposés en collage, et un bouton Imprimer',
+        'Réglage de la largeur et de la hauteur d\'une image en centimètres, avec les tailles récentes',
+        'Modèles de tailles enregistrés',
+        'Écran d\'impression : aperçu de la page, imprimante Wi-Fi, couleur ou noir et blanc'
+      ],
+      type: 'App Android',
+      shortDescription: 'Des collages sur une feuille A4, à la taille exacte en centimètres, imprimés tels quels',
+      description: 'Papier affiche une vraie feuille A4 sur le téléphone. Les images s\'y posent, se déplacent, se tournent et se règlent au centimètre près, et la page s\'imprime telle qu\'elle apparaît à l\'écran.\n\nUne application sobre comme une belle papeterie : de l\'encre, du papier, peu de réglages et rien de décoratif. Assez précise pour une photo qui doit entrer dans son cadre, assez simple pour un exposé.',
+      features: [
+        'Taille des images en centimètres',
+        'Déplacement, zoom et rotation au doigt',
+        'Modèles de tailles enregistrés',
+        'Aperçu en couleur ou en noir et blanc',
+        'Impression directe sur une imprimante Wi-Fi',
+        'Images partagées depuis la galerie',
+        'En français et en anglais, sans compte ni publicité'
       ]
     }
   },

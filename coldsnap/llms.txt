@@ -28,6 +28,7 @@ ColdSnap is a gamification studio based in Mouans-Sartoux (French Riviera, Franc
 - [Pygmak](https://coldsnap.fr/en/projects/pygmak/) (Mobile Game): Survivors-style arcade on the water: steer a flagship, blast crate hordes, build a run one card at a time
 - [Seba](https://coldsnap.fr/en/projects/seba/) (Card Game): Collect over 900 mythical creatures and gods, nearly all shown on historic artworks
 - [Badalone](https://coldsnap.fr/en/projects/badalone/) (Card Game): Open packs of real, ridiculous patents drawn from 12 million inventions
+- [U-Turn](https://coldsnap.fr/en/projects/u-turn/) (Mobile Game): Mini-games for friends, in the car or around a table, on one phone or several
 - [Prismo](https://coldsnap.fr/en/projects/prismo/) (VR Training): Standalone VR on Meta Quest that makes people want to work in care jobs: 360° scenes, an impairment simulator for two, a scenario workshop
 - [PropOS](https://coldsnap.fr/en/projects/propos/) (Film & TV Tool): Fake phone screens for film and TV sets, triggered live from a control room and mirrored in real time
 - [Sandlog](https://coldsnap.fr/en/projects/sandlog/) (Mobile App): Voice dream journal: open the app, speak, and your dream is saved automatically
@@ -35,6 +36,7 @@ ColdSnap is a gamification studio based in Mouans-Sartoux (French Riviera, Franc
 - [Badger](https://coldsnap.fr/en/projects/badger/) (Mobile App): Digital business card: share your details by QR code, contact file or NFC tag
 - [ColisMarket](https://coldsnap.fr/en/projects/colismarket/) (Mobile App): Parcel relay point management app with OCR scanning for package tracking
 - [Lilas](https://coldsnap.fr/en/projects/lilas/) (Mobile App): A work-hours log that keeps everything on the phone, entered in a few taps
+- [Papier](https://coldsnap.fr/en/projects/papier/) (Android App): Picture collages on an A4 sheet, sized in centimetres and printed as shown
 - [Patoune](https://coldsnap.fr/en/projects/patoune/) (Mobile App): Cat claw trimming tracker to visualize and schedule your cat's nail maintenance
 - [Posti](https://coldsnap.fr/en/projects/posti/) (Desktop App): Minimalist always-on-top system tray todo and notes app for desktop
 - [GrappleGroove](https://coldsnap.fr/en/projects/grapple-groove/) (PC Game): First-person grappling hook game in a giant playroom, with a campaign, a level editor and community levels
