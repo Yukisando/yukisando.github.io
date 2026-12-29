@@ -1633,7 +1633,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Single self-contained exe, starts with Windows'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/keywee-releases/releases/latest', icon: 'fa-download' }
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/keywee-releases/releases/latest/download/Keywee.exe', icon: 'fa-download' }
     ],
     fr: {
       alt: [
@@ -1772,7 +1772,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Single self-contained exe, no install, no account, no upload'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/cropodile-releases/releases/latest', icon: 'fa-download' }
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/cropodile-releases/releases/latest/download/Cropodile.exe', icon: 'fa-download' }
     ],
     fr: {
       alt: [
@@ -1837,7 +1837,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Updates itself'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/casa-releases', icon: 'fa-download' }
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/casa-releases/raw/HEAD/casa.apk', icon: 'fa-download' }
     ],
     fr: {
       alt: [
@@ -1889,7 +1889,7 @@ const COLDSNAP_ALL_PROJECTS = [
       'Easy selection of interface options'
     ],
     links: [
-      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/WaddonSync/releases', icon: 'fa-download' },
+      { label: 'Download', labelFr: 'Télécharger', href: 'https://github.com/Yukisando/WaddonSync/releases/latest/download/WaddonSync-Setup.exe', icon: 'fa-download' },
       { label: 'GitHub', href: 'https://github.com/Yukisando/WaddonSync', icon: 'fa-github', secondary: true },
     ],
     fr: {

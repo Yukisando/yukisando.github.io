@@ -660,7 +660,7 @@ function renderView(view) {
       </span>
     `;
     }
-    const external = !link.href.startsWith('mailto:');
+    const external = !/^mailto:|\.(exe|apk)$/.test(link.href); // a file downloads in place
     return `
       <a href="${escapeAttr(resolveHref(link.href))}" class="modal-link ${link.style ? link.style : (link.secondary ? 'secondary' : '')}"${external ? ' target="_blank" rel="noopener"' : ''}>
         ${link.icon ? `${icon(link.icon)}` : ''}
