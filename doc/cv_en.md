@@ -2,7 +2,7 @@
 
 **Full-Stack Developer & Solution Architect**
 
-France / Switzerland · French/English (native) · +33 6 27 64 80 28 · decastronathan@gmail.com · nathandecastro.com · github.com/Yukisando 
+France / Switzerland · French/English (native) · +33 6 27 64 80 28 · decastronathan@gmail.com · coldsnap.fr · github.com/Yukisando 
 
 ---
 
