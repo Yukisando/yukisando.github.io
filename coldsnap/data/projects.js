@@ -935,7 +935,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.uturn', icon: 'fa-android', style: 'play-store' },
-      { label: 'App Store', href: 'https://apps.apple.com/app/id6852686811', icon: 'fa-apple', style: 'app-store', soon: true }
+      { label: 'App Store', href: 'https://apps.apple.com/app/id6852686811', icon: 'fa-apple', style: 'app-store' }
     ],
     fr: {
       thumbnail: '/assets/projects/u-turn/u-turn-card-fr.webp',
