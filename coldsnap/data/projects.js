@@ -1331,9 +1331,9 @@ const COLDSNAP_ALL_PROJECTS = [
     fit: ['app'],
     type: 'Mobile App',
     title: 'Lilas',
-    shortDescription: 'A work-hours log that keeps everything on the phone, entered in a few taps',
-    description: 'Lilas is a quiet logbook for working hours that change from one day to the next. A time slot goes in as eight digits on a large keypad, the usual slots wait at the top, and each month shows its total and the days worked at a glance.\n\nSoft lilac tones and a winking flower clock keep it friendly, never childish. Everything stays on the phone: no account, no server, no tracking. A backup file carries the hours over to a new phone.',
-    thumbnail: '/assets/projects/lilas/lilas-card.webp',
+    shortDescription: 'A work-hours log that keeps everything on the phone',
+    description: 'Lilas is a quiet logbook for working hours that change from one day to the next. A time slot goes in as eight digits on a large keypad, the usual slots wait at the top, and each month shows its total and the days worked at a glance.\n\nEverything stays on the phone: no account, no server, no tracking. A backup file carries the hours over to a new phone.',
+    thumbnail: '/assets/projects/lilas/lilas-snail-card.webp',
     media: [
       '/assets/projects/lilas/lilas-1.jpg',
       '/assets/projects/lilas/lilas-2.jpg',
@@ -1359,7 +1359,7 @@ const COLDSNAP_ALL_PROJECTS = [
     ],
     links: [
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.coldsnap.lilas', icon: 'fa-android', style: 'play-store' },
-      { label: 'App Store', href: 'https://apps.apple.com/app/id6849189938', icon: 'fa-apple', style: 'app-store', soon: true },
+      { label: 'App Store', href: 'https://apps.apple.com/app/id6849189938', icon: 'fa-apple', style: 'app-store' },
     ],
     fr: {
       alt: [
@@ -1369,8 +1369,8 @@ const COLDSNAP_ALL_PROJECTS = [
         'Réglages de Lilas : rappel du soir, pastilles, sauvegarde et récupération d\'un fichier'
       ],
       type: 'App mobile',
-      shortDescription: 'Un carnet d\'heures de travail qui garde tout sur le téléphone, rempli en quelques touches',
-      description: 'Lilas est un carnet tranquille pour des horaires de travail qui changent d\'un jour à l\'autre. Un créneau se saisit en huit chiffres sur un grand pavé, les créneaux habituels attendent en haut, et chaque mois affiche d\'un coup d\'œil son total d\'heures et ses jours travaillés.\n\nDes tons lilas doux et une horloge-fleur qui fait un clin d\'œil la rendent accueillante, sans jamais faire enfantin. Tout reste sur le téléphone : pas de compte, pas de serveur, aucun suivi. Un fichier de sauvegarde emporte les heures vers un nouveau téléphone.',
+      shortDescription: 'Un carnet d\'heures de travail qui garde tout sur le téléphone',
+      description: 'Lilas est un carnet tranquille pour des horaires de travail qui changent d\'un jour à l\'autre. Un créneau se saisit en huit chiffres sur un grand pavé, les créneaux habituels attendent en haut, et chaque mois affiche d\'un coup d\'œil son total d\'heures et ses jours travaillés.\n\nTout reste sur le téléphone : pas de compte, pas de serveur, aucun suivi. Un fichier de sauvegarde emporte les heures vers un nouveau téléphone.',
       features: [
         'Créneaux saisis en huit chiffres',
         'Créneaux favoris épinglés',
