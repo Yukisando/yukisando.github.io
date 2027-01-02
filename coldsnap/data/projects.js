@@ -1335,10 +1335,10 @@ const COLDSNAP_ALL_PROJECTS = [
     description: 'Lilas is a quiet logbook for working hours that change from one day to the next. A time slot goes in as eight digits on a large keypad, the usual slots wait at the top, and each month shows its total and the days worked at a glance.\n\nEverything stays on the phone: no account, no server, no tracking. A backup file carries the hours over to a new phone.',
     thumbnail: '/assets/projects/lilas/lilas-snail-card.webp',
     media: [
-      '/assets/projects/lilas/lilas-1.jpg',
-      '/assets/projects/lilas/lilas-2.jpg',
-      '/assets/projects/lilas/lilas-3.jpg',
-      '/assets/projects/lilas/lilas-4.jpg'
+      '/assets/projects/lilas/lilas-month.jpg',
+      '/assets/projects/lilas/lilas-keypad.jpg',
+      '/assets/projects/lilas/lilas-day.jpg',
+      '/assets/projects/lilas/lilas-settings.jpg'
     ],
     // Descriptions for screen readers and search, one per media item, same order.
     alt: [
